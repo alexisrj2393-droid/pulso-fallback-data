@@ -1,20 +1,24 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T11:28:04Z",
+  "generated_at": "2026-12-19T16:30:07Z",
   "generator_version": "1.0.0",
   "ttl_seconds": 10800,
-  "sources_checked": 44,
-  "sources_valid": 27,
+  "sources_checked": 41,
+  "sources_valid": 30,
   "channels": {
     "deporte de argentina/espn 4": {
       "alt_sources": [
         {
           "url": "http://45.5.118.152:8000/play/a004/index.m3u8",
-          "priority": 256
+          "priority": 266
+        },
+        {
+          "url": "http://45.182.22.53:8000/play/a08p/index.m3u8",
+          "priority": 284
         },
         {
           "url": "http://190.61.101.11:7050/play/a08p/index.m3u8?hls",
-          "priority": 1323
+          "priority": 1340
         }
       ]
     },
@@ -26,11 +30,31 @@
         },
         {
           "url": "http://181.224.255.210:8001/play/a0pt/index.m3u8",
-          "priority": 349
+          "priority": 342
+        },
+        {
+          "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8",
+          "priority": 415
         },
         {
           "url": "http://205.235.6.29:8000/play/a0wl/index.m3u8?hls",
-          "priority": 1329
+          "priority": 1349
+        }
+      ]
+    },
+    "deporte de argentina/espn 3": {
+      "alt_sources": [
+        {
+          "url": "http://45.182.22.53:8000/play/a0cl/index.m3u8",
+          "priority": 283
+        },
+        {
+          "url": "http://181.224.200.5:2277/play/a02g/index.m3u8",
+          "priority": 359
+        },
+        {
+          "url": "http://201.240.104.137:8000/play/a0g4/index.m3u8",
+          "priority": 1358
         }
       ]
     },
@@ -42,7 +66,7 @@
         },
         {
           "url": "http://38.252.208.34:40000/play/a0at/index.m3u8",
-          "priority": 1247
+          "priority": 1262
         }
       ]
     },
@@ -54,11 +78,11 @@
         },
         {
           "url": "http://201.240.104.137:8000/play/dtv2/index.m3u8",
-          "priority": 1254
+          "priority": 1268
         },
         {
           "url": "http://190.117.20.37:8000/play/a08d/index.m3u",
-          "priority": 1255
+          "priority": 1270
         }
       ]
     },
@@ -70,7 +94,7 @@
         },
         {
           "url": "http://205.235.6.29:8000/play/a104/index.m3u8?hls",
-          "priority": 303
+          "priority": 308
         }
       ]
     },
@@ -78,11 +102,11 @@
       "alt_sources": [
         {
           "url": "http://45.186.254.75:8000/play/a08n/index.m3u8",
-          "priority": 313
+          "priority": 316
         },
         {
           "url": "https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8",
-          "priority": 494
+          "priority": 488
         }
       ]
     },
@@ -90,7 +114,7 @@
       "alt_sources": [
         {
           "url": "http://181.224.255.210:8001/play/a0sd/index.m3u8",
-          "priority": 345
+          "priority": 347
         },
         {
           "url": "http://181.119.185.32:8000/play/a004/index.m3u8",
@@ -102,7 +126,7 @@
         },
         {
           "url": "http://190.61.101.11:7050/play/a09k/index.m3u8?hls",
-          "priority": 1325
+          "priority": 1343
         }
       ]
     },
@@ -110,23 +134,11 @@
       "alt_sources": [
         {
           "url": "http://181.224.200.5:2277/play/a02c/index.m3u8",
-          "priority": 357
+          "priority": 363
         },
         {
           "url": "http://190.61.101.11:7050/play/a05c/index.m3u8?hls",
-          "priority": 1324
-        }
-      ]
-    },
-    "deporte de argentina/espn 3": {
-      "alt_sources": [
-        {
-          "url": "http://181.224.200.5:2277/play/a02g/index.m3u8",
-          "priority": 359
-        },
-        {
-          "url": "http://201.240.104.137:8000/play/a0g4/index.m3u8",
-          "priority": 1337
+          "priority": 1344
         }
       ]
     },
@@ -134,7 +146,7 @@
       "alt_sources": [
         {
           "url": "http://201.240.104.137:8000/play/dtvmas/index.m3u8",
-          "priority": 1253
+          "priority": 1269
         }
       ]
     },
@@ -142,11 +154,11 @@
       "alt_sources": [
         {
           "url": "http://190.61.101.11:7050/play/a08v/index.m3u8?hls",
-          "priority": 1641
+          "priority": 1670
         },
         {
           "url": "http://177.53.153.207:8000/play/a008/index.m3u8",
-          "priority": 1644
+          "priority": 1672
         }
       ]
     },
@@ -154,7 +166,7 @@
       "alt_sources": [
         {
           "url": "http://190.61.101.11:7050/play/a08t/index.m3u8?hls",
-          "priority": 1642
+          "priority": 1671
         }
       ]
     },
@@ -162,7 +174,7 @@
       "alt_sources": [
         {
           "url": "http://181.115.239.66:8000/play/a012/index.m3u8",
-          "priority": 1646
+          "priority": 1674
         }
       ]
     }
