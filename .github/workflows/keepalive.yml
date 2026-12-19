@@ -1,0 +1,25 @@
+name: Keepalive
+
+# Evita que GitHub desactive los cron por 60 días de inactividad.
+# (El build.yml ya genera commits cuando cambian las fuentes; esto es un seguro barato.)
+
+on:
+  schedule:
+    - cron: '0 6 * * 1'   # lunes 06:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  keepalive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Commit vacío de actividad
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git commit --allow-empty -m "keepalive $(date -u +%Y-%m-%d)"
+          git push
