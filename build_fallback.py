@@ -17,7 +17,10 @@ from datetime import datetime, timezone
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "fallback_sports.json")
 
-ctx = ssl.create_default_context(); ctx.check_hostname = False; ctx.verify_mode = ssl.CERT_NONE
+# ctx_insecure: solo para catar streams (muchos restreamers tienen certs rotos).
+ctx_insecure = ssl.create_default_context(); ctx_insecure.check_hostname = False; ctx_insecure.verify_mode = ssl.CERT_NONE
+# ctx_verify: para bajar las listas-fuente (GitHub raw tiene cert válido). Evita MITM que inyecte URLs.
+ctx_verify = ssl.create_default_context()
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
 
 # ---------------------------------------------------------------- fuentes (prioridad base menor = antes)
@@ -77,8 +80,27 @@ def match_stableid(name_raw):
 
 # ---------------------------------------------------------------- parser M3U
 def fetch(url, timeout=30):
+    # TLS verificado + 2 reintentos con backoff: un timeout puntual no debe perder la lista entera.
     req = urllib.request.Request(url, headers={"User-Agent": UA})
-    return urllib.request.urlopen(req, timeout=timeout, context=ctx).read().decode("utf-8", "replace")
+    last = None
+    for attempt in range(3):
+        try:
+            return urllib.request.urlopen(req, timeout=timeout, context=ctx_verify).read().decode("utf-8", "replace")
+        except Exception as e:
+            last = e
+            if attempt < 2:
+                time.sleep(2 * (attempt + 1))
+    raise last
+
+def extinf_title(l):
+    """Título de un #EXTINF = lo que sigue a la PRIMERA coma fuera de comillas (los atributos/UA pueden traer comas)."""
+    inq = False
+    for i, ch in enumerate(l):
+        if ch == '"':
+            inq = not inq
+        elif ch == "," and not inq:
+            return l[i + 1:].strip()
+    return ""
 
 def parse_m3u(text):
     out = []
@@ -87,7 +109,7 @@ def parse_m3u(text):
         l = raw.strip()
         if not l: continue
         if l.startswith("#EXTINF"):
-            name = l.split(",")[-1].strip() if "," in l else ""
+            name = extinf_title(l)
             headers = {}
         elif "user-agent" in l.lower() and "=" in l:
             headers["User-Agent"] = l.split("=", 1)[-1].strip()
@@ -99,7 +121,12 @@ def parse_m3u(text):
         elif l.startswith("http"):
             url = l.split("|")[0].strip()
             h = dict(headers)
-            mref = re.search(r"referer=(https?://[^\s&\"'|]+)", l, re.I)
+            # Headers pegados estilo ffmpeg/Kodi: url|User-Agent=..&Referer=..
+            if "|" in l:
+                extra = l.split("|", 1)[1]
+                mua = re.search(r"user-agent=([^&|]+)", extra, re.I)
+                if mua: h["User-Agent"] = mua.group(1).strip()
+            mref = re.search(r"refer+er?=(https?://[^\s\"'|]+)", l, re.I)  # no cortar en & (referer con query)
             if mref: h["Referer"] = mref.group(1)
             out.append((name, url, h))
             name = ""; headers = {}
@@ -110,14 +137,24 @@ def probe(url, headers, timeout=7):
     h = {"User-Agent": headers.get("User-Agent") or UA}
     if headers.get("Referer"): h["Referer"] = headers["Referer"]
     try:
-        with urllib.request.urlopen(urllib.request.Request(url, headers=h), timeout=timeout, context=ctx) as r:
+        with urllib.request.urlopen(urllib.request.Request(url, headers=h), timeout=timeout, context=ctx_insecure) as r:
+            if r.status != 200:
+                return False
             ct = (r.headers.get("content-type") or "").lower()
-            body = r.read(2048).decode("utf-8", "replace")
-            if r.status == 200 and ("#EXTM3U" in body or "#EXT-X" in body or "<MPD" in body or "mpegurl" in ct or "dash" in ct):
+            body = r.read(4096).decode("utf-8", "replace")
+            b = body.lstrip(); bl = body.lower()
+            # Rechazar landings de error / HTML (redirect a página de "offline")
+            if any(x in bl for x in ("<html", "not found", "forbidden", "stream offline", "error 4", "error 5")):
+                return False
+            # HLS real: empieza con #EXTM3U y tiene variantes o segmentos
+            if b.startswith("#EXTM3U") and ("#EXT-X-STREAM-INF" in body or "#EXTINF" in body or "#EXT-X-" in body):
                 return True
+            # DASH real
+            if "<MPD" in body or "urn:mpeg:dash" in body or "dash+xml" in ct:
+                return True
+            return False
     except Exception:
-        pass
-    return False
+        return False
 
 # ---------------------------------------------------------------- build
 def main():
@@ -125,13 +162,16 @@ def main():
     except Exception: pass
 
     candidates = []  # (sid, prio, url, headers)
+    fetched_ok = 0
     for lname, lurl, base in LISTS:
         try:
             entries = parse_m3u(fetch(lurl))
+            fetched_ok += 1
         except Exception as e:
             print(f"[WARN] {lname}: {e}", file=sys.stderr); continue
         n = 0
         for i, (name, url, h) in enumerate(entries):
+            if not name: continue
             sid = match_stableid(name)
             if not sid or not url.startswith("http"): continue
             prio = base + i
@@ -150,7 +190,8 @@ def main():
         sid, prio, url, h = c
         return (c, probe(url, h))
     alive = []
-    with ThreadPoolExecutor(max_workers=40) as ex:
+    # 15 workers (no 40): demasiadas conexiones concurrentes desde 1 IP → rate-limit → falsos muertos.
+    with ThreadPoolExecutor(max_workers=15) as ex:
         for c, ok in ex.map(run, uniq):
             if ok: alive.append(c)
     print(f"Vivas: {len(alive)}/{len(uniq)}\n")
@@ -164,16 +205,36 @@ def main():
         if h: src["headers"] = h
         d["alt_sources"].append(src)
 
+    # --- Guards anti-desastre: NUNCA sobrescribir el JSON bueno con vacío/degradado ---
+    if fetched_ok == 0 or not channels:
+        print("[FATAL] 0 listas bajadas o 0 canales -> no escribo, conservo el anterior", file=sys.stderr)
+        sys.exit(1)
+    prev = None
+    if os.path.exists(OUT):
+        prev = json.load(open(OUT, encoding="utf-8"))
+        prev_n = len(prev.get("channels", {}))
+        if prev_n and len(channels) < prev_n * 0.5:
+            print(f"[FATAL] caída brusca {prev_n}->{len(channels)} canales (>50%) -> no escribo", file=sys.stderr)
+            sys.exit(1)
+        # No reescribir si los canales son idénticos (evita commit cada 3h por el timestamp).
+        if prev.get("channels") == channels:
+            print("Sin cambios reales en channels -> no reescribo")
+            return
+
     out = {
         "schema_version": 1,
         "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "generator_version": "1.0.0",
-        "ttl_seconds": 1800,
+        "ttl_seconds": 10800,  # 3h, alineado al cron (antes 1800 incoherente)
         "sources_checked": len(uniq),
         "sources_valid": len(alive),
         "channels": channels,
     }
-    json.dump(out, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+    # Escritura atómica: tmp + os.replace (si muere a mitad, el archivo viejo queda intacto).
+    tmp = OUT + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(out, f, ensure_ascii=False, indent=2)
+    os.replace(tmp, OUT)
 
     print("=== RESUMEN ===")
     for sid, d in sorted(channels.items()):
