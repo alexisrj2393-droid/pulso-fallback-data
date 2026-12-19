@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T16:32:19Z",
+  "generated_at": "2026-12-19T16:55:36Z",
   "generator_version": "1.0.0",
   "ttl_seconds": 10800,
   "sources_checked": 59,
-  "sources_valid": 46,
+  "sources_valid": 41,
   "channels": {
     "deporte de argentina/espn 4": {
       "alt_sources": [
@@ -15,10 +15,6 @@
         {
           "url": "http://45.182.22.53:8000/play/a08p/index.m3u8",
           "priority": 284
-        },
-        {
-          "url": "http://190.61.101.11:7050/play/a08p/index.m3u8?hls",
-          "priority": 1340
         }
       ]
     },
@@ -145,10 +141,6 @@
           "priority": 360
         },
         {
-          "url": "http://190.61.101.11:7050/play/a09k/index.m3u8?hls",
-          "priority": 1343
-        },
-        {
           "url": "http://201.240.104.137:8000/play/a0g4/index.m3u8",
           "priority": 1358
         }
@@ -159,10 +151,6 @@
         {
           "url": "http://181.224.200.5:2277/play/a02c/index.m3u8",
           "priority": 363
-        },
-        {
-          "url": "http://190.61.101.11:7050/play/a05c/index.m3u8?hls",
-          "priority": 1344
         },
         {
           "url": "http://45.130.161.15:8000/play/a02x/index.m3u8",
@@ -210,27 +198,19 @@
         }
       ]
     },
-    "deporte de argentina/fox sports 2": {
-      "alt_sources": [
-        {
-          "url": "http://190.61.101.11:7050/play/a08v/index.m3u8?hls",
-          "priority": 1670
-        },
-        {
-          "url": "http://177.53.153.207:8000/play/a006/index.m3u8",
-          "priority": 1673
-        }
-      ]
-    },
     "deporte de argentina/fox sports": {
       "alt_sources": [
         {
-          "url": "http://190.61.101.11:7050/play/a08t/index.m3u8?hls",
-          "priority": 1671
-        },
-        {
           "url": "http://177.53.153.207:8000/play/a008/index.m3u8",
           "priority": 1672
+        }
+      ]
+    },
+    "deporte de argentina/fox sports 2": {
+      "alt_sources": [
+        {
+          "url": "http://177.53.153.207:8000/play/a006/index.m3u8",
+          "priority": 1673
         }
       ]
     },

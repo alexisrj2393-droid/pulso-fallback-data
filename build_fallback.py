@@ -29,6 +29,9 @@ LISTS = [
     ("jorgebcn-full", "https://raw.githubusercontent.com/jorgebcn2023/Iptv-argentina-espana/main/playlist-full.m3u", 150),
     ("martinez-flow", "https://raw.githubusercontent.com/martinez-x25/Listas-Premium-XD/main/Flow.m3u", 200),
     ("okmaxx", "https://raw.githubusercontent.com/okmaxx/Argentina-IPTV/main/playlist/argentina_completa.m3u", 300),
+    # iptv-org: repo gigante auto-actualizado, senal abierta / CDN oficial-ish (mas estable que restreamers).
+    # Aporta fuentes duraderas para los NO-premium (ESPN/TyC/DSports/DeporTV). Los premium no estan aca (son pagos).
+    ("iptv-org", "https://iptv-org.github.io/iptv/countries/ar.m3u", 250),
 ]
 
 # ---------------------------------------------------------------- normalización (idéntica a norm() de Pulso)
