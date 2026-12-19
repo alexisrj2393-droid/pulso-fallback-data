@@ -39,3 +39,9 @@ respaldos; nunca es crítico.
 ## Formato
 
 Ver `SCHEMA.md`.
+
+## Aviso
+
+Uso personal y educativo. Las URLs provienen de listas públicas de terceros. Este repositorio
+no hospeda ni redistribuye contenido: solo referencia enlaces disponibles públicamente y verifica
+cuáles responden. Todos los derechos de las señales pertenecen a sus titulares.
