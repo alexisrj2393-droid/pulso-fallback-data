@@ -53,16 +53,20 @@ OTHER = ["🇺🇸","🇬🇧","🇲🇽","🇧🇷","🇨🇱","🇨🇴","🇵
 
 ALIASES = {
     "deporte de argentina/espn premium":      ({"espn premium"}, OTHER),
-    "deporte de argentina/tnt sports premium":({"tnt sports premium","tnt premium","tnt sports premiun"}, [x for x in OTHER if x not in ("sur",)]),
-    "deporte de argentina/espn":              ({"espn"}, OTHER + ["premium","news","extra","2","3","4","5","6","7","8"]),
+    # B2: sacado "tnt premium" (robaba el canal de películas "TNT Premium"). Solo variantes "sports".
+    "deporte de argentina/tnt sports premium":({"tnt sports premium","tnt sports premiun"}, [x for x in OTHER if x not in ("sur",)]),
+    # S4: sin dígitos sueltos en exclude (causaban falsos negativos por años/resolución). El match exacto de
+    # clean ya separa "espn" de "espn 2" sin necesidad de excluir "2".."8".
+    "deporte de argentina/espn":              ({"espn"}, OTHER + ["premium","news","extra"]),
     "deporte de argentina/espn 2":            ({"espn 2"}, OTHER),
     "deporte de argentina/espn 3":            ({"espn 3"}, OTHER),
     "deporte de argentina/espn 4":            ({"espn 4"}, OTHER),
-    "deporte de argentina/fox sports":        ({"fox sports","fox sport"}, OTHER + ["premium","2","3"]),
+    "deporte de argentina/fox sports":        ({"fox sports","fox sport"}, OTHER + ["premium"]),
     "deporte de argentina/fox sports 2":      ({"fox sports 2","fox sport 2"}, OTHER + ["premium"]),
     "deporte de argentina/fox sports 3":      ({"fox sports 3","fox sport 3"}, OTHER + ["premium"]),
     "deporte de argentina/tyc sports":        ({"tyc sports","tyc sport","tyc"}, ["internacional","fan","int"]),
-    "deporte de argentina/deportv":           ({"deportv","deporte tv"}, []),
+    # S3: "deporte" (clean quita "tv", así "Deporte TV" -> "deporte"). "deporte tv" era código muerto.
+    "deporte de argentina/deportv":           ({"deportv","deporte"}, []),
     "dsports/dsports":                        ({"dsports","dsport","directv sports","directv sport","dsports 1"}, ["2","+","plus","chile","colombia","peru"]),
     "dsports/dsports 2":                      ({"dsports 2","directv sports 2"}, ["chile","colombia"]),
     "dsports/dsports +":                      ({"dsports +","dsports plus","directv sports plus","dsports mas"}, []),

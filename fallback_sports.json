@@ -1,20 +1,16 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T10:54:49Z",
+  "generated_at": "2026-12-19T11:17:05Z",
   "generator_version": "1.0.0",
   "ttl_seconds": 10800,
   "sources_checked": 44,
-  "sources_valid": 29,
+  "sources_valid": 27,
   "channels": {
     "deporte de argentina/espn 4": {
       "alt_sources": [
         {
           "url": "http://45.5.118.152:8000/play/a004/index.m3u8",
           "priority": 261
-        },
-        {
-          "url": "http://45.182.22.53:8000/play/a08p/index.m3u8",
-          "priority": 284
         },
         {
           "url": "http://190.61.101.11:7050/play/a08p/index.m3u8?hls",
@@ -35,22 +31,6 @@
         {
           "url": "http://205.235.6.29:8000/play/a0wl/index.m3u8?hls",
           "priority": 1346
-        }
-      ]
-    },
-    "deporte de argentina/espn 3": {
-      "alt_sources": [
-        {
-          "url": "http://45.182.22.53:8000/play/a0cl/index.m3u8",
-          "priority": 283
-        },
-        {
-          "url": "http://181.224.200.5:2277/play/a02g/index.m3u8",
-          "priority": 357
-        },
-        {
-          "url": "http://201.240.104.137:8000/play/a0g4/index.m3u8",
-          "priority": 1356
         }
       ]
     },
@@ -123,6 +103,18 @@
         {
           "url": "http://190.61.101.11:7050/play/a09k/index.m3u8?hls",
           "priority": 1337
+        }
+      ]
+    },
+    "deporte de argentina/espn 3": {
+      "alt_sources": [
+        {
+          "url": "http://181.224.200.5:2277/play/a02g/index.m3u8",
+          "priority": 357
+        },
+        {
+          "url": "http://201.240.104.137:8000/play/a0g4/index.m3u8",
+          "priority": 1356
         }
       ]
     },

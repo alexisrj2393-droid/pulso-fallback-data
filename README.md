@@ -40,6 +40,15 @@ respaldos; nunca es crítico.
 
 Ver `SCHEMA.md`.
 
+## Limitación conocida (matching de país)
+
+El matching usa igualdad exacta de nombre, así que un error casi siempre degrada a "pierdo el canal"
+(falso negativo), **no** a "canal equivocado". Los canales exclusivos de Argentina (ESPN Premium, TNT
+Sports Premium) no tienen homónimo en otros países → sin riesgo. Para genéricos (ESPN, Fox Sports) el
+riesgo residual es un feed extranjero **sin ningún marcador de país** en el nombre; las listas-fuente
+usadas son de orientación argentina, lo que lo hace improbable. Si a futuro se suman fuentes mixtas,
+conviene exigir un marcador AR positivo (group-title del pack) antes de aceptar el match.
+
 ## Aviso
 
 Uso personal y educativo. Las URLs provienen de listas públicas de terceros. Este repositorio

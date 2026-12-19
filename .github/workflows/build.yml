@@ -3,7 +3,7 @@ name: Build fallback_sports.json
 on:
   schedule:
     - cron: '0 */3 * * *'   # cada 3 horas
-  workflow_dispatch:         # permite correrlo a mano desde la pestaña Actions
+  workflow_dispatch:         # correr a mano desde la pestaña Actions
   push:
     paths:
       - 'build_fallback.py'
@@ -18,9 +18,12 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 15          # un probe colgado no debe correr hasta el límite de 6h
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0          # historia completa para pull --rebase
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -30,14 +33,23 @@ jobs:
       - name: Generar fallback_sports.json
         run: python build_fallback.py
 
-      - name: Commit si cambió
+      - name: Commit y push (con retry/rebase)
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           if git diff --quiet -- fallback_sports.json; then
             echo "Sin cambios en fallback_sports.json"
-          else
-            git add fallback_sports.json
-            git commit -m "Auto: actualizar fuentes $(date -u +%Y-%m-%dT%H:%MZ)"
-            git push
+            exit 0
           fi
+          git add fallback_sports.json
+          git commit -m "Auto: actualizar fuentes $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do
+            if git push; then exit 0; fi
+            echo "push rechazado (non-fast-forward), rebase e intento $i"
+            git pull --rebase origin "${GITHUB_REF_NAME}" || exit 1
+          done
+          echo "push falló tras 3 intentos"; exit 1
+
+      - name: Avisar si algo falló
+        if: failure()
+        run: echo "::error::build_fallback falló — revisar fuentes o guard anti-vaciado en los logs"
