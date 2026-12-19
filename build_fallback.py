@@ -1,0 +1,184 @@
+#!/usr/bin/env python3
+"""
+Generador de fallback_sports.json para Pulso TV.
+
+Baja listas M3U comunitarias auto-auditadas (se renuevan solas), extrae el Pack Fútbol
+argentino, mapea cada entrada al stableId real del catálogo de Pulso (tabla de alias curada),
+cata cada URL (descarta muertas), deduplica, ordena por prioridad y emite el JSON que la app
+consume por failover.
+
+Corre en GitHub Actions (cron) o local. Solo stdlib.
+"""
+from __future__ import annotations
+import json, os, re, ssl, sys, time, unicodedata, urllib.request, urllib.error
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timezone
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+OUT = os.path.join(HERE, "fallback_sports.json")
+
+ctx = ssl.create_default_context(); ctx.check_hostname = False; ctx.verify_mode = ssl.CERT_NONE
+UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+
+# ---------------------------------------------------------------- fuentes (prioridad base menor = antes)
+LISTS = [
+    ("jorgebcn", "https://raw.githubusercontent.com/jorgebcn2023/Iptv-argentina-espana/main/playlist.m3u", 100),
+    ("jorgebcn-full", "https://raw.githubusercontent.com/jorgebcn2023/Iptv-argentina-espana/main/playlist-full.m3u", 150),
+    ("martinez-flow", "https://raw.githubusercontent.com/martinez-x25/Listas-Premium-XD/main/Flow.m3u", 200),
+    ("okmaxx", "https://raw.githubusercontent.com/okmaxx/Argentina-IPTV/main/playlist/argentina_completa.m3u", 300),
+]
+
+# ---------------------------------------------------------------- normalización (idéntica a norm() de Pulso)
+_NON_WORD = re.compile(r"[^a-z0-9+& ]"); _SPACES = re.compile(r"\s+")
+_QUALITY = {"hd","fhd","uhd","sd","4k","1080p","720p","480p","1080","720","480","fps","h265","h264","hevc",
+            "hq","backup","btv","op","op2","op3","opc","opcion","feed","alt","latin","america","latam",
+            "ar","arg","argentina","tv","en","vivo","online","full","hls","canal","senal"}
+
+def norm(s):
+    s = unicodedata.normalize("NFD", s or "")
+    s = "".join(c for c in s if unicodedata.category(c) != "Mn").lower()
+    return _SPACES.sub(" ", _NON_WORD.sub(" ", s)).strip()
+
+def clean(name):
+    return " ".join(t for t in norm(name).split() if t and t not in _QUALITY)
+
+# ---------------------------------------------------------------- tabla de alias → stableId real de prueba9
+# include = formas limpias exactas. exclude_raw = substrings en el nombre CRUDO que descartan (otros países).
+OTHER = ["🇺🇸","🇬🇧","🇲🇽","🇧🇷","🇨🇱","🇨🇴","🇵🇪","🇺🇾","🇵🇾","🇧🇴","uk","reino unido","usa","mexico","méxico",
+         "brasil","brazil","chile","colombia","peru","perú","uruguay","paraguay","bolivia","españa","espana",
+         "deportes","sur","cl |","us |","mx |","(cl)","(us)","(mx)","(uy)","(py)","(co)","(pe)"]
+
+ALIASES = {
+    "deporte de argentina/espn premium":      ({"espn premium"}, OTHER),
+    "deporte de argentina/tnt sports premium":({"tnt sports premium","tnt premium","tnt sports premiun"}, [x for x in OTHER if x not in ("sur",)]),
+    "deporte de argentina/espn":              ({"espn"}, OTHER + ["premium","news","extra","2","3","4","5","6","7","8"]),
+    "deporte de argentina/espn 2":            ({"espn 2"}, OTHER),
+    "deporte de argentina/espn 3":            ({"espn 3"}, OTHER),
+    "deporte de argentina/espn 4":            ({"espn 4"}, OTHER),
+    "deporte de argentina/fox sports":        ({"fox sports","fox sport"}, OTHER + ["premium","2","3"]),
+    "deporte de argentina/fox sports 2":      ({"fox sports 2","fox sport 2"}, OTHER + ["premium"]),
+    "deporte de argentina/fox sports 3":      ({"fox sports 3","fox sport 3"}, OTHER + ["premium"]),
+    "deporte de argentina/tyc sports":        ({"tyc sports","tyc sport","tyc"}, ["internacional","fan","int"]),
+    "deporte de argentina/deportv":           ({"deportv","deporte tv"}, []),
+    "dsports/dsports":                        ({"dsports","dsport","directv sports","directv sport","dsports 1"}, ["2","+","plus","chile","colombia","peru"]),
+    "dsports/dsports 2":                      ({"dsports 2","directv sports 2"}, ["chile","colombia"]),
+    "dsports/dsports +":                      ({"dsports +","dsports plus","directv sports plus","dsports mas"}, []),
+}
+
+def match_stableid(name_raw):
+    low = name_raw.lower()
+    c = clean(name_raw)
+    for sid, (inc, exc) in ALIASES.items():
+        if any(e.lower() in low for e in exc):
+            continue
+        if c in inc:
+            return sid
+    return None
+
+# ---------------------------------------------------------------- parser M3U
+def fetch(url, timeout=30):
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    return urllib.request.urlopen(req, timeout=timeout, context=ctx).read().decode("utf-8", "replace")
+
+def parse_m3u(text):
+    out = []
+    name = ""; headers = {}
+    for raw in text.split("\n"):
+        l = raw.strip()
+        if not l: continue
+        if l.startswith("#EXTINF"):
+            name = l.split(",")[-1].strip() if "," in l else ""
+            headers = {}
+        elif "user-agent" in l.lower() and "=" in l:
+            headers["User-Agent"] = l.split("=", 1)[-1].strip()
+        elif ("referer" in l.lower() or "referrer" in l.lower()) and "http" in l.lower():
+            m = re.search(r"(https?://[^\s\"'|&]+)", l)
+            if m: headers["Referer"] = m.group(1)
+        elif l.startswith("#"):
+            continue
+        elif l.startswith("http"):
+            url = l.split("|")[0].strip()
+            h = dict(headers)
+            mref = re.search(r"referer=(https?://[^\s&\"'|]+)", l, re.I)
+            if mref: h["Referer"] = mref.group(1)
+            out.append((name, url, h))
+            name = ""; headers = {}
+    return out
+
+# ---------------------------------------------------------------- catador
+def probe(url, headers, timeout=7):
+    h = {"User-Agent": headers.get("User-Agent") or UA}
+    if headers.get("Referer"): h["Referer"] = headers["Referer"]
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url, headers=h), timeout=timeout, context=ctx) as r:
+            ct = (r.headers.get("content-type") or "").lower()
+            body = r.read(2048).decode("utf-8", "replace")
+            if r.status == 200 and ("#EXTM3U" in body or "#EXT-X" in body or "<MPD" in body or "mpegurl" in ct or "dash" in ct):
+                return True
+    except Exception:
+        pass
+    return False
+
+# ---------------------------------------------------------------- build
+def main():
+    try: sys.stdout.reconfigure(encoding="utf-8")
+    except Exception: pass
+
+    candidates = []  # (sid, prio, url, headers)
+    for lname, lurl, base in LISTS:
+        try:
+            entries = parse_m3u(fetch(lurl))
+        except Exception as e:
+            print(f"[WARN] {lname}: {e}", file=sys.stderr); continue
+        n = 0
+        for i, (name, url, h) in enumerate(entries):
+            sid = match_stableid(name)
+            if not sid or not url.startswith("http"): continue
+            prio = base + i
+            if url.startswith("https"): prio -= 5
+            candidates.append((sid, prio, url, h)); n += 1
+        print(f"{lname}: {n} del Pack")
+
+    # dedup por url
+    seen = set(); uniq = []
+    for c in candidates:
+        if c[2] in seen: continue
+        seen.add(c[2]); uniq.append(c)
+    print(f"\nCatando {len(uniq)} URLs...")
+
+    def run(c):
+        sid, prio, url, h = c
+        return (c, probe(url, h))
+    alive = []
+    with ThreadPoolExecutor(max_workers=40) as ex:
+        for c, ok in ex.map(run, uniq):
+            if ok: alive.append(c)
+    print(f"Vivas: {len(alive)}/{len(uniq)}\n")
+
+    # agrupar por stableId, ordenar por prioridad, cap 8
+    channels = {}
+    for sid, prio, url, h in sorted(alive, key=lambda x: x[1]):
+        d = channels.setdefault(sid, {"alt_sources": []})
+        if len(d["alt_sources"]) >= 8: continue
+        src = {"url": url, "priority": prio}
+        if h: src["headers"] = h
+        d["alt_sources"].append(src)
+
+    out = {
+        "schema_version": 1,
+        "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "generator_version": "1.0.0",
+        "ttl_seconds": 1800,
+        "sources_checked": len(uniq),
+        "sources_valid": len(alive),
+        "channels": channels,
+    }
+    json.dump(out, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+
+    print("=== RESUMEN ===")
+    for sid, d in sorted(channels.items()):
+        print(f"  {sid}: {len(d['alt_sources'])} fuentes")
+    print(f"\nCanales: {len(channels)}  Fuentes vivas: {len(alive)}  ->  {OUT}")
+
+if __name__ == "__main__":
+    main()
