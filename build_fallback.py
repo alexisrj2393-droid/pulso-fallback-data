@@ -42,8 +42,17 @@ def norm(s):
     s = "".join(c for c in s if unicodedata.category(c) != "Mn").lower()
     return _SPACES.sub(" ", _NON_WORD.sub(" ", s)).strip()
 
+# Marcadores de "opción/backup" del MISMO canal: [Opc.2], (Opc.3), (Opción 1), (Feed ARG/PY).
+# Se eliminan ANTES de normalizar para que "TNT Sports Premium[Opc.2]" -> "tnt sports premium"
+# (un respaldo del mismo canal), y NO -> "tnt sports premium 2" (que no matchea nada y se perdía).
+# Solo quita grupos entre [] o () que contengan opc/opción/feed: no toca "(Internacional)", "(Chile)", etc.
+_MARKER = re.compile(r"[\[(]\s*(?:opc|opci[oó]n|feed)[^\])]*[\])]", re.I)
+
+def strip_markers(name):
+    return _MARKER.sub(" ", name or "")
+
 def clean(name):
-    return " ".join(t for t in norm(name).split() if t and t not in _QUALITY)
+    return " ".join(t for t in norm(strip_markers(name)).split() if t and t not in _QUALITY)
 
 # ---------------------------------------------------------------- tabla de alias → stableId real de prueba9
 # include = formas limpias exactas. exclude_raw = substrings en el nombre CRUDO que descartan (otros países).
