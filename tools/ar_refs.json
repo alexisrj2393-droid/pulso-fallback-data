@@ -1,0 +1,78 @@
+{
+ "dsports/dsports": [
+  {
+   "name": "DSports (1080p)",
+   "id": "DSports.us@Panregional",
+   "url": "http://38.187.7.252:8000/play/a03d/index.m3u8",
+   "headers": {}
+  }
+ ],
+ "deporte de argentina/espn 2": [
+  {
+   "name": "ESPN 2 Latin America Argentina",
+   "id": "ESPN2LatinAmerica.us@Argentina",
+   "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn2-mux/playlist.m3u8",
+   "headers": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18"
+   }
+  }
+ ],
+ "deporte de argentina/espn 3": [
+  {
+   "name": "ESPN 3 Latin America Argentina",
+   "id": "ESPN3LatinAmerica.us@Argentina",
+   "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn3-mux/playlist.m3u8",
+   "headers": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18"
+   }
+  }
+ ],
+ "deporte de argentina/espn": [
+  {
+   "name": "ESPN Latin America Argentina",
+   "id": "ESPNLatinAmerica.us@Argentina",
+   "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn-mux/chunks.m3u8",
+   "headers": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18"
+   }
+  }
+ ],
+ "deporte de argentina/espn premium": [
+  {
+   "name": "ESPN Premium HD",
+   "id": "ESPNPremium.ar@HD",
+   "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8",
+   "headers": {}
+  }
+ ],
+ "deporte de argentina/fox sports": [
+  {
+   "name": "Fox Sports (1080p)",
+   "id": "FoxSports.ar@SD",
+   "url": "http://138.59.227.20:8000/play/a085/index.m3u8",
+   "headers": {}
+  },
+  {
+   "name": "Fox Sports HD",
+   "id": "FoxSports.ar@HD",
+   "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8",
+   "headers": {}
+  }
+ ],
+ "deporte de argentina/tnt sports premium": [
+  {
+   "name": "TNT Sports Premium ArgentinaHD (1080p)",
+   "id": "TNTSportsPremium.cl@ArgentinaHD",
+   "url": "http://181.78.79.131:8000/play/a0q9",
+   "headers": {}
+  }
+ ],
+ "deporte de argentina/tyc sports": [
+  {
+   "name": "TyC Sports (1080p)",
+   "id": "TyCSports.ar@SD",
+   "url": "https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8",
+   "headers": {}
+  }
+ ]
+}

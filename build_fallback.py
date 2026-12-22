@@ -17,6 +17,11 @@ from datetime import datetime, timezone
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "fallback_sports.json")
 
+# Medidor de calidad (resolución/bitrate/vivo/latencia/DRM): se reusa el MISMO que el scoring manual,
+# así el pool queda ordenado por lo que realmente se ve, no por la posición en la lista comunitaria.
+sys.path.insert(0, os.path.join(HERE, "tools"))
+from score_sources import score_one  # noqa: E402
+
 # ctx_insecure: solo para catar streams (muchos restreamers tienen certs rotos).
 ctx_insecure = ssl.create_default_context(); ctx_insecure.check_hostname = False; ctx_insecure.verify_mode = ssl.CERT_NONE
 # ctx_verify: para bajar las listas-fuente (GitHub raw tiene cert válido). Evita MITM que inyecte URLs.
@@ -32,7 +37,21 @@ LISTS = [
     # iptv-org: repo gigante auto-actualizado, senal abierta / CDN oficial-ish (mas estable que restreamers).
     # Aporta fuentes duraderas para los NO-premium (ESPN/TyC/DSports/DeporTV). Los premium no estan aca (son pagos).
     ("iptv-org", "https://iptv-org.github.io/iptv/countries/ar.m3u", 250),
+    # Listas AR de deportes sumadas tras evaluar cobertura del Pack (tools/eval_lists.py): muy densas en
+    # canales AR. Pasan igual por el filtro de calidad+país en el scoring; sus hosts alimentan la cosecha.
+    ("kewsito-deportes", "https://raw.githubusercontent.com/Kewsito/lista-deportes-argentina/main/lista.m3u8", 120),
+    ("fabricio-iptv",    "https://raw.githubusercontent.com/FabricioFyA/IPTV-Playlist/main/playlist.m3u8", 180),
 ]
+
+# ---------------------------------------------------------------- fuentes AR fijas (verificadas a mano)
+# No siempre están en las listas comunitarias. Se inyectan SIEMPRE como candidatas y se miden igual que el
+# resto: si están muertas o en baja calidad en el momento, el medidor las descarta/hunde solo. Son AR confirmadas.
+PINNED = {
+    "deporte de argentina/espn premium": [
+        "http://200.219.40.1:8000/play/a078/index.m3u8",
+        "http://190.7.19.206:8098/play/a0nx/index.m3u8",
+    ],
+}
 
 # ---------------------------------------------------------------- normalización (idéntica a norm() de Pulso)
 _NON_WORD = re.compile(r"[^a-z0-9+& ]"); _SPACES = re.compile(r"\s+")
@@ -195,31 +214,88 @@ def main():
             candidates.append((sid, prio, url, h)); n += 1
         print(f"{lname}: {n} del Pack")
 
+    # fuentes COSECHADAS de paneles (harvest.json) filtradas por PAÍS (panel_country.json): solo paneles con
+    # paquete argentino. Esto es lo que evita el "ESPN Colombia": un panel OTHER (colombiano/peruano/etc.) se
+    # descarta ENTERO, así su "ESPN Premium" (que es el feed de otro país) nunca entra como alt de la AR.
+    hp_path = os.path.join(HERE, "tools", "harvest.json")
+    pc_path = os.path.join(HERE, "tools", "panel_country.json")
+    AR_TIERS = {"AR_CORE", "AR_PACKAGE", "AR_WEAK"}
+    if os.path.exists(hp_path):
+        pc = json.load(open(pc_path, encoding="utf-8")) if os.path.exists(pc_path) else {}
+        hv = json.load(open(hp_path, encoding="utf-8"))
+        n_hv = 0; n_other = 0
+        for sid, lst in hv.get("by_sid", {}).items():
+            for c in lst:
+                tier = pc.get(c.get("host", ""), {}).get("tier")
+                # Con clasificación de país: solo paneles AR. Sin clasificación (pc vacío): pasa y se filtra luego.
+                if pc and tier not in AR_TIERS:
+                    n_other += 1; continue
+                candidates.append((sid, 500, c["url"], c.get("headers") or {}))
+                n_hv += 1
+        print(f"harvest (paneles AR): +{n_hv} del Pack (descartados por país no-AR: {n_other})")
+
+    # fuentes AR fijas: candidatas siempre (se miden igual que el resto)
+    for sid, urls in PINNED.items():
+        for j, u in enumerate(urls):
+            candidates.append((sid, 1 + j, u, {}))
+    if PINNED:
+        print(f"pinned AR: {sum(len(v) for v in PINNED.values())} fuentes fijas")
+
     # dedup por url
     seen = set(); uniq = []
     for c in candidates:
         if c[2] in seen: continue
         seen.add(c[2]); uniq.append(c)
-    print(f"\nCatando {len(uniq)} URLs...")
+    print(f"\nMidiendo calidad de {len(uniq)} fuentes (resolución/bitrate/vivo)...")
 
+    def _height(res):
+        try: return int(str(res).split("x")[1])
+        except Exception: return 0
+
+    def _prio(m):
+        # priority ESTABLE por tier de resolución (no fluctúa run-a-run como el score crudo).
+        # Menor = se prueba antes. Resolución real primero; si no la declara, por bitrate medido.
+        h = _height(m.get("resolution")); br = m.get("bitrate_kbps") or 0
+        if h >= 1080 or (not h and br >= 4000): return 10
+        if h >= 720  or (not h and br >= 2200): return 20
+        if h >= 480  or (not h and br >= 1200): return 30
+        if h >= 360: return 40
+        return 50
+
+    MIN_HEIGHT = 360  # por debajo no se ve en una TV
     def run(c):
-        sid, prio, url, h = c
-        return (c, probe(url, h))
-    alive = []
-    # 15 workers (no 40): demasiadas conexiones concurrentes desde 1 IP → rate-limit → falsos muertos.
-    with ThreadPoolExecutor(max_workers=15) as ex:
-        for c, ok in ex.map(run, uniq):
-            if ok: alive.append(c)
-    print(f"Vivas: {len(alive)}/{len(uniq)}\n")
+        sid, _prio_old, url, h = c
+        m = score_one({"sid": sid, "url": url, "headers": h or None})
+        m["_headers"] = h
+        return m
+    scored = []
+    # 12 workers: el medidor abre varias conexiones y espera el avance del vivo; no saturar la IP.
+    with ThreadPoolExecutor(max_workers=12) as ex:
+        for m in ex.map(run, uniq):
+            if not m.get("ok"): continue
+            if not m.get("live_advanced"): continue              # congelado: inútil para TV
+            hgt = _height(m.get("resolution")); br = m.get("bitrate_kbps") or 0
+            if hgt and hgt < MIN_HEIGHT and br < 1500: continue   # piso: ni se ve
+            scored.append(m)
+    print(f"Usables: {len(scored)}/{len(uniq)} (vivas, con imagen y calidad mínima)\n")
 
-    # agrupar por stableId, ordenar por prioridad, cap 8
+    # agrupar por stableId, ordenar por calidad (score desc), priority ESTABLE por tier de resolución, cap 8
     channels = {}
-    for sid, prio, url, h in sorted(alive, key=lambda x: x[1]):
+    for m in sorted(scored, key=lambda x: (-(x.get("score") or 0), x.get("tcp_ms") or 9999)):
+        sid = m["sid"]
         d = channels.setdefault(sid, {"alt_sources": []})
         if len(d["alt_sources"]) >= 8: continue
-        src = {"url": url, "priority": prio}
-        if h: src["headers"] = h
+        src = {"url": m["url"], "priority": _prio(m)}
+        if m.get("_headers"): src["headers"] = m["_headers"]
+        # metadatos de calidad para auditar el pool (la app ignora las keys que no conoce)
+        if m.get("resolution"): src["resolution"] = m["resolution"]
+        if m.get("bitrate_kbps"): src["bitrate_kbps"] = m["bitrate_kbps"]
+        if m.get("best_vcodec"): src["vcodec"] = m["best_vcodec"]
         d["alt_sources"].append(src)
+    # dentro de cada canal: por priority (tier); el sort es estable → a igual tier queda el orden score-desc
+    for v in channels.values():
+        v["alt_sources"].sort(key=lambda a: a["priority"])
+    alive = scored  # compat con stats/resumen de abajo
 
     # --- Guards anti-desastre: NUNCA sobrescribir el JSON bueno con vacío/degradado ---
     if fetched_ok == 0 or not channels:
@@ -232,9 +308,12 @@ def main():
         if prev_n and len(channels) < prev_n * 0.5:
             print(f"[FATAL] caída brusca {prev_n}->{len(channels)} canales (>50%) -> no escribo", file=sys.stderr)
             sys.exit(1)
-        # No reescribir si los canales son idénticos (evita commit cada 3h por el timestamp).
-        if prev.get("channels") == channels:
-            print("Sin cambios reales en channels -> no reescribo")
+        # No reescribir si las FUENTES son idénticas (ignora metadatos volátiles: bitrate/resolución medidos
+        # varían run-a-run). Evita un commit cada 3h cuando el pool real no cambió.
+        def _sig(chs): return {s: [(a.get("url"), a.get("priority")) for a in v.get("alt_sources", [])]
+                               for s, v in chs.items()}
+        if _sig(prev.get("channels", {})) == _sig(channels):
+            print("Sin cambios reales en las fuentes -> no reescribo")
             return
 
     out = {

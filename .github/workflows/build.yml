@@ -1,8 +1,9 @@
 name: Build fallback_sports.json
 
 on:
-  schedule:
-    - cron: '0 */3 * * *'   # cada 3 horas
+  # schedule deshabilitado: el cron corria desde IP de datacenter (EEUU) y medía mal los
+  # restreamers AR -> la guarda frenaba y mandaba mails de error. El pool se arma LOCAL
+  # desde la conexión argentina. Queda solo manual (workflow_dispatch) y al cambiar el script.
   workflow_dispatch:         # correr a mano desde la pestaña Actions
   push:
     paths:

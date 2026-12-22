@@ -1,0 +1,1174 @@
+{
+ "generated_at": "2026-12-19T20:57:54Z",
+ "by_sid": {
+  "deporte de argentina/deportv": {
+   "anchors": [
+    {
+     "url": "http://190.7.19.206:8098/play/a0n5/index.m3u8",
+     "frames": 40
+    },
+    {
+     "url": "http://200.219.40.1:8000/play/a06h/index.m3u8",
+     "frames": 40
+    }
+   ],
+   "anchor_src": "AR_CORE",
+   "cands": [
+    {
+     "url": "http://190.7.19.206:8098/play/a0n5/index.m3u8",
+     "host": "190.7.19.206:8098",
+     "tier": "AR_CORE",
+     "headers": null,
+     "score": 64.8,
+     "frames": 40,
+     "corr": 1.0,
+     "mad": 0.0,
+     "near": 40,
+     "match": true
+    },
+    {
+     "url": "http://200.219.40.1:8000/play/a06h/index.m3u8",
+     "host": "200.219.40.1:8000",
+     "tier": "AR_CORE",
+     "headers": null,
+     "score": 64.8,
+     "frames": 40,
+     "corr": 1.0,
+     "mad": 0.0,
+     "near": 40,
+     "match": true
+    },
+    {
+     "url": "http://45.188.229.33:8000/play/a1cq/index.m3u8",
+     "host": "45.188.229.33:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 61.7,
+     "frames": 40,
+     "corr": 1.0,
+     "mad": 0.0,
+     "near": 40,
+     "match": true
+    }
+   ]
+  },
+  "deporte de argentina/espn": {
+   "anchors": [
+    {
+     "url": "http://190.7.19.206:8098/play/a0oz/index.m3u8",
+     "frames": 40
+    },
+    {
+     "url": "http://200.219.40.1:8000/play/a05a/index.m3u8",
+     "frames": 40
+    }
+   ],
+   "anchor_src": "AR_CORE",
+   "cands": [
+    {
+     "url": "http://190.7.19.206:8098/play/a0oz/index.m3u8",
+     "host": "190.7.19.206:8098",
+     "tier": "AR_CORE",
+     "headers": null,
+     "score": 66.5,
+     "frames": 40,
+     "corr": 1.0,
+     "mad": 0.0,
+     "near": 40,
+     "match": true
+    },
+    {
+     "url": "http://200.219.40.1:8000/play/a05a/index.m3u8",
+     "host": "200.219.40.1:8000",
+     "tier": "AR_CORE",
+     "headers": null,
+     "score": 66.3,
+     "frames": 40,
+     "corr": 1.0,
+     "mad": 0.0,
+     "near": 40,
+     "match": true
+    },
+    {
+     "url": "http://192.141.98.91:8000/play/a1z3/index.m3u8",
+     "host": "192.141.98.91:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 64.8,
+     "frames": 40,
+     "corr": 0.2606,
+     "mad": 43.87,
+     "near": 0,
+     "match": false
+    },
+    {
+     "url": "http://192.141.98.91:8000/play/a1ly/index.m3u8",
+     "host": "192.141.98.91:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 64.5,
+     "frames": 40,
+     "corr": 0.2462,
+     "mad": 37.34,
+     "near": 0,
+     "match": false
+    },
+    {
+     "url": "http://192.141.98.91:8000/play/a1qe/index.m3u8",
+     "host": "192.141.98.91:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 64.4,
+     "frames": 40,
+     "corr": 0.2614,
+     "mad": 35.31,
+     "near": 0,
+     "match": false
+    },
+    {
+     "url": "http://177.53.153.207:8000/play/a00j/index.m3u8",
+     "host": "177.53.153.207:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 64.1,
+     "frames": 40,
+     "corr": 1.0,
+     "mad": 0.0,
+     "near": 35,
+     "match": true
+    },
+    {
+     "url": "http://38.224.231.176:8000/play/a0e6/index.m3u8",
+     "host": "38.224.231.176:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 64.0,
+     "frames": 40,
+     "corr": 0.2634,
+     "mad": 43.63,
+     "near": 0,
+     "match": false
+    },
+    {
+     "url": "http://45.186.254.75:8000/play/a07x/index.m3u8",
+     "host": "45.186.254.75:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 63.9,
+     "frames": 40,
+     "corr": 0.2361,
+     "mad": 43.92,
+     "near": 0,
+     "match": false
+    }
+   ]
+  },
+  "deporte de argentina/espn 2": {
+   "anchors": [
+    {
+     "url": "http://190.7.19.206:8098/play/a0oy/index.m3u8",
+     "frames": 40
+    },
+    {
+     "url": "http://200.219.40.1:8000/play/a059/index.m3u8",
+     "frames": 40
+    }
+   ],
+   "anchor_src": "AR_CORE",
+   "cands": [
+    {
+     "url": "http://190.7.19.206:8098/play/a0oy/index.m3u8",
+     "host": "190.7.19.206:8098",
+     "tier": "AR_CORE",
+     "headers": null,
+     "score": 66.5,
+     "frames": 40,
+     "corr": 1.0,
+     "mad": 0.0,
+     "near": 40,
+     "match": true
+    },
+    {
+     "url": "http://167.249.29.104:8000/play/a08y/index.m3u8",
+     "host": "167.249.29.104:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 65.9,
+     "frames": 40,
+     "corr": 0.4777,
+     "mad": 49.41,
+     "near": 0,
+     "match": false
+    },
+    {
+     "url": "http://200.219.40.1:8000/play/a059/index.m3u8",
+     "host": "200.219.40.1:8000",
+     "tier": "AR_CORE",
+     "headers": null,
+     "score": 65.5,
+     "frames": 40,
+     "corr": 1.0,
+     "mad": 0.0,
+     "near": 40,
+     "match": true
+    },
+    {
+     "url": "http://177.53.153.207:8000/play/a00i/index.m3u8",
+     "host": "177.53.153.207:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 64.6,
+     "frames": 40,
+     "corr": 1.0,
+     "mad": 0.0,
+     "near": 30,
+     "match": true
+    },
+    {
+     "url": "http://45.186.254.75:8000/play/a0ah/index.m3u8",
+     "host": "45.186.254.75:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 64.5,
+     "frames": 40,
+     "corr": 0.4616,
+     "mad": 44.01,
+     "near": 0,
+     "match": false
+    },
+    {
+     "url": "http://192.141.98.91:8000/play/a206/index.m3u8",
+     "host": "192.141.98.91:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 64.1,
+     "frames": 40,
+     "corr": 0.4673,
+     "mad": 49.16,
+     "near": 0,
+     "match": false
+    },
+    {
+     "url": "http://38.224.231.176:8000/play/a02v/index.m3u8",
+     "host": "38.224.231.176:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 63.9,
+     "frames": 40,
+     "corr": 0.4796,
+     "mad": 50.99,
+     "near": 0,
+     "match": false
+    },
+    {
+     "url": "http://38.224.231.176:8000/play/a02a/index.m3u8",
+     "host": "38.224.231.176:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 63.9,
+     "frames": 40,
+     "corr": 0.4777,
+     "mad": 49.41,
+     "near": 0,
+     "match": false
+    }
+   ]
+  },
+  "deporte de argentina/espn 3": {
+   "anchors": [
+    {
+     "url": "http://190.7.19.206:8098/play/a0p0/index.m3u8",
+     "frames": 40
+    },
+    {
+     "url": "http://200.219.40.1:8000/play/a05b/index.m3u8",
+     "frames": 40
+    }
+   ],
+   "anchor_src": "AR_CORE",
+   "cands": [
+    {
+     "url": "http://200.219.40.1:8000/play/a05b/index.m3u8",
+     "host": "200.219.40.1:8000",
+     "tier": "AR_CORE",
+     "headers": null,
+     "score": 66.5,
+     "frames": 40,
+     "corr": 1.0,
+     "mad": 0.0,
+     "near": 40,
+     "match": true
+    },
+    {
+     "url": "http://167.249.29.104:8000/play/a09a/index.m3u8",
+     "host": "167.249.29.104:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 65.9,
+     "frames": 40,
+     "corr": 0.8243,
+     "mad": 11.84,
+     "near": 0,
+     "match": false
+    },
+    {
+     "url": "http://190.7.19.206:8098/play/a0p0/index.m3u8",
+     "host": "190.7.19.206:8098",
+     "tier": "AR_CORE",
+     "headers": null,
+     "score": 65.8,
+     "frames": 40,
+     "corr": 1.0,
+     "mad": 0.0,
+     "near": 40,
+     "match": true
+    },
+    {
+     "url": "http://45.186.254.75:8000/play/a0aj/index.m3u8",
+     "host": "45.186.254.75:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 64.1,
+     "frames": 40,
+     "corr": 0.7191,
+     "mad": 28.33,
+     "near": 0,
+     "match": false
+    },
+    {
+     "url": "http://177.53.153.207:8000/play/a00k/index.m3u8",
+     "host": "177.53.153.207:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 64.0,
+     "frames": 40,
+     "corr": 1.0,
+     "mad": 0.0,
+     "near": 40,
+     "match": true
+    },
+    {
+     "url": "http://192.141.98.91:8000/play/a1ox/index.m3u8",
+     "host": "192.141.98.91:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 64.0,
+     "frames": 39,
+     "corr": 0.7191,
+     "mad": 28.33,
+     "near": 0,
+     "match": false
+    },
+    {
+     "url": "http://38.224.231.176:8000/play/a02k/index.m3u8",
+     "host": "38.224.231.176:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 63.5,
+     "frames": 39,
+     "corr": 0.7191,
+     "mad": 28.33,
+     "near": 0,
+     "match": false
+    },
+    {
+     "url": "http://64.76.72.182:8000/play/a0dj/index.m3u8",
+     "host": "64.76.72.182:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 63.4,
+     "frames": 40,
+     "corr": 0.7029,
+     "mad": 42.3,
+     "near": 0,
+     "match": false
+    }
+   ]
+  },
+  "deporte de argentina/espn 4": {
+   "anchors": [
+    {
+     "url": "http://190.7.19.206:8098/play/a0nv/index.m3u8",
+     "frames": 40
+    },
+    {
+     "url": "http://200.219.40.1:8000/play/a076/index.m3u8",
+     "frames": 40
+    }
+   ],
+   "anchor_src": "AR_CORE",
+   "cands": [
+    {
+     "url": "http://190.7.19.206:8098/play/a0nv/index.m3u8",
+     "host": "190.7.19.206:8098",
+     "tier": "AR_CORE",
+     "headers": null,
+     "score": 66.0,
+     "frames": 40,
+     "corr": 1.0,
+     "mad": 0.0,
+     "near": 40,
+     "match": true
+    },
+    {
+     "url": "http://167.249.29.104:8000/play/a0al/index.m3u8",
+     "host": "167.249.29.104:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 65.1,
+     "frames": 40,
+     "corr": 0.9996,
+     "mad": 0.51,
+     "near": 16,
+     "match": true
+    },
+    {
+     "url": "http://38.224.231.176:8000/play/a03q/index.m3u8",
+     "host": "38.224.231.176:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 64.0,
+     "frames": 40,
+     "corr": 0.9996,
+     "mad": 0.51,
+     "near": 18,
+     "match": true
+    },
+    {
+     "url": "http://200.7.99.59:8000/play/a0le/index.m3u8",
+     "host": "200.7.99.59:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 62.6,
+     "frames": 40,
+     "corr": 0.9998,
+     "mad": 0.39,
+     "near": 20,
+     "match": true
+    },
+    {
+     "url": "http://45.5.57.132:8000/play/a04i/index.m3u8",
+     "host": "45.5.57.132:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 62.6,
+     "frames": 40,
+     "corr": 0.9998,
+     "mad": 0.41,
+     "near": 19,
+     "match": true
+    },
+    {
+     "url": "http://45.188.229.33:8000/play/a10g/index.m3u8",
+     "host": "45.188.229.33:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 62.4,
+     "frames": 40,
+     "corr": 0.9996,
+     "mad": 0.51,
+     "near": 11,
+     "match": true
+    },
+    {
+     "url": "http://45.5.117.57:8200/play/a01g/index.m3u8",
+     "host": "45.5.117.57:8200",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 62.2,
+     "frames": 40,
+     "corr": 0.4841,
+     "mad": 47.9,
+     "near": 0,
+     "match": false
+    },
+    {
+     "url": "http://190.60.60.114:8000/play/a02w/index.m3u8",
+     "host": "190.60.60.114:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 62.1,
+     "frames": 40,
+     "corr": 0.9998,
+     "mad": 0.41,
+     "near": 18,
+     "match": true
+    }
+   ]
+  },
+  "deporte de argentina/espn premium": {
+   "anchors": [
+    {
+     "url": "http://190.7.19.206:8098/play/a0nx/index.m3u8",
+     "frames": 40
+    },
+    {
+     "url": "http://200.219.40.1:8000/play/a078/index.m3u8",
+     "frames": 40
+    }
+   ],
+   "anchor_src": "AR_CORE",
+   "cands": [
+    {
+     "url": "http://200.219.40.1:8000/play/a078/index.m3u8",
+     "host": "200.219.40.1:8000",
+     "tier": "AR_CORE",
+     "headers": null,
+     "score": 66.4,
+     "frames": 40,
+     "corr": 1.0,
+     "mad": 0.0,
+     "near": 40,
+     "match": true
+    },
+    {
+     "url": "http://190.7.19.206:8098/play/a0nx/index.m3u8",
+     "host": "190.7.19.206:8098",
+     "tier": "AR_CORE",
+     "headers": null,
+     "score": 65.3,
+     "frames": 40,
+     "corr": 1.0,
+     "mad": 0.0,
+     "near": 40,
+     "match": true
+    },
+    {
+     "url": "http://45.186.254.75:8000/play/a0a7/index.m3u8",
+     "host": "45.186.254.75:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 65.1,
+     "frames": 40,
+     "corr": 0.395,
+     "mad": 53.37,
+     "near": 0,
+     "match": false
+    },
+    {
+     "url": "http://167.249.29.104:8000/play/a09y/index.m3u8",
+     "host": "167.249.29.104:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 64.7,
+     "frames": 40,
+     "corr": 0.395,
+     "mad": 53.37,
+     "near": 0,
+     "match": false
+    },
+    {
+     "url": "http://192.141.98.91:8000/play/a1zx/index.m3u8",
+     "host": "192.141.98.91:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 64.1,
+     "frames": 40,
+     "corr": 0.3913,
+     "mad": 54.94,
+     "near": 0,
+     "match": false
+    },
+    {
+     "url": "http://192.141.98.91:8000/play/a1ph/index.m3u8",
+     "host": "192.141.98.91:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 64.1,
+     "frames": 40,
+     "corr": 0.395,
+     "mad": 53.37,
+     "near": 0,
+     "match": false
+    },
+    {
+     "url": "http://38.224.231.176:8000/play/a03a/index.m3u8",
+     "host": "38.224.231.176:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 64.0,
+     "frames": 40,
+     "corr": 0.395,
+     "mad": 53.37,
+     "near": 0,
+     "match": false
+    },
+    {
+     "url": "http://64.76.72.182:8000/play/a0cx/index.m3u8",
+     "host": "64.76.72.182:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 63.9,
+     "frames": 40,
+     "corr": 0.6233,
+     "mad": 50.71,
+     "near": 0,
+     "match": false
+    }
+   ]
+  },
+  "deporte de argentina/fox sports": {
+   "anchors": [
+    {
+     "url": "http://190.7.19.206:8098/play/a0nw/index.m3u8",
+     "frames": 40
+    },
+    {
+     "url": "http://200.219.40.1:8000/play/a07j/index.m3u8",
+     "frames": 40
+    }
+   ],
+   "anchor_src": "AR_CORE",
+   "cands": [
+    {
+     "url": "http://190.7.19.206:8098/play/a0nw/index.m3u8",
+     "host": "190.7.19.206:8098",
+     "tier": "AR_CORE",
+     "headers": null,
+     "score": 66.3,
+     "frames": 40,
+     "corr": 1.0,
+     "mad": 0.0,
+     "near": 40,
+     "match": true
+    },
+    {
+     "url": "http://200.219.40.1:8000/play/a07j/index.m3u8",
+     "host": "200.219.40.1:8000",
+     "tier": "AR_CORE",
+     "headers": null,
+     "score": 66.3,
+     "frames": 40,
+     "corr": 1.0,
+     "mad": 0.0,
+     "near": 40,
+     "match": true
+    },
+    {
+     "url": "http://177.53.153.207:8000/play/a008/index.m3u8",
+     "host": "177.53.153.207:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 64.6,
+     "frames": 40,
+     "corr": 1.0,
+     "mad": 0.0,
+     "near": 33,
+     "match": true
+    }
+   ]
+  },
+  "deporte de argentina/fox sports 2": {
+   "anchors": [
+    {
+     "url": "http://190.7.19.206:8098/play/a0p1/index.m3u8",
+     "frames": 40
+    },
+    {
+     "url": "http://200.219.40.1:8000/play/a05c/index.m3u8",
+     "frames": 40
+    }
+   ],
+   "anchor_src": "AR_CORE",
+   "cands": [
+    {
+     "url": "http://190.7.19.206:8098/play/a0p1/index.m3u8",
+     "host": "190.7.19.206:8098",
+     "tier": "AR_CORE",
+     "headers": null,
+     "score": 65.7,
+     "frames": 40,
+     "corr": 1.0,
+     "mad": 0.0,
+     "near": 40,
+     "match": true
+    },
+    {
+     "url": "http://200.219.40.1:8000/play/a05c/index.m3u8",
+     "host": "200.219.40.1:8000",
+     "tier": "AR_CORE",
+     "headers": null,
+     "score": 64.8,
+     "frames": 40,
+     "corr": 1.0,
+     "mad": 0.0,
+     "near": 40,
+     "match": true
+    },
+    {
+     "url": "http://45.188.229.33:8000/play/a1ae/index.m3u8",
+     "host": "45.188.229.33:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 62.4,
+     "frames": 40,
+     "corr": 1.0,
+     "mad": 0.0,
+     "near": 40,
+     "match": true
+    },
+    {
+     "url": "http://181.115.239.66:8000/play/a00p/index.m3u8",
+     "host": "181.115.239.66:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 62.3,
+     "frames": 40,
+     "corr": 1.0,
+     "mad": 0.0,
+     "near": 34,
+     "match": true
+    },
+    {
+     "url": "http://45.188.229.33:8000/play/a1b1/index.m3u8",
+     "host": "45.188.229.33:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 61.9,
+     "frames": 40,
+     "corr": 1.0,
+     "mad": 0.0,
+     "near": 32,
+     "match": true
+    },
+    {
+     "url": "http://177.53.153.207:8000/play/a006/index.m3u8",
+     "host": "177.53.153.207:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 59.9,
+     "frames": 40,
+     "corr": 1.0,
+     "mad": 0.0,
+     "near": 40,
+     "match": true
+    },
+    {
+     "url": "http://45.185.163.75:8000/play/a0hk/index.m3u8",
+     "host": "45.185.163.75:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 47.3,
+     "frames": 0,
+     "corr": null,
+     "mad": null,
+     "near": 0,
+     "match": false
+    }
+   ]
+  },
+  "deporte de argentina/fox sports 3": {
+   "anchors": [
+    {
+     "url": "http://190.7.19.206:8098/play/a0mo/index.m3u8",
+     "frames": 40
+    },
+    {
+     "url": "http://200.219.40.1:8000/play/a02t/index.m3u8",
+     "frames": 40
+    }
+   ],
+   "anchor_src": "AR_CORE",
+   "cands": [
+    {
+     "url": "http://200.219.40.1:8000/play/a02t/index.m3u8",
+     "host": "200.219.40.1:8000",
+     "tier": "AR_CORE",
+     "headers": null,
+     "score": 65.9,
+     "frames": 40,
+     "corr": 1.0,
+     "mad": 0.0,
+     "near": 40,
+     "match": true
+    },
+    {
+     "url": "http://181.115.239.66:8000/play/a012/index.m3u8",
+     "host": "181.115.239.66:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 62.6,
+     "frames": 40,
+     "corr": 1.0,
+     "mad": 0.0,
+     "near": 40,
+     "match": true
+    },
+    {
+     "url": "http://190.7.19.206:8098/play/a0mo/index.m3u8",
+     "host": "190.7.19.206:8098",
+     "tier": "AR_CORE",
+     "headers": null,
+     "score": 49.0,
+     "frames": 40,
+     "corr": 1.0,
+     "mad": 0.0,
+     "near": 40,
+     "match": true
+    },
+    {
+     "url": "http://45.185.163.75:8000/play/a0hj/index.m3u8",
+     "host": "45.185.163.75:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 49.0,
+     "frames": 40,
+     "corr": 0.9877,
+     "mad": 2.2,
+     "near": 28,
+     "match": true
+    }
+   ]
+  },
+  "deporte de argentina/tnt sports premium": {
+   "anchors": [
+    {
+     "url": "http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1090608&extension=m3u8",
+     "frames": 10
+    },
+    {
+     "url": "http://205.235.6.29:8000/play/a104/index.m3u8?hls",
+     "frames": 40
+    },
+    {
+     "url": "http://190.83.15.112:8000/play/a09e/index.m3u8",
+     "frames": 40
+    }
+   ],
+   "anchor_src": "fallback_vigente",
+   "cands": [
+    {
+     "url": "http://167.249.29.104:8000/play/a09o/index.m3u8",
+     "host": "167.249.29.104:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 66.3,
+     "frames": 40,
+     "corr": 0.833,
+     "mad": 20.59,
+     "near": 0,
+     "match": false
+    },
+    {
+     "url": "http://167.249.29.104:8000/play/a09h/index.m3u8",
+     "host": "167.249.29.104:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 66.2,
+     "frames": 40,
+     "corr": 0.9993,
+     "mad": 0.87,
+     "near": 33,
+     "match": true
+    },
+    {
+     "url": "http://192.141.98.91:8000/play/a0of/index.m3u8",
+     "host": "192.141.98.91:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 64.1,
+     "frames": 40,
+     "corr": 1.0,
+     "mad": 0.0,
+     "near": 34,
+     "match": true
+    },
+    {
+     "url": "http://192.141.98.91:8000/play/a1zw/index.m3u8",
+     "host": "192.141.98.91:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 63.7,
+     "frames": 40,
+     "corr": 0.999,
+     "mad": 0.59,
+     "near": 29,
+     "match": true
+    },
+    {
+     "url": "http://38.224.231.176:8000/play/a02u/index.m3u8",
+     "host": "38.224.231.176:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 63.6,
+     "frames": 40,
+     "corr": 1.0,
+     "mad": 0.0,
+     "near": 37,
+     "match": true
+    },
+    {
+     "url": "http://64.76.72.182:8000/play/a06b/index.m3u8",
+     "host": "64.76.72.182:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 63.4,
+     "frames": 40,
+     "corr": 0.9994,
+     "mad": 0.96,
+     "near": 14,
+     "match": true
+    },
+    {
+     "url": "http://45.5.57.132:8000/play/a04u/index.m3u8",
+     "host": "45.5.57.132:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 63.3,
+     "frames": 40,
+     "corr": 1.0,
+     "mad": 0.0,
+     "near": 30,
+     "match": true
+    },
+    {
+     "url": "http://181.115.239.66:8000/play/a060/index.m3u8",
+     "host": "181.115.239.66:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 63.1,
+     "frames": 40,
+     "corr": 1.0,
+     "mad": 0.0,
+     "near": 27,
+     "match": true
+    }
+   ]
+  },
+  "deporte de argentina/tyc sports": {
+   "anchors": [
+    {
+     "url": "http://190.7.19.206:8098/play/a0mn/index.m3u8",
+     "frames": 40
+    },
+    {
+     "url": "http://200.219.40.1:8000/play/a02s/index.m3u8",
+     "frames": 40
+    }
+   ],
+   "anchor_src": "AR_CORE",
+   "cands": [
+    {
+     "url": "http://200.219.40.1:8000/play/a02s/index.m3u8",
+     "host": "200.219.40.1:8000",
+     "tier": "AR_CORE",
+     "headers": null,
+     "score": 66.2,
+     "frames": 40,
+     "corr": 1.0,
+     "mad": 0.0,
+     "near": 40,
+     "match": true
+    },
+    {
+     "url": "http://190.7.19.206:8098/play/a0mn/index.m3u8",
+     "host": "190.7.19.206:8098",
+     "tier": "AR_CORE",
+     "headers": null,
+     "score": 65.9,
+     "frames": 40,
+     "corr": 1.0,
+     "mad": 0.0,
+     "near": 40,
+     "match": true
+    },
+    {
+     "url": "http://181.232.188.21:8282/play/a05h/index.m3u8",
+     "host": "181.232.188.21:8282",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 64.8,
+     "frames": 40,
+     "corr": 0.9965,
+     "mad": 4.16,
+     "near": 25,
+     "match": true
+    },
+    {
+     "url": "http://177.53.153.207:8000/play/a005/index.m3u8",
+     "host": "177.53.153.207:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 64.7,
+     "frames": 40,
+     "corr": 1.0,
+     "mad": 0.0,
+     "near": 40,
+     "match": true
+    },
+    {
+     "url": "http://192.141.98.91:8000/play/a1y9/index.m3u8",
+     "host": "192.141.98.91:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 64.7,
+     "frames": 40,
+     "corr": 0.9598,
+     "mad": 13.3,
+     "near": 9,
+     "match": true
+    },
+    {
+     "url": "http://38.224.231.176:8000/play/a0e0/index.m3u8",
+     "host": "38.224.231.176:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 63.9,
+     "frames": 40,
+     "corr": 0.9912,
+     "mad": 11.84,
+     "near": 22,
+     "match": true
+    },
+    {
+     "url": "http://45.5.57.132:8000/play/a09b/index.m3u8",
+     "host": "45.5.57.132:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 63.6,
+     "frames": 40,
+     "corr": 0.9785,
+     "mad": 12.58,
+     "near": 12,
+     "match": true
+    },
+    {
+     "url": "http://64.76.72.182:8000/play/a0hj/index.m3u8",
+     "host": "64.76.72.182:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 63.5,
+     "frames": 40,
+     "corr": 0.4324,
+     "mad": 28.09,
+     "near": 0,
+     "match": false
+    }
+   ]
+  },
+  "dsports/dsports": {
+   "anchors": [
+    {
+     "url": "http://190.7.19.206:8098/play/a0qn/index.m3u8",
+     "frames": 40
+    }
+   ],
+   "anchor_src": "AR_CORE",
+   "cands": [
+    {
+     "url": "http://190.7.19.206:8098/play/a0qn/index.m3u8",
+     "host": "190.7.19.206:8098",
+     "tier": "AR_CORE",
+     "headers": null,
+     "score": 66.0,
+     "frames": 40,
+     "corr": 1.0,
+     "mad": 0.0,
+     "near": 40,
+     "match": true
+    },
+    {
+     "url": "http://45.186.254.75:8000/play/a0en/index.m3u8",
+     "host": "45.186.254.75:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 64.5,
+     "frames": 40,
+     "corr": 0.4432,
+     "mad": 38.52,
+     "near": 0,
+     "match": false
+    },
+    {
+     "url": "http://38.224.231.176:8000/play/a08d/index.m3u8",
+     "host": "38.224.231.176:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 64.0,
+     "frames": 40,
+     "corr": 0.9962,
+     "mad": 9.48,
+     "near": 18,
+     "match": true
+    },
+    {
+     "url": "http://64.76.72.182:8000/play/a03e/index.m3u8",
+     "host": "64.76.72.182:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 63.9,
+     "frames": 40,
+     "corr": 0.3569,
+     "mad": 42.09,
+     "near": 0,
+     "match": false
+    },
+    {
+     "url": "http://191.97.62.126:9000/play/a0nw/index.m3u8",
+     "host": "191.97.62.126:9000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 62.7,
+     "frames": 40,
+     "corr": 0.9335,
+     "mad": 17.55,
+     "near": 1,
+     "match": false
+    },
+    {
+     "url": "http://45.188.229.33:8000/play/a1iw/index.m3u8",
+     "host": "45.188.229.33:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 62.6,
+     "frames": 40,
+     "corr": 1.0,
+     "mad": 0.0,
+     "near": 24,
+     "match": true
+    }
+   ]
+  },
+  "dsports/dsports +": {
+   "anchors": [],
+   "anchor_src": "fallback_vigente",
+   "cands": [],
+   "note": "sin_anclas_o_cands"
+  },
+  "dsports/dsports 2": {
+   "anchors": [
+    {
+     "url": "http://190.7.19.206:8098/play/a0qm/index.m3u8",
+     "frames": 40
+    }
+   ],
+   "anchor_src": "AR_CORE",
+   "cands": [
+    {
+     "url": "http://190.7.19.206:8098/play/a0qm/index.m3u8",
+     "host": "190.7.19.206:8098",
+     "tier": "AR_CORE",
+     "headers": null,
+     "score": 66.3,
+     "frames": 40,
+     "corr": 1.0,
+     "mad": 0.0,
+     "near": 40,
+     "match": true
+    },
+    {
+     "url": "http://45.188.229.33:8000/play/a1ix/index.m3u8",
+     "host": "45.188.229.33:8000",
+     "tier": "AR_PACKAGE",
+     "headers": null,
+     "score": 62.5,
+     "frames": 40,
+     "corr": 1.0,
+     "mad": 0.0,
+     "near": 40,
+     "match": true
+    }
+   ]
+  }
+ }
+}

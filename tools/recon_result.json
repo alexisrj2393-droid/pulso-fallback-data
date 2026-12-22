@@ -1,0 +1,566 @@
+{
+  "45.5.118.152:8000": {
+    "soft": [
+      "hls-index"
+    ],
+    "subjects": [
+      "/:200",
+      "/play/:404",
+      "/get.php:404",
+      "/player_api.php:404",
+      "/playlist.m3u:200",
+      "/panel/:404",
+      "/status:404",
+      "/stream/:404",
+      "/live/:404",
+      "/api/v1/status:403",
+      "/stat:404",
+      "/version:404"
+    ],
+    "tcp_ms": 171,
+    "dead": false
+  },
+  "45.182.22.53:8000": {
+    "soft": [
+      "hls-index"
+    ],
+    "subjects": [
+      "/:200",
+      "/play/:404",
+      "/get.php:404",
+      "/player_api.php:404",
+      "/playlist.m3u:200",
+      "/panel/:404",
+      "/status:404",
+      "/stream/:404",
+      "/live/:404",
+      "/api/v1/status:403",
+      "/stat:404",
+      "/version:404"
+    ],
+    "tcp_ms": 216,
+    "dead": false
+  },
+  "38.49.138.194:8000": {
+    "soft": [
+      "hls-index"
+    ],
+    "subjects": [
+      "/:200",
+      "/play/:404",
+      "/get.php:404",
+      "/player_api.php:404",
+      "/playlist.m3u:200",
+      "/panel/:404",
+      "/status:404",
+      "/stream/:404",
+      "/live/:404",
+      "/api/v1/status:403",
+      "/stat:404",
+      "/version:404"
+    ],
+    "tcp_ms": 246,
+    "dead": false
+  },
+  "181.232.188.21:8282": {
+    "soft": [
+      "hls-index"
+    ],
+    "subjects": [
+      "/:200",
+      "/play/:404",
+      "/get.php:404",
+      "/player_api.php:404",
+      "/playlist.m3u:200",
+      "/panel/:404",
+      "/status:404",
+      "/stream/:404",
+      "/live/:404",
+      "/api/v1/status:403",
+      "/stat:404",
+      "/version:404"
+    ],
+    "tcp_ms": 90,
+    "dead": false
+  },
+  "nexusconnects.org:80": {
+    "soft": [],
+    "subjects": [
+      "/:401",
+      "/play/:403",
+      "/get.php:454",
+      "/player_api.php:511",
+      "/playlist.m3u:404",
+      "/panel/:404",
+      "/status:404",
+      "/stream/:404",
+      "/live/:404",
+      "/api/v1/status:404",
+      "/stat:404",
+      "/version:404"
+    ],
+    "tcp_ms": 433,
+    "dead": false
+  },
+  "181.79.87.130:8000": {
+    "soft": [
+      "hls-index"
+    ],
+    "subjects": [
+      "/:200",
+      "/play/:404",
+      "/get.php:404",
+      "/player_api.php:404",
+      "/playlist.m3u:200",
+      "/panel/:404",
+      "/status:404",
+      "/stream/:404",
+      "/live/:404",
+      "/api/v1/status:403",
+      "/stat:404",
+      "/version:404"
+    ],
+    "tcp_ms": 152,
+    "dead": false
+  },
+  "45.186.254.75:8000": {
+    "soft": [
+      "hls-index"
+    ],
+    "subjects": [
+      "/:200",
+      "/play/:404",
+      "/get.php:404",
+      "/player_api.php:404",
+      "/playlist.m3u:200",
+      "/panel/:404",
+      "/status:404",
+      "/stream/:404",
+      "/live/:404",
+      "/api/v1/status:403",
+      "/stat:404",
+      "/version:404"
+    ],
+    "tcp_ms": 119,
+    "dead": false
+  },
+  "amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv:443": {
+    "soft": [],
+    "subjects": [
+      "/:404",
+      "/play/:404",
+      "/get.php:404",
+      "/player_api.php:404",
+      "/playlist.m3u:404",
+      "/panel/:404",
+      "/status:404",
+      "/stream/:404",
+      "/live/:404",
+      "/api/v1/status:404",
+      "/stat:404",
+      "/version:404"
+    ],
+    "tcp_ms": 158,
+    "dead": false
+  },
+  "181.224.255.210:8001": {
+    "soft": [
+      "hls-index"
+    ],
+    "subjects": [
+      "/:200",
+      "/play/:404",
+      "/get.php:404",
+      "/player_api.php:404",
+      "/playlist.m3u:200",
+      "/panel/:404",
+      "/status:404",
+      "/stream/:404",
+      "/live/:404",
+      "/api/v1/status:403",
+      "/stat:404",
+      "/version:404"
+    ],
+    "tcp_ms": 117,
+    "dead": false
+  },
+  "45.184.109.10:80": {
+    "soft": [
+      "nginx"
+    ],
+    "subjects": [
+      "/:200",
+      "/play/:404",
+      "/get.php:404",
+      "/player_api.php:404",
+      "/playlist.m3u:404",
+      "/panel/:404",
+      "/status:403",
+      "/stream/:404",
+      "/live/:404",
+      "/api/v1/status:404",
+      "/stat:404",
+      "/version:404"
+    ],
+    "tcp_ms": 98,
+    "dead": false
+  },
+  "45.172.218.130:8000": {
+    "soft": [
+      "hls-index"
+    ],
+    "subjects": [
+      "/:200",
+      "/play/:404",
+      "/get.php:404",
+      "/player_api.php:404",
+      "/playlist.m3u:200",
+      "/panel/:404",
+      "/status:404",
+      "/stream/:404",
+      "/live/:404",
+      "/api/v1/status:403",
+      "/stat:404",
+      "/version:404"
+    ],
+    "tcp_ms": 161,
+    "dead": false
+  },
+  "205.235.6.29:8000": {
+    "soft": [
+      "hls-index",
+      "xtream"
+    ],
+    "subjects": [
+      "/:200",
+      "/play/:404",
+      "/get.php:404",
+      "/player_api.php:404",
+      "/playlist.m3u:200",
+      "/panel/:404",
+      "/status:404",
+      "/stream/:404",
+      "/live/:404",
+      "/api/v1/status:403",
+      "/stat:404",
+      "/version:404"
+    ],
+    "tcp_ms": 145,
+    "dead": false
+  },
+  "181.224.200.5:2277": {
+    "soft": [
+      "hls-index"
+    ],
+    "subjects": [
+      "/:200",
+      "/play/:404",
+      "/get.php:404",
+      "/player_api.php:404",
+      "/playlist.m3u:200",
+      "/panel/:404",
+      "/status:404",
+      "/stream/:404",
+      "/live/:404",
+      "/api/v1/status:403",
+      "/stat:404",
+      "/version:404"
+    ],
+    "tcp_ms": 205,
+    "dead": false
+  },
+  "190.60.60.114:8000": {
+    "soft": [
+      "hls-index"
+    ],
+    "subjects": [
+      "/:200",
+      "/play/:404",
+      "/get.php:404",
+      "/player_api.php:404",
+      "/playlist.m3u:200",
+      "/panel/:404",
+      "/status:404",
+      "/stream/:404",
+      "/live/:404",
+      "/api/v1/status:403",
+      "/stat:404",
+      "/version:404"
+    ],
+    "tcp_ms": 183,
+    "dead": false
+  },
+  "199.188.103.176:8000": {
+    "soft": [
+      "hls-index"
+    ],
+    "subjects": [
+      "/:TimeoutError",
+      "/play/:404",
+      "/get.php:404",
+      "/player_api.php:404",
+      "/playlist.m3u:200",
+      "/panel/:404",
+      "/status:404",
+      "/stream/:404",
+      "/live/:404",
+      "/api/v1/status:403",
+      "/stat:404",
+      "/version:404"
+    ],
+    "tcp_ms": 393,
+    "dead": false
+  },
+  "45.188.229.33:8000": {
+    "soft": [
+      "hls-index"
+    ],
+    "subjects": [
+      "/:200",
+      "/play/:404",
+      "/get.php:404",
+      "/player_api.php:404",
+      "/playlist.m3u:200",
+      "/panel/:404",
+      "/status:404",
+      "/stream/:404",
+      "/live/:404",
+      "/api/v1/status:403",
+      "/stat:404",
+      "/version:404"
+    ],
+    "tcp_ms": 135,
+    "dead": false
+  },
+  "38.252.208.34:40000": {
+    "soft": [
+      "hls-index"
+    ],
+    "subjects": [
+      "/:200",
+      "/play/:404",
+      "/get.php:404",
+      "/player_api.php:404",
+      "/playlist.m3u:200",
+      "/panel/:404",
+      "/status:404",
+      "/stream/:404",
+      "/live/:404",
+      "/api/v1/status:403",
+      "/stat:404",
+      "/version:404"
+    ],
+    "tcp_ms": 88,
+    "dead": false
+  },
+  "201.240.104.137:8000": {
+    "soft": [
+      "hls-index"
+    ],
+    "subjects": [
+      "/:200",
+      "/play/:404",
+      "/get.php:404",
+      "/player_api.php:404",
+      "/playlist.m3u:200",
+      "/panel/:404",
+      "/status:404",
+      "/stream/:404",
+      "/live/:404",
+      "/api/v1/status:403",
+      "/stat:404",
+      "/version:404"
+    ],
+    "tcp_ms": 130,
+    "dead": false
+  },
+  "190.83.15.112:8000": {
+    "soft": [
+      "hls-index"
+    ],
+    "subjects": [
+      "/:200",
+      "/play/:404",
+      "/get.php:404",
+      "/player_api.php:404",
+      "/playlist.m3u:200",
+      "/panel/:404",
+      "/status:404",
+      "/stream/:404",
+      "/live/:404",
+      "/api/v1/status:403",
+      "/stat:404",
+      "/version:404"
+    ],
+    "tcp_ms": 200,
+    "dead": false
+  },
+  "190.108.83.69:8000": {
+    "soft": [
+      "hls-index"
+    ],
+    "subjects": [
+      "/:200",
+      "/play/:404",
+      "/get.php:404",
+      "/player_api.php:404",
+      "/playlist.m3u:200",
+      "/panel/:404",
+      "/status:404",
+      "/stream/:404",
+      "/live/:404",
+      "/api/v1/status:403",
+      "/stat:404",
+      "/version:404"
+    ],
+    "tcp_ms": 173,
+    "dead": false
+  },
+  "181.119.185.32:8000": {
+    "soft": [
+      "hls-index"
+    ],
+    "subjects": [
+      "/:200",
+      "/play/:404",
+      "/get.php:404",
+      "/player_api.php:404",
+      "/playlist.m3u:200",
+      "/panel/:404",
+      "/status:404",
+      "/stream/:404",
+      "/live/:404",
+      "/api/v1/status:403",
+      "/stat:404",
+      "/version:404"
+    ],
+    "tcp_ms": 179,
+    "dead": false
+  },
+  "45.130.161.15:8000": {
+    "soft": [
+      "hls-index"
+    ],
+    "subjects": [
+      "/:200",
+      "/play/:404",
+      "/get.php:404",
+      "/player_api.php:404",
+      "/playlist.m3u:200",
+      "/panel/:404",
+      "/status:404",
+      "/stream/:404",
+      "/live/:404",
+      "/api/v1/status:403",
+      "/stat:404",
+      "/version:404"
+    ],
+    "tcp_ms": 243,
+    "dead": false
+  },
+  "181.66.249.246:8000": {
+    "soft": [
+      "hls-index"
+    ],
+    "subjects": [
+      "/:200",
+      "/play/:404",
+      "/get.php:404",
+      "/player_api.php:404",
+      "/playlist.m3u:200",
+      "/panel/:404",
+      "/status:404",
+      "/stream/:404",
+      "/live/:404",
+      "/api/v1/status:403",
+      "/stat:404",
+      "/version:404"
+    ],
+    "tcp_ms": 175,
+    "dead": false
+  },
+  "190.119.218.82:8000": {
+    "soft": [
+      "hls-index"
+    ],
+    "subjects": [
+      "/:200",
+      "/play/:404",
+      "/get.php:404",
+      "/player_api.php:404",
+      "/playlist.m3u:200",
+      "/panel/:404",
+      "/status:404",
+      "/stream/:404",
+      "/live/:404",
+      "/api/v1/status:403",
+      "/stat:404",
+      "/version:404"
+    ],
+    "tcp_ms": 127,
+    "dead": false
+  },
+  "64.76.72.182:8000": {
+    "soft": [
+      "hls-index"
+    ],
+    "subjects": [
+      "/:200",
+      "/play/:404",
+      "/get.php:404",
+      "/player_api.php:404",
+      "/playlist.m3u:200",
+      "/panel/:404",
+      "/status:404",
+      "/stream/:404",
+      "/live/:404",
+      "/api/v1/status:403",
+      "/stat:404",
+      "/version:404"
+    ],
+    "tcp_ms": 111,
+    "dead": false
+  },
+  "177.53.153.207:8000": {
+    "soft": [
+      "hls-index"
+    ],
+    "subjects": [
+      "/:200",
+      "/play/:404",
+      "/get.php:404",
+      "/player_api.php:404",
+      "/playlist.m3u:200",
+      "/panel/:404",
+      "/status:404",
+      "/stream/:404",
+      "/live/:404",
+      "/api/v1/status:403",
+      "/stat:404",
+      "/version:404"
+    ],
+    "tcp_ms": 83,
+    "dead": false
+  },
+  "181.115.239.66:8000": {
+    "soft": [
+      "hls-index"
+    ],
+    "subjects": [
+      "/:200",
+      "/play/:404",
+      "/get.php:404",
+      "/player_api.php:404",
+      "/playlist.m3u:200",
+      "/panel/:404",
+      "/status:404",
+      "/stream/:404",
+      "/live/:404",
+      "/api/v1/status:403",
+      "/stat:404",
+      "/version:404"
+    ],
+    "tcp_ms": 155,
+    "dead": false
+  }
+}

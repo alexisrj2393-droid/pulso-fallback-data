@@ -1,0 +1,2709 @@
+{
+ "138.99.179.64:8000": {
+  "tier": "OTHER",
+  "ar_cats": [
+   "trece"
+  ],
+  "fo_cats": [
+   "cl",
+   "mx",
+   "pe",
+   "us"
+  ],
+  "ar_n": 1,
+  "fo_n": 4,
+  "cc": "PE",
+  "geo": {
+   "cc": "PE",
+   "country": "Peru",
+   "isp": "Fibramax TEL S.A.C."
+  }
+ },
+ "152.231.29.139:8000": {
+  "tier": "OTHER",
+  "ar_cats": [],
+  "fo_cats": [
+   "cl",
+   "co",
+   "ec",
+   "mx",
+   "us"
+  ],
+  "ar_n": 0,
+  "fo_n": 5,
+  "cc": "CO",
+  "geo": {
+   "cc": "CO",
+   "country": "Colombia",
+   "isp": "Ufinet Panama S.A."
+  }
+ },
+ "158.172.217.18:8000": {
+  "tier": "AR_WEAK",
+  "ar_cats": [
+   "telefe",
+   "tyc"
+  ],
+  "fo_cats": [
+   "co",
+   "mx",
+   "pe",
+   "py",
+   "us"
+  ],
+  "ar_n": 2,
+  "fo_n": 5,
+  "cc": "PY",
+  "geo": {
+   "cc": "PY",
+   "country": "Paraguay",
+   "isp": "Ufinet Panama S.A."
+  }
+ },
+ "166.1.69.254:8000": {
+  "tier": "AR_WEAK",
+  "ar_cats": [
+   "america",
+   "tyc"
+  ],
+  "fo_cats": [
+   "cl",
+   "co",
+   "mx",
+   "pe",
+   "us",
+   "ve"
+  ],
+  "ar_n": 2,
+  "fo_n": 6,
+  "cc": "VE",
+  "geo": {
+   "cc": "VE",
+   "country": "Venezuela",
+   "isp": "Corporacion Gala IT C.A"
+  }
+ },
+ "167.249.23.67:8000": {
+  "tier": "AR_WEAK",
+  "ar_cats": [
+   "caras",
+   "telefe"
+  ],
+  "fo_cats": [
+   "co",
+   "cr_gt_hn_sv",
+   "mx",
+   "us",
+   "ve"
+  ],
+  "ar_n": 2,
+  "fo_n": 5,
+  "cc": "SV",
+  "geo": {
+   "cc": "SV",
+   "country": "El Salvador",
+   "isp": "Conective S.a. De C.V."
+  }
+ },
+ "167.249.29.104:8000": {
+  "tier": "AR_PACKAGE",
+  "ar_cats": [
+   "america",
+   "trece",
+   "tyc"
+  ],
+  "fo_cats": [
+   "cl",
+   "co",
+   "mx",
+   "pe",
+   "us"
+  ],
+  "ar_n": 3,
+  "fo_n": 5,
+  "cc": "CL",
+  "geo": {
+   "cc": "CL",
+   "country": "Chile",
+   "isp": "Grupo Metrowan Telecom SPA"
+  }
+ },
+ "167.250.223.26:9998": {
+  "tier": "OTHER",
+  "ar_cats": [
+   "tvpublica"
+  ],
+  "fo_cats": [
+   "co",
+   "cr_gt_hn_sv",
+   "mx",
+   "us",
+   "ve"
+  ],
+  "ar_n": 1,
+  "fo_n": 5,
+  "cc": "GT",
+  "geo": {
+   "cc": "GT",
+   "country": "Guatemala",
+   "isp": "Ufinet Panama S.A."
+  }
+ },
+ "168.194.103.219:2550": {
+  "tier": "OTHER",
+  "ar_cats": [],
+  "fo_cats": [
+   "cl",
+   "mx",
+   "pe",
+   "us"
+  ],
+  "ar_n": 0,
+  "fo_n": 4,
+  "cc": "PE",
+  "geo": {
+   "cc": "PE",
+   "country": "Peru",
+   "isp": "RED INTERCABLE PERU SAC"
+  }
+ },
+ "168.228.44.241:9997": {
+  "tier": "AR_WEAK",
+  "ar_cats": [
+   "canal26",
+   "tvpublica"
+  ],
+  "fo_cats": [
+   "cl",
+   "co",
+   "cr_gt_hn_sv",
+   "ec",
+   "mx",
+   "py",
+   "us",
+   "ve"
+  ],
+  "ar_n": 2,
+  "fo_n": 8,
+  "cc": "HN",
+  "geo": {
+   "cc": "HN",
+   "country": "Honduras",
+   "isp": "CABLE NACIONAL, S.A"
+  }
+ },
+ "170.247.204.9:8000": {
+  "tier": "OTHER",
+  "ar_cats": [],
+  "fo_cats": [
+   "cl"
+  ],
+  "ar_n": 0,
+  "fo_n": 1,
+  "cc": "CL",
+  "geo": {
+   "cc": "CL",
+   "country": "Chile",
+   "isp": "Wircom S.P.A."
+  }
+ },
+ "177.53.152.117:8000": {
+  "tier": "AR_WEAK",
+  "ar_cats": [
+   "america",
+   "trece"
+  ],
+  "fo_cats": [
+   "cl",
+   "ec",
+   "mx",
+   "pe",
+   "us"
+  ],
+  "ar_n": 2,
+  "fo_n": 5,
+  "cc": "PE",
+  "geo": {
+   "cc": "PE",
+   "country": "Peru",
+   "isp": "Moreno Yanoc Nemias Bernardo"
+  }
+ },
+ "177.53.153.207:8000": {
+  "tier": "AR_PACKAGE",
+  "ar_cats": [
+   "america",
+   "cinear",
+   "deportv",
+   "nueve",
+   "otros_ar",
+   "pakapaka",
+   "telefe",
+   "trece",
+   "tvpublica",
+   "tyc"
+  ],
+  "fo_cats": [
+   "pe"
+  ],
+  "ar_n": 10,
+  "fo_n": 1,
+  "cc": "PE",
+  "geo": {
+   "cc": "PE",
+   "country": "Peru",
+   "isp": "Moreno Yanoc Nemias Bernardo"
+  }
+ },
+ "177.53.153.21:8000": {
+  "tier": "AR_WEAK",
+  "ar_cats": [
+   "america",
+   "telefe"
+  ],
+  "fo_cats": [
+   "cl",
+   "co",
+   "cr_gt_hn_sv",
+   "mx",
+   "pe",
+   "us",
+   "ve"
+  ],
+  "ar_n": 2,
+  "fo_n": 7,
+  "cc": "PE",
+  "geo": {
+   "cc": "PE",
+   "country": "Peru",
+   "isp": "Moreno Yanoc Nemias Bernardo"
+  }
+ },
+ "179.1.139.84:8000": {
+  "tier": "OTHER",
+  "ar_cats": [
+   "america"
+  ],
+  "fo_cats": [
+   "cl",
+   "co",
+   "ec",
+   "mx",
+   "pe",
+   "us"
+  ],
+  "ar_n": 1,
+  "fo_n": 6,
+  "cc": "CO",
+  "geo": {
+   "cc": "CO",
+   "country": "Colombia",
+   "isp": "Internexa S.a. E.S.P"
+  }
+ },
+ "179.60.224.196:8000": {
+  "tier": "OTHER",
+  "ar_cats": [],
+  "fo_cats": [
+   "co",
+   "cr_gt_hn_sv",
+   "mx",
+   "us"
+  ],
+  "ar_n": 0,
+  "fo_n": 4,
+  "cc": "GT",
+  "geo": {
+   "cc": "GT",
+   "country": "Guatemala",
+   "isp": "NORTVCOM, SOCIEDAD ANONIMA"
+  }
+ },
+ "181.115.239.66:8000": {
+  "tier": "AR_PACKAGE",
+  "ar_cats": [
+   "america",
+   "cinear",
+   "ciudad",
+   "nueve",
+   "otros_ar",
+   "pakapaka",
+   "tvpublica",
+   "tyc"
+  ],
+  "fo_cats": [
+   "cl",
+   "mx",
+   "pe",
+   "us"
+  ],
+  "ar_n": 8,
+  "fo_n": 4,
+  "cc": "BO",
+  "geo": {
+   "cc": "BO",
+   "country": "Bolivia",
+   "isp": "Entel S.A. - EntelNet"
+  }
+ },
+ "181.119.177.253:8000": {
+  "tier": "OTHER",
+  "ar_cats": [
+   "tvpublica"
+  ],
+  "fo_cats": [
+   "co",
+   "cr_gt_hn_sv",
+   "mx",
+   "us"
+  ],
+  "ar_n": 1,
+  "fo_n": 4,
+  "cc": "GT",
+  "geo": {
+   "cc": "GT",
+   "country": "Guatemala",
+   "isp": "Ufinet Panama S.A."
+  }
+ },
+ "181.119.185.32:8000": {
+  "tier": "OTHER",
+  "ar_cats": [],
+  "fo_cats": [
+   "co",
+   "ec",
+   "mx",
+   "us"
+  ],
+  "ar_n": 0,
+  "fo_n": 4,
+  "cc": "EC",
+  "geo": {
+   "cc": "EC",
+   "country": "Ecuador",
+   "isp": "Ufinet Panama S.A."
+  }
+ },
+ "181.119.215.61:8000": {
+  "tier": "OTHER",
+  "ar_cats": [
+   "tvpublica"
+  ],
+  "fo_cats": [
+   "co",
+   "cr_gt_hn_sv",
+   "mx",
+   "us"
+  ],
+  "ar_n": 1,
+  "fo_n": 4,
+  "cc": "GT",
+  "geo": {
+   "cc": "GT",
+   "country": "Guatemala",
+   "isp": "Ufinet Panama S.A."
+  }
+ },
+ "181.174.228.40:8000": {
+  "tier": "OTHER",
+  "ar_cats": [
+   "america"
+  ],
+  "fo_cats": [
+   "cl",
+   "co",
+   "ec",
+   "mx",
+   "pe",
+   "py",
+   "us"
+  ],
+  "ar_n": 1,
+  "fo_n": 7,
+  "cc": "CO",
+  "geo": {
+   "cc": "CO",
+   "country": "Colombia",
+   "isp": "Sinergy Soluciones Integrales"
+  }
+ },
+ "181.205.205.170:8001": {
+  "tier": "OTHER",
+  "ar_cats": [],
+  "fo_cats": [
+   "cl",
+   "co",
+   "mx",
+   "us"
+  ],
+  "ar_n": 0,
+  "fo_n": 4,
+  "cc": "CO",
+  "geo": {
+   "cc": "CO",
+   "country": "Colombia",
+   "isp": "EPM Telecomunicaciones S.A. E.S.P."
+  }
+ },
+ "181.224.200.5:2277": {
+  "tier": "OTHER",
+  "ar_cats": [
+   "america"
+  ],
+  "fo_cats": [
+   "mx",
+   "pe",
+   "us"
+  ],
+  "ar_n": 1,
+  "fo_n": 3,
+  "cc": "PE",
+  "geo": {
+   "cc": "PE",
+   "country": "Peru",
+   "isp": "Amitel Peru Telecomunicaciones SAC"
+  }
+ },
+ "181.224.255.210:8001": {
+  "tier": "AR_WEAK",
+  "ar_cats": [
+   "america",
+   "telefe"
+  ],
+  "fo_cats": [
+   "mx",
+   "pe",
+   "us"
+  ],
+  "ar_n": 2,
+  "fo_n": 3,
+  "cc": "PE",
+  "geo": {
+   "cc": "PE",
+   "country": "Peru",
+   "isp": "Econocable Media SAC"
+  }
+ },
+ "181.225.101.11:4500": {
+  "tier": "OTHER",
+  "ar_cats": [
+   "telefe"
+  ],
+  "fo_cats": [
+   "cl",
+   "co",
+   "ec",
+   "mx",
+   "pe",
+   "py",
+   "us"
+  ],
+  "ar_n": 1,
+  "fo_n": 7,
+  "cc": "CO",
+  "geo": {
+   "cc": "CO",
+   "country": "Colombia",
+   "isp": "TV AZTECA SUCURSAL COLOMBIA"
+  }
+ },
+ "181.225.68.39:20600": {
+  "tier": "OTHER",
+  "ar_cats": [
+   "trece"
+  ],
+  "fo_cats": [
+   "cl",
+   "co",
+   "ec",
+   "mx",
+   "pe",
+   "us"
+  ],
+  "ar_n": 1,
+  "fo_n": 6,
+  "cc": "CO",
+  "geo": {
+   "cc": "CO",
+   "country": "Colombia",
+   "isp": "Media Commerce Partners S.A"
+  }
+ },
+ "181.225.96.98:8000": {
+  "tier": "OTHER",
+  "ar_cats": [
+   "america"
+  ],
+  "fo_cats": [
+   "cl",
+   "co",
+   "mx",
+   "pe",
+   "us"
+  ],
+  "ar_n": 1,
+  "fo_n": 5,
+  "cc": "CO",
+  "geo": {
+   "cc": "CO",
+   "country": "Colombia",
+   "isp": "TV AZTECA SUCURSAL COLOMBIA"
+  }
+ },
+ "181.232.188.21:8282": {
+  "tier": "AR_PACKAGE",
+  "ar_cats": [
+   "cinear",
+   "telefe",
+   "tyc"
+  ],
+  "fo_cats": [
+   "co",
+   "mx",
+   "pe",
+   "py",
+   "us"
+  ],
+  "ar_n": 3,
+  "fo_n": 5,
+  "cc": "PY",
+  "geo": {
+   "cc": "PY",
+   "country": "Paraguay",
+   "isp": "Simon Alberto Konarreuski Mlot"
+  }
+ },
+ "181.66.249.246:8000": {
+  "tier": "AR_WEAK",
+  "ar_cats": [
+   "america",
+   "tyc"
+  ],
+  "fo_cats": [
+   "cl",
+   "co",
+   "ec",
+   "mx",
+   "pe",
+   "py",
+   "us"
+  ],
+  "ar_n": 2,
+  "fo_n": 7,
+  "cc": "PE",
+  "geo": {
+   "cc": "PE",
+   "country": "Peru",
+   "isp": "Telefonica del Peru S.A.A."
+  }
+ },
+ "181.78.197.59:8000": {
+  "tier": "OTHER",
+  "ar_cats": [
+   "telefe"
+  ],
+  "fo_cats": [
+   "co",
+   "ec",
+   "mx",
+   "us"
+  ],
+  "ar_n": 1,
+  "fo_n": 4,
+  "cc": "EC",
+  "geo": {
+   "cc": "EC",
+   "country": "Ecuador",
+   "isp": "Ufinet Panama S.A."
+  }
+ },
+ "181.78.21.171:8000": {
+  "tier": "OTHER",
+  "ar_cats": [],
+  "fo_cats": [
+   "co",
+   "cr_gt_hn_sv",
+   "mx",
+   "us"
+  ],
+  "ar_n": 0,
+  "fo_n": 4,
+  "cc": "CO",
+  "geo": {
+   "cc": "CO",
+   "country": "Colombia",
+   "isp": "Ufinet Panama S.A."
+  }
+ },
+ "181.78.21.38:8000": {
+  "tier": "OTHER",
+  "ar_cats": [],
+  "fo_cats": [
+   "co",
+   "mx",
+   "us"
+  ],
+  "ar_n": 0,
+  "fo_n": 3,
+  "cc": "CO",
+  "geo": {
+   "cc": "CO",
+   "country": "Colombia",
+   "isp": "Ufinet Panama S.A."
+  }
+ },
+ "181.78.211.244:8000": {
+  "tier": "OTHER",
+  "ar_cats": [
+   "america"
+  ],
+  "fo_cats": [
+   "cl",
+   "co",
+   "ec",
+   "mx",
+   "pe",
+   "us",
+   "ve"
+  ],
+  "ar_n": 1,
+  "fo_n": 7,
+  "cc": "CO",
+  "geo": {
+   "cc": "CO",
+   "country": "Colombia",
+   "isp": "Ufinet Panama S.A."
+  }
+ },
+ "181.78.4.253:11003": {
+  "tier": "OTHER",
+  "ar_cats": [
+   "tyc"
+  ],
+  "fo_cats": [
+   "cl",
+   "co",
+   "ec",
+   "mx",
+   "pe",
+   "py",
+   "us"
+  ],
+  "ar_n": 1,
+  "fo_n": 7,
+  "cc": "CO",
+  "geo": {
+   "cc": "CO",
+   "country": "Colombia",
+   "isp": "Ufinet Panama S.A."
+  }
+ },
+ "181.78.71.71:18000": {
+  "tier": "OTHER",
+  "ar_cats": [],
+  "fo_cats": [
+   "cl",
+   "co",
+   "mx",
+   "us"
+  ],
+  "ar_n": 0,
+  "fo_n": 4,
+  "cc": "CO",
+  "geo": {
+   "cc": "CO",
+   "country": "Colombia",
+   "isp": "Ufinet Panama S.A."
+  }
+ },
+ "181.78.73.153:8000": {
+  "tier": "OTHER",
+  "ar_cats": [
+   "tyc"
+  ],
+  "fo_cats": [
+   "cl",
+   "co",
+   "ec",
+   "mx",
+   "pe",
+   "py",
+   "us"
+  ],
+  "ar_n": 1,
+  "fo_n": 7,
+  "cc": "CO",
+  "geo": {
+   "cc": "CO",
+   "country": "Colombia",
+   "isp": "Ufinet Panama S.A."
+  }
+ },
+ "181.78.8.199:8000": {
+  "tier": "OTHER",
+  "ar_cats": [],
+  "fo_cats": [
+   "co",
+   "mx",
+   "us",
+   "ve"
+  ],
+  "ar_n": 0,
+  "fo_n": 4,
+  "cc": "CO",
+  "geo": {
+   "cc": "CO",
+   "country": "Colombia",
+   "isp": "Ufinet Panama S.A."
+  }
+ },
+ "181.79.87.130:8000": {
+  "tier": "OTHER",
+  "ar_cats": [
+   "tyc"
+  ],
+  "fo_cats": [
+   "cl",
+   "co",
+   "ec",
+   "mx",
+   "pe",
+   "py",
+   "us"
+  ],
+  "ar_n": 1,
+  "fo_n": 7,
+  "cc": "CO",
+  "geo": {
+   "cc": "CO",
+   "country": "Colombia",
+   "isp": "Ufinet Panama S.A."
+  }
+ },
+ "181.79.87.131:8000": {
+  "tier": "OTHER",
+  "ar_cats": [
+   "tyc"
+  ],
+  "fo_cats": [
+   "cl",
+   "co",
+   "ec",
+   "mx",
+   "pe",
+   "py",
+   "us"
+  ],
+  "ar_n": 1,
+  "fo_n": 7,
+  "cc": "CO",
+  "geo": {
+   "cc": "CO",
+   "country": "Colombia",
+   "isp": "Ufinet Panama S.A."
+  }
+ },
+ "181.79.87.132:8000": {
+  "tier": "OTHER",
+  "ar_cats": [
+   "tyc"
+  ],
+  "fo_cats": [
+   "cl",
+   "co",
+   "ec",
+   "mx",
+   "pe",
+   "py",
+   "us"
+  ],
+  "ar_n": 1,
+  "fo_n": 7,
+  "cc": "CO",
+  "geo": {
+   "cc": "CO",
+   "country": "Colombia",
+   "isp": "Ufinet Panama S.A."
+  }
+ },
+ "186.148.184.22:8000": {
+  "tier": "OTHER",
+  "ar_cats": [],
+  "fo_cats": [
+   "co",
+   "mx",
+   "pe",
+   "us"
+  ],
+  "ar_n": 0,
+  "fo_n": 4,
+  "cc": "CO",
+  "geo": {
+   "cc": "CO",
+   "country": "Colombia",
+   "isp": "TV AZTECA SUCURSAL COLOMBIA"
+  }
+ },
+ "186.33.0.57:8000": {
+  "tier": "OTHER",
+  "ar_cats": [
+   "tvpublica"
+  ],
+  "fo_cats": [
+   "co",
+   "cr_gt_hn_sv",
+   "mx",
+   "us",
+   "ve"
+  ],
+  "ar_n": 1,
+  "fo_n": 5,
+  "cc": "GT",
+  "geo": {
+   "cc": "GT",
+   "country": "Guatemala",
+   "isp": "Ufinet Panama S.A."
+  }
+ },
+ "186.33.1.71:8000": {
+  "tier": "OTHER",
+  "ar_cats": [
+   "tyc"
+  ],
+  "fo_cats": [
+   "co",
+   "cr_gt_hn_sv",
+   "mx",
+   "us"
+  ],
+  "ar_n": 1,
+  "fo_n": 4,
+  "cc": "GT",
+  "geo": {
+   "cc": "GT",
+   "country": "Guatemala",
+   "isp": "Ufinet Panama S.A."
+  }
+ },
+ "186.33.47.113:8000": {
+  "tier": "OTHER",
+  "ar_cats": [],
+  "fo_cats": [
+   "co",
+   "ec",
+   "mx",
+   "us"
+  ],
+  "ar_n": 0,
+  "fo_n": 4,
+  "cc": "EC",
+  "geo": {
+   "cc": "EC",
+   "country": "Ecuador",
+   "isp": "Ufinet Panama S.A."
+  }
+ },
+ "186.33.57.100:8000": {
+  "tier": "OTHER",
+  "ar_cats": [
+   "tvpublica"
+  ],
+  "fo_cats": [
+   "bo",
+   "cl",
+   "co",
+   "cr_gt_hn_sv",
+   "ec",
+   "mx",
+   "pe",
+   "us",
+   "uy",
+   "ve"
+  ],
+  "ar_n": 1,
+  "fo_n": 10,
+  "cc": "CO",
+  "geo": {
+   "cc": "CO",
+   "country": "Colombia",
+   "isp": "Ufinet Panama S.A."
+  }
+ },
+ "186.33.57.64:9000": {
+  "tier": "OTHER",
+  "ar_cats": [
+   "tyc"
+  ],
+  "fo_cats": [
+   "co",
+   "mx",
+   "pe",
+   "us"
+  ],
+  "ar_n": 1,
+  "fo_n": 4,
+  "cc": "CO",
+  "geo": {
+   "cc": "CO",
+   "country": "Colombia",
+   "isp": "Ufinet Panama S.A."
+  }
+ },
+ "186.5.77.99:8000": {
+  "tier": "AR_PACKAGE",
+  "ar_cats": [
+   "america",
+   "telefe",
+   "trece",
+   "tvpublica",
+   "tyc"
+  ],
+  "fo_cats": [
+   "cl",
+   "co",
+   "ec",
+   "mx",
+   "pe",
+   "py",
+   "us"
+  ],
+  "ar_n": 5,
+  "fo_n": 7,
+  "cc": "EC",
+  "geo": {
+   "cc": "EC",
+   "country": "Ecuador",
+   "isp": "Telconet S.A"
+  }
+ },
+ "187.245.231.226:8000": {
+  "tier": "OTHER",
+  "ar_cats": [
+   "tvpublica"
+  ],
+  "fo_cats": [
+   "co",
+   "cr_gt_hn_sv",
+   "mx",
+   "us",
+   "ve"
+  ],
+  "ar_n": 1,
+  "fo_n": 5,
+  "cc": "MX",
+  "geo": {
+   "cc": "MX",
+   "country": "Mexico",
+   "isp": "Mega Cable, S.A. de C.V."
+  }
+ },
+ "187.245.231.227:8000": {
+  "tier": "OTHER",
+  "ar_cats": [
+   "tvpublica"
+  ],
+  "fo_cats": [
+   "co",
+   "cr_gt_hn_sv",
+   "mx",
+   "us",
+   "ve"
+  ],
+  "ar_n": 1,
+  "fo_n": 5,
+  "cc": "MX",
+  "geo": {
+   "cc": "MX",
+   "country": "Mexico",
+   "isp": "Mega Cable, S.A. de C.V."
+  }
+ },
+ "190.108.83.69:8000": {
+  "tier": "AR_WEAK",
+  "ar_cats": [
+   "america",
+   "trece"
+  ],
+  "fo_cats": [
+   "cl",
+   "mx",
+   "pe",
+   "us"
+  ],
+  "ar_n": 2,
+  "fo_n": 4,
+  "cc": "PE",
+  "geo": {
+   "cc": "PE",
+   "country": "Peru",
+   "isp": "Internexa Peru S.A"
+  }
+ },
+ "190.108.93.156:1234": {
+  "tier": "AR_WEAK",
+  "ar_cats": [
+   "america",
+   "tvpublica"
+  ],
+  "fo_cats": [
+   "cl",
+   "co",
+   "cr_gt_hn_sv",
+   "mx",
+   "pe",
+   "us",
+   "ve"
+  ],
+  "ar_n": 2,
+  "fo_n": 7,
+  "cc": "PE",
+  "geo": {
+   "cc": "PE",
+   "country": "Peru",
+   "isp": "Internexa Peru S.A"
+  }
+ },
+ "190.117.20.34:8000": {
+  "tier": "AR_WEAK",
+  "ar_cats": [
+   "america",
+   "tyc"
+  ],
+  "fo_cats": [
+   "bo",
+   "cl",
+   "co",
+   "mx",
+   "pe",
+   "us"
+  ],
+  "ar_n": 2,
+  "fo_n": 6,
+  "cc": "PE",
+  "geo": {
+   "cc": "PE",
+   "country": "Peru",
+   "isp": "America Movil Peru S.A.C."
+  }
+ },
+ "190.117.20.37:8000": {
+  "tier": "AR_WEAK",
+  "ar_cats": [
+   "america",
+   "tyc"
+  ],
+  "fo_cats": [
+   "bo",
+   "cl",
+   "co",
+   "mx",
+   "pe",
+   "us"
+  ],
+  "ar_n": 2,
+  "fo_n": 6,
+  "cc": "PE",
+  "geo": {
+   "cc": "PE",
+   "country": "Peru",
+   "isp": "America Movil Peru S.A.C."
+  }
+ },
+ "190.119.112.28:8000": {
+  "tier": "AR_PACKAGE",
+  "ar_cats": [
+   "america",
+   "trece",
+   "tyc"
+  ],
+  "fo_cats": [
+   "cl",
+   "co",
+   "mx",
+   "pe",
+   "us"
+  ],
+  "ar_n": 3,
+  "fo_n": 5,
+  "cc": "PE",
+  "geo": {
+   "cc": "PE",
+   "country": "Peru",
+   "isp": "America Movil Peru S.A.C."
+  }
+ },
+ "190.119.143.218:8000": {
+  "tier": "OTHER",
+  "ar_cats": [
+   "america"
+  ],
+  "fo_cats": [
+   "mx",
+   "pe",
+   "us"
+  ],
+  "ar_n": 1,
+  "fo_n": 3,
+  "cc": "PE",
+  "geo": {
+   "cc": "PE",
+   "country": "Peru",
+   "isp": "America Movil Peru S.A.C."
+  }
+ },
+ "190.119.218.82:8000": {
+  "tier": "OTHER",
+  "ar_cats": [
+   "tyc"
+  ],
+  "fo_cats": [
+   "pe"
+  ],
+  "ar_n": 1,
+  "fo_n": 1,
+  "cc": "PE",
+  "geo": {
+   "cc": "PE",
+   "country": "Peru",
+   "isp": "America Movil Peru S.A.C."
+  }
+ },
+ "190.60.39.218:8000": {
+  "tier": "OTHER",
+  "ar_cats": [
+   "america"
+  ],
+  "fo_cats": [
+   "cl",
+   "co",
+   "mx",
+   "pe",
+   "us"
+  ],
+  "ar_n": 1,
+  "fo_n": 5,
+  "cc": "CO",
+  "geo": {
+   "cc": "CO",
+   "country": "Colombia",
+   "isp": "Ufinet Panama S.A."
+  }
+ },
+ "190.60.39.219:8000": {
+  "tier": "OTHER",
+  "ar_cats": [
+   "america"
+  ],
+  "fo_cats": [
+   "cl",
+   "co",
+   "mx",
+   "pe",
+   "us"
+  ],
+  "ar_n": 1,
+  "fo_n": 5,
+  "cc": "CO",
+  "geo": {
+   "cc": "CO",
+   "country": "Colombia",
+   "isp": "Ufinet Panama S.A."
+  }
+ },
+ "190.60.39.220:8000": {
+  "tier": "OTHER",
+  "ar_cats": [
+   "america"
+  ],
+  "fo_cats": [
+   "cl",
+   "co",
+   "mx",
+   "pe",
+   "us"
+  ],
+  "ar_n": 1,
+  "fo_n": 5,
+  "cc": "CO",
+  "geo": {
+   "cc": "CO",
+   "country": "Colombia",
+   "isp": "Ufinet Panama S.A."
+  }
+ },
+ "190.60.47.182:8000": {
+  "tier": "OTHER",
+  "ar_cats": [],
+  "fo_cats": [
+   "co",
+   "mx",
+   "us"
+  ],
+  "ar_n": 0,
+  "fo_n": 3,
+  "cc": "CO",
+  "geo": {
+   "cc": "CO",
+   "country": "Colombia",
+   "isp": "Ufinet Panama S.A."
+  }
+ },
+ "190.60.59.60:8000": {
+  "tier": "AR_WEAK",
+  "ar_cats": [
+   "america",
+   "trece"
+  ],
+  "fo_cats": [
+   "cl",
+   "co",
+   "ec",
+   "mx",
+   "pe",
+   "us"
+  ],
+  "ar_n": 2,
+  "fo_n": 6,
+  "cc": "CO",
+  "geo": {
+   "cc": "CO",
+   "country": "Colombia",
+   "isp": "Ufinet Panama S.A."
+  }
+ },
+ "190.60.60.114:8000": {
+  "tier": "AR_PACKAGE",
+  "ar_cats": [
+   "america",
+   "telefe",
+   "tyc"
+  ],
+  "fo_cats": [
+   "cl",
+   "co",
+   "ec",
+   "mx",
+   "pe",
+   "us"
+  ],
+  "ar_n": 3,
+  "fo_n": 6,
+  "cc": "CO",
+  "geo": {
+   "cc": "CO",
+   "country": "Colombia",
+   "isp": "Ufinet Panama S.A."
+  }
+ },
+ "190.60.60.43:7081": {
+  "tier": "OTHER",
+  "ar_cats": [],
+  "fo_cats": [
+   "cl",
+   "co",
+   "mx",
+   "us"
+  ],
+  "ar_n": 0,
+  "fo_n": 4,
+  "cc": "CO",
+  "geo": {
+   "cc": "CO",
+   "country": "Colombia",
+   "isp": "Ufinet Panama S.A."
+  }
+ },
+ "190.61.101.11:7050": {
+  "tier": "OTHER",
+  "ar_cats": [
+   "telefe"
+  ],
+  "fo_cats": [
+   "co",
+   "cr_gt_hn_sv",
+   "mx",
+   "us",
+   "ve"
+  ],
+  "ar_n": 1,
+  "fo_n": 5,
+  "cc": "GT",
+  "geo": {
+   "cc": "GT",
+   "country": "Guatemala",
+   "isp": "Ufinet Panama S.A."
+  }
+ },
+ "190.61.40.70:7085": {
+  "tier": "OTHER",
+  "ar_cats": [],
+  "fo_cats": [
+   "pe"
+  ],
+  "ar_n": 0,
+  "fo_n": 1,
+  "cc": "CO",
+  "geo": {
+   "cc": "CO",
+   "country": "Colombia",
+   "isp": "Ufinet Panama S.A."
+  }
+ },
+ "190.7.19.206:8098": {
+  "tier": "AR_CORE",
+  "ar_cats": [
+   "a24",
+   "america",
+   "c5n",
+   "cinear",
+   "ciudad",
+   "deportv",
+   "lnmas",
+   "nueve",
+   "otros_ar",
+   "provincias",
+   "telefe",
+   "trece",
+   "tvpublica",
+   "tyc",
+   "volver"
+  ],
+  "fo_cats": [
+   "cl",
+   "mx"
+  ],
+  "ar_n": 15,
+  "fo_n": 2,
+  "cc": "AR",
+  "geo": {
+   "cc": "AR",
+   "country": "Argentina",
+   "isp": "Gigared S.A"
+  }
+ },
+ "190.83.119.141:8000": {
+  "tier": "OTHER",
+  "ar_cats": [
+   "tvpublica"
+  ],
+  "fo_cats": [
+   "co",
+   "cr_gt_hn_sv",
+   "mx",
+   "us",
+   "ve"
+  ],
+  "ar_n": 1,
+  "fo_n": 5,
+  "cc": "GT",
+  "geo": {
+   "cc": "GT",
+   "country": "Guatemala",
+   "isp": "Cable Sistema S.r.l. De C.V"
+  }
+ },
+ "190.83.15.112:8000": {
+  "tier": "AR_WEAK",
+  "ar_cats": [
+   "america",
+   "tvpublica"
+  ],
+  "fo_cats": [
+   "cl",
+   "co",
+   "cr_gt_hn_sv",
+   "ec",
+   "mx",
+   "pe",
+   "py",
+   "us"
+  ],
+  "ar_n": 2,
+  "fo_n": 8,
+  "cc": "EC",
+  "geo": {
+   "cc": "EC",
+   "country": "Ecuador",
+   "isp": "TAPIA FLORES OSCAR ALDO (FIBRANET ZAMORA)"
+  }
+ },
+ "190.83.9.222:8000": {
+  "tier": "OTHER",
+  "ar_cats": [],
+  "fo_cats": [
+   "mx",
+   "us"
+  ],
+  "ar_n": 0,
+  "fo_n": 2,
+  "cc": "GT",
+  "geo": {
+   "cc": "GT",
+   "country": "Guatemala",
+   "isp": "SKYWAY"
+  }
+ },
+ "190.97.183.101:8028": {
+  "tier": "OTHER",
+  "ar_cats": [],
+  "fo_cats": [
+   "cl",
+   "co",
+   "cr_gt_hn_sv",
+   "ec",
+   "mx",
+   "us",
+   "ve"
+  ],
+  "ar_n": 0,
+  "fo_n": 7,
+  "cc": "HN",
+  "geo": {
+   "cc": "HN",
+   "country": "Honduras",
+   "isp": "COMPAÑIA DE TELEVISION VIA SATELITE, S.A."
+  }
+ },
+ "190.97.251.144:8000": {
+  "tier": "AR_PACKAGE",
+  "ar_cats": [
+   "america",
+   "telefe",
+   "tyc"
+  ],
+  "fo_cats": [
+   "bo",
+   "cl",
+   "co",
+   "ec",
+   "mx",
+   "pe",
+   "py",
+   "us",
+   "ve"
+  ],
+  "ar_n": 3,
+  "fo_n": 9,
+  "cc": "VE",
+  "geo": {
+   "cc": "VE",
+   "country": "Venezuela",
+   "isp": "Viginet C.A"
+  }
+ },
+ "191.97.62.126:9000": {
+  "tier": "AR_PACKAGE",
+  "ar_cats": [
+   "america",
+   "cinear",
+   "ciudad",
+   "nueve",
+   "telefe",
+   "trece",
+   "tyc"
+  ],
+  "fo_cats": [
+   "cl",
+   "co",
+   "mx",
+   "pe",
+   "us",
+   "ve"
+  ],
+  "ar_n": 7,
+  "fo_n": 6,
+  "cc": "PE",
+  "geo": {
+   "cc": "PE",
+   "country": "Peru",
+   "isp": "Internexa Peru S.A"
+  }
+ },
+ "192.141.98.91:8000": {
+  "tier": "AR_PACKAGE",
+  "ar_cats": [
+   "america",
+   "trece",
+   "tyc"
+  ],
+  "fo_cats": [
+   "cl",
+   "co",
+   "ec",
+   "mx",
+   "pe",
+   "py",
+   "us"
+  ],
+  "ar_n": 3,
+  "fo_n": 7,
+  "cc": "PE",
+  "geo": {
+   "cc": "PE",
+   "country": "Peru",
+   "isp": "Internet Solutions Network Peru SAC"
+  }
+ },
+ "199.188.103.176:8000": {
+  "tier": "AR_WEAK",
+  "ar_cats": [
+   "america",
+   "tyc"
+  ],
+  "fo_cats": [
+   "cl",
+   "co",
+   "mx",
+   "pe",
+   "py",
+   "us"
+  ],
+  "ar_n": 2,
+  "fo_n": 6,
+  "cc": "US",
+  "geo": {
+   "cc": "US",
+   "country": "United States",
+   "isp": "HostPapa"
+  }
+ },
+ "200.115.120.1:8000": {
+  "tier": "AR_WEAK",
+  "ar_cats": [
+   "telefe",
+   "tyc"
+  ],
+  "fo_cats": [
+   "cl",
+   "co",
+   "mx",
+   "us"
+  ],
+  "ar_n": 2,
+  "fo_n": 4,
+  "cc": "GT",
+  "geo": {
+   "cc": "GT",
+   "country": "Guatemala",
+   "isp": "CIBERNET, S.A."
+  }
+ },
+ "200.219.40.1:8000": {
+  "tier": "AR_CORE",
+  "ar_cats": [
+   "america",
+   "c5n",
+   "cinear",
+   "ciudad",
+   "cronica",
+   "deportv",
+   "lnmas",
+   "nueve",
+   "otros_ar",
+   "pakapaka",
+   "provincias",
+   "telefe",
+   "trece",
+   "tvpublica",
+   "tyc",
+   "volver"
+  ],
+  "fo_cats": [
+   "mx"
+  ],
+  "ar_n": 16,
+  "fo_n": 1,
+  "cc": "AR",
+  "geo": {
+   "cc": "AR",
+   "country": "Argentina",
+   "isp": "Cable Vision Salliquelo SRL"
+  }
+ },
+ "200.59.191.177:8000": {
+  "tier": "OTHER",
+  "ar_cats": [
+   "america"
+  ],
+  "fo_cats": [
+   "bo",
+   "cl",
+   "co",
+   "mx",
+   "pe",
+   "us",
+   "ve"
+  ],
+  "ar_n": 1,
+  "fo_n": 7,
+  "cc": "VE",
+  "geo": {
+   "cc": "VE",
+   "country": "Venezuela",
+   "isp": "TotalCom Venezuela C.A."
+  }
+ },
+ "200.60.124.25:8000": {
+  "tier": "OTHER",
+  "ar_cats": [
+   "america"
+  ],
+  "fo_cats": [
+   "mx",
+   "pe",
+   "us",
+   "ve"
+  ],
+  "ar_n": 1,
+  "fo_n": 4,
+  "cc": "PE",
+  "geo": {
+   "cc": "PE",
+   "country": "Peru",
+   "isp": "Telefonica del Peru S.A.A."
+  }
+ },
+ "200.7.99.59:8000": {
+  "tier": "AR_PACKAGE",
+  "ar_cats": [
+   "america",
+   "telefe",
+   "trece"
+  ],
+  "fo_cats": [
+   "cl",
+   "co",
+   "ec",
+   "mx",
+   "pe",
+   "us"
+  ],
+  "ar_n": 3,
+  "fo_n": 6,
+  "cc": "CO",
+  "geo": {
+   "cc": "CO",
+   "country": "Colombia",
+   "isp": "HostDime.com, Inc."
+  }
+ },
+ "201.186.41.99:8001": {
+  "tier": "OTHER",
+  "ar_cats": [],
+  "fo_cats": [
+   "cl",
+   "pe"
+  ],
+  "ar_n": 0,
+  "fo_n": 2,
+  "cc": "CL",
+  "geo": {
+   "cc": "CL",
+   "country": "Chile",
+   "isp": "Telefonica del Sur S.A."
+  }
+ },
+ "201.207.54.159:8000": {
+  "tier": "OTHER",
+  "ar_cats": [
+   "tvpublica"
+  ],
+  "fo_cats": [
+   "co",
+   "cr_gt_hn_sv",
+   "mx",
+   "us",
+   "ve"
+  ],
+  "ar_n": 1,
+  "fo_n": 5,
+  "cc": "CR",
+  "geo": {
+   "cc": "CR",
+   "country": "Costa Rica",
+   "isp": "Instituto Costarricense de Electricidad y Telecom."
+  }
+ },
+ "201.234.124.235:8000": {
+  "tier": "AR_WEAK",
+  "ar_cats": [
+   "america",
+   "trece"
+  ],
+  "fo_cats": [
+   "cl",
+   "mx",
+   "pe",
+   "us"
+  ],
+  "ar_n": 2,
+  "fo_n": 4,
+  "cc": "PE",
+  "geo": {
+   "cc": "PE",
+   "country": "Peru",
+   "isp": "Level 3 Peru S.A"
+  }
+ },
+ "201.240.104.137:8000": {
+  "tier": "OTHER",
+  "ar_cats": [
+   "america"
+  ],
+  "fo_cats": [
+   "cl",
+   "mx",
+   "pe",
+   "us"
+  ],
+  "ar_n": 1,
+  "fo_n": 4,
+  "cc": "PE",
+  "geo": {
+   "cc": "PE",
+   "country": "Peru",
+   "isp": "Telefonica del Peru"
+  }
+ },
+ "205.235.6.29:8000": {
+  "tier": "OTHER",
+  "ar_cats": [
+   "america"
+  ],
+  "fo_cats": [
+   "cl",
+   "co",
+   "ec",
+   "mx",
+   "pe",
+   "us"
+  ],
+  "ar_n": 1,
+  "fo_n": 6,
+  "cc": "EC",
+  "geo": {
+   "cc": "EC",
+   "country": "Ecuador",
+   "isp": "Telecu Telecomunicaciones Del Ecuador Telecusa S.A.S."
+  }
+ },
+ "209.14.98.42:8000": {
+  "tier": "AR_WEAK",
+  "ar_cats": [
+   "america",
+   "telefe"
+  ],
+  "fo_cats": [
+   "cl",
+   "co",
+   "ec",
+   "mx",
+   "pe",
+   "py",
+   "us"
+  ],
+  "ar_n": 2,
+  "fo_n": 7,
+  "cc": "CO",
+  "geo": {
+   "cc": "CO",
+   "country": "Colombia",
+   "isp": "Cogent Communications"
+  }
+ },
+ "38.19.41.143:8000": {
+  "tier": "OTHER",
+  "ar_cats": [
+   "provincias"
+  ],
+  "fo_cats": [
+   "co",
+   "mx",
+   "pe",
+   "us"
+  ],
+  "ar_n": 1,
+  "fo_n": 4,
+  "cc": "CO",
+  "geo": {
+   "cc": "CO",
+   "country": "Colombia",
+   "isp": "Super Redes S.A.S"
+  }
+ },
+ "38.190.4.166:8000": {
+  "tier": "OTHER",
+  "ar_cats": [],
+  "fo_cats": [
+   "bo",
+   "co",
+   "ec",
+   "mx",
+   "us",
+   "ve"
+  ],
+  "ar_n": 0,
+  "fo_n": 6,
+  "cc": "CO",
+  "geo": {
+   "cc": "CO",
+   "country": "Colombia",
+   "isp": "Intercol Wisp S.A.S."
+  }
+ },
+ "38.199.5.160:8000": {
+  "tier": "AR_WEAK",
+  "ar_cats": [
+   "america",
+   "trece"
+  ],
+  "fo_cats": [
+   "cl",
+   "ec",
+   "mx",
+   "pe",
+   "us"
+  ],
+  "ar_n": 2,
+  "fo_n": 5,
+  "cc": "PE",
+  "geo": {
+   "cc": "PE",
+   "country": "Peru",
+   "isp": "Loa Network"
+  }
+ },
+ "38.224.231.176:8000": {
+  "tier": "AR_PACKAGE",
+  "ar_cats": [
+   "america",
+   "caras",
+   "telefe",
+   "trece",
+   "tvpublica",
+   "tyc"
+  ],
+  "fo_cats": [
+   "cl",
+   "co",
+   "cr_gt_hn_sv",
+   "ec",
+   "mx",
+   "pe",
+   "us",
+   "ve"
+  ],
+  "ar_n": 6,
+  "fo_n": 8,
+  "cc": "PE",
+  "geo": {
+   "cc": "PE",
+   "country": "Peru",
+   "isp": "Corporacion Tarazona Catv S.A.C"
+  }
+ },
+ "38.224.48.4:8000": {
+  "tier": "AR_WEAK",
+  "ar_cats": [
+   "america",
+   "trece"
+  ],
+  "fo_cats": [
+   "cl",
+   "mx",
+   "pe",
+   "us"
+  ],
+  "ar_n": 2,
+  "fo_n": 4,
+  "cc": "PE",
+  "geo": {
+   "cc": "PE",
+   "country": "Peru",
+   "isp": "Nextgen Networks Solutions S.A.C"
+  }
+ },
+ "38.225.117.1:9005": {
+  "tier": "OTHER",
+  "ar_cats": [],
+  "fo_cats": [
+   "co",
+   "mx",
+   "us"
+  ],
+  "ar_n": 0,
+  "fo_n": 3,
+  "cc": "CL",
+  "geo": {
+   "cc": "CL",
+   "country": "Chile",
+   "isp": "Vallenet SPA"
+  }
+ },
+ "38.236.104.251:51002": {
+  "tier": "OTHER",
+  "ar_cats": [],
+  "fo_cats": [
+   "co",
+   "mx",
+   "us"
+  ],
+  "ar_n": 0,
+  "fo_n": 3,
+  "cc": "CO",
+  "geo": {
+   "cc": "CO",
+   "country": "Colombia",
+   "isp": "Inversiones Zuluaga Sejin"
+  }
+ },
+ "38.236.184.24:8000": {
+  "tier": "OTHER",
+  "ar_cats": [
+   "america"
+  ],
+  "fo_cats": [
+   "cl",
+   "mx",
+   "pe",
+   "us"
+  ],
+  "ar_n": 1,
+  "fo_n": 4,
+  "cc": "PE",
+  "geo": {
+   "cc": "PE",
+   "country": "Peru",
+   "isp": "LOA NETWORK JL S.A.C."
+  }
+ },
+ "38.252.208.34:40000": {
+  "tier": "OTHER",
+  "ar_cats": [
+   "america"
+  ],
+  "fo_cats": [
+   "cl",
+   "co",
+   "mx",
+   "pe",
+   "us"
+  ],
+  "ar_n": 1,
+  "fo_n": 5,
+  "cc": "PE",
+  "geo": {
+   "cc": "PE",
+   "country": "Peru",
+   "isp": "Cogent Communications"
+  }
+ },
+ "38.3.162.3:18009": {
+  "tier": "OTHER",
+  "ar_cats": [
+   "america"
+  ],
+  "fo_cats": [
+   "cl",
+   "co",
+   "mx",
+   "pe",
+   "us"
+  ],
+  "ar_n": 1,
+  "fo_n": 5,
+  "cc": "CL",
+  "geo": {
+   "cc": "CL",
+   "country": "Chile",
+   "isp": "Servicios Integrales Metfy Telecom SPA"
+  }
+ },
+ "38.3.176.165:15002": {
+  "tier": "AR_WEAK",
+  "ar_cats": [
+   "america",
+   "tyc"
+  ],
+  "fo_cats": [
+   "co",
+   "mx",
+   "pe",
+   "us"
+  ],
+  "ar_n": 2,
+  "fo_n": 4,
+  "cc": "PE",
+  "geo": {
+   "cc": "PE",
+   "country": "Peru",
+   "isp": "Best Speedyn S.A.C."
+  }
+ },
+ "38.49.138.194:8000": {
+  "tier": "OTHER",
+  "ar_cats": [
+   "tyc"
+  ],
+  "fo_cats": [
+   "mx",
+   "us"
+  ],
+  "ar_n": 1,
+  "fo_n": 2,
+  "cc": "MX",
+  "geo": {
+   "cc": "MX",
+   "country": "Mexico",
+   "isp": "IENTC S de RL de CV"
+  }
+ },
+ "38.52.200.209:8000": {
+  "tier": "OTHER",
+  "ar_cats": [
+   "america"
+  ],
+  "fo_cats": [
+   "cl",
+   "ec",
+   "mx",
+   "pe",
+   "us"
+  ],
+  "ar_n": 1,
+  "fo_n": 5,
+  "cc": "PE",
+  "geo": {
+   "cc": "PE",
+   "country": "Peru",
+   "isp": "Fiberlink E.I.R.L"
+  }
+ },
+ "38.59.135.250:8001": {
+  "tier": "OTHER",
+  "ar_cats": [
+   "tyc"
+  ],
+  "fo_cats": [
+   "mx",
+   "us"
+  ],
+  "ar_n": 1,
+  "fo_n": 2,
+  "cc": "MX",
+  "geo": {
+   "cc": "MX",
+   "country": "Mexico",
+   "isp": "Velocom SA De CV"
+  }
+ },
+ "38.65.174.245:8000": {
+  "tier": "OTHER",
+  "ar_cats": [
+   "tyc"
+  ],
+  "fo_cats": [
+   "mx",
+   "us"
+  ],
+  "ar_n": 1,
+  "fo_n": 2,
+  "cc": "MX",
+  "geo": {
+   "cc": "MX",
+   "country": "Mexico",
+   "isp": "Wantelco SAS de CV"
+  }
+ },
+ "38.95.86.104:61400": {
+  "tier": "OTHER",
+  "ar_cats": [
+   "tvpublica"
+  ],
+  "fo_cats": [
+   "co",
+   "cr_gt_hn_sv",
+   "mx",
+   "us",
+   "ve"
+  ],
+  "ar_n": 1,
+  "fo_n": 5,
+  "cc": "DO",
+  "geo": {
+   "cc": "DO",
+   "country": "Dominican Republic",
+   "isp": "Sonico Comunicaciones SRL"
+  }
+ },
+ "45.130.161.15:8000": {
+  "tier": "AR_WEAK",
+  "ar_cats": [
+   "telefe",
+   "tvpublica"
+  ],
+  "fo_cats": [
+   "co",
+   "cr_gt_hn_sv",
+   "mx",
+   "us"
+  ],
+  "ar_n": 2,
+  "fo_n": 4,
+  "cc": "CR",
+  "geo": {
+   "cc": "CR",
+   "country": "Costa Rica",
+   "isp": "Ufinet Panama S.A."
+  }
+ },
+ "45.166.93.156:9999": {
+  "tier": "OTHER",
+  "ar_cats": [
+   "tvpublica"
+  ],
+  "fo_cats": [
+   "co",
+   "cr_gt_hn_sv",
+   "mx",
+   "pe",
+   "us",
+   "ve"
+  ],
+  "ar_n": 1,
+  "fo_n": 6,
+  "cc": "HN",
+  "geo": {
+   "cc": "HN",
+   "country": "Honduras",
+   "isp": "Multicable De Honduras"
+  }
+ },
+ "45.170.130.224:8000": {
+  "tier": "AR_WEAK",
+  "ar_cats": [
+   "telefe",
+   "tyc"
+  ],
+  "fo_cats": [
+   "co",
+   "mx",
+   "pe",
+   "py",
+   "us"
+  ],
+  "ar_n": 2,
+  "fo_n": 5,
+  "cc": "PY",
+  "geo": {
+   "cc": "PY",
+   "country": "Paraguay",
+   "isp": "GIG@NET SOCIEDAD ANONIMA"
+  }
+ },
+ "45.171.64.30:2000": {
+  "tier": "OTHER",
+  "ar_cats": [
+   "tyc"
+  ],
+  "fo_cats": [
+   "co",
+   "mx",
+   "us"
+  ],
+  "ar_n": 1,
+  "fo_n": 3,
+  "cc": "GT",
+  "geo": {
+   "cc": "GT",
+   "country": "Guatemala",
+   "isp": "Cablecolor S.A."
+  }
+ },
+ "45.171.64.30:6060": {
+  "tier": "OTHER",
+  "ar_cats": [],
+  "fo_cats": [
+   "co",
+   "cr_gt_hn_sv",
+   "mx",
+   "us"
+  ],
+  "ar_n": 0,
+  "fo_n": 4,
+  "cc": "GT",
+  "geo": {
+   "cc": "GT",
+   "country": "Guatemala",
+   "isp": "Cablecolor S.A."
+  }
+ },
+ "45.172.218.130:8000": {
+  "tier": "AR_WEAK",
+  "ar_cats": [
+   "america",
+   "telefe"
+  ],
+  "fo_cats": [
+   "cl",
+   "co",
+   "ec",
+   "mx",
+   "us"
+  ],
+  "ar_n": 2,
+  "fo_n": 5,
+  "cc": "CO",
+  "geo": {
+   "cc": "CO",
+   "country": "Colombia",
+   "isp": "Intermegamundo Partners S.A.S."
+  }
+ },
+ "45.173.201.19:5000": {
+  "tier": "AR_WEAK",
+  "ar_cats": [
+   "america",
+   "trece"
+  ],
+  "fo_cats": [
+   "bo",
+   "cl",
+   "mx",
+   "pe",
+   "us"
+  ],
+  "ar_n": 2,
+  "fo_n": 5,
+  "cc": "PE",
+  "geo": {
+   "cc": "PE",
+   "country": "Peru",
+   "isp": "Inversiones EN Telecomunicaciones Digitales S.A.C"
+  }
+ },
+ "45.182.22.53:8000": {
+  "tier": "OTHER",
+  "ar_cats": [
+   "tvpublica"
+  ],
+  "fo_cats": [
+   "co",
+   "cr_gt_hn_sv",
+   "mx",
+   "us",
+   "ve"
+  ],
+  "ar_n": 1,
+  "fo_n": 5,
+  "cc": "HN",
+  "geo": {
+   "cc": "HN",
+   "country": "Honduras",
+   "isp": "Multicable De Honduras"
+  }
+ },
+ "45.184.103.250:8888": {
+  "tier": "OTHER",
+  "ar_cats": [
+   "america"
+  ],
+  "fo_cats": [
+   "cl",
+   "mx",
+   "pe",
+   "us",
+   "ve"
+  ],
+  "ar_n": 1,
+  "fo_n": 5,
+  "cc": "VE",
+  "geo": {
+   "cc": "VE",
+   "country": "Venezuela",
+   "isp": "PRINTER-NET-SERVICE, C.A."
+  }
+ },
+ "45.185.163.75:8000": {
+  "tier": "AR_PACKAGE",
+  "ar_cats": [
+   "america",
+   "telefe",
+   "trece",
+   "tyc"
+  ],
+  "fo_cats": [
+   "cl",
+   "co",
+   "cr_gt_hn_sv",
+   "ec",
+   "mx",
+   "pe",
+   "py",
+   "us"
+  ],
+  "ar_n": 4,
+  "fo_n": 8,
+  "cc": "EC",
+  "geo": {
+   "cc": "EC",
+   "country": "Ecuador",
+   "isp": "Ufinet Panama S.A."
+  }
+ },
+ "45.186.106.207:8000": {
+  "tier": "OTHER",
+  "ar_cats": [
+   "tvpublica"
+  ],
+  "fo_cats": [
+   "co",
+   "cr_gt_hn_sv",
+   "mx",
+   "us"
+  ],
+  "ar_n": 1,
+  "fo_n": 4,
+  "cc": "GT",
+  "geo": {
+   "cc": "GT",
+   "country": "Guatemala",
+   "isp": "Ufinet Panama S.A."
+  }
+ },
+ "45.186.254.75:8000": {
+  "tier": "AR_PACKAGE",
+  "ar_cats": [
+   "america",
+   "trece",
+   "tyc"
+  ],
+  "fo_cats": [
+   "cl",
+   "co",
+   "cr_gt_hn_sv",
+   "ec",
+   "mx",
+   "pe",
+   "us"
+  ],
+  "ar_n": 3,
+  "fo_n": 7,
+  "cc": "PE",
+  "geo": {
+   "cc": "PE",
+   "country": "Peru",
+   "isp": "Mega Andina TV E.I.R.L."
+  }
+ },
+ "45.188.229.33:8000": {
+  "tier": "AR_PACKAGE",
+  "ar_cats": [
+   "america",
+   "ciudad",
+   "deportv",
+   "nueve",
+   "otros_ar",
+   "radios_ar",
+   "telefe",
+   "trece",
+   "tvpublica",
+   "tyc"
+  ],
+  "fo_cats": [
+   "cl",
+   "co",
+   "ec",
+   "mx",
+   "pe",
+   "py",
+   "us",
+   "ve"
+  ],
+  "ar_n": 10,
+  "fo_n": 8,
+  "cc": "EC",
+  "geo": {
+   "cc": "EC",
+   "country": "Ecuador",
+   "isp": "LOJANOS TELECOMUNICACIONES (ASTRONETV) CIA. LTDA"
+  }
+ },
+ "45.192.3.47:8000": {
+  "tier": "AR_WEAK",
+  "ar_cats": [
+   "caras",
+   "telefe"
+  ],
+  "fo_cats": [
+   "co",
+   "cr_gt_hn_sv",
+   "mx",
+   "us",
+   "ve"
+  ],
+  "ar_n": 2,
+  "fo_n": 5,
+  "cc": "HN",
+  "geo": {
+   "cc": "HN",
+   "country": "Honduras",
+   "isp": "Inversiones Sirius Sociedad De Responsabilidad Limitada De Capital Variable"
+  }
+ },
+ "45.226.205.107:48000": {
+  "tier": "OTHER",
+  "ar_cats": [
+   "telemax"
+  ],
+  "fo_cats": [
+   "co",
+   "ec",
+   "mx",
+   "pe",
+   "py",
+   "us",
+   "ve"
+  ],
+  "ar_n": 1,
+  "fo_n": 7,
+  "cc": "EC",
+  "geo": {
+   "cc": "EC",
+   "country": "Ecuador",
+   "isp": "JEA.PC COMUNICACIONES S.A."
+  }
+ },
+ "45.226.205.243:48000": {
+  "tier": "OTHER",
+  "ar_cats": [
+   "telemax"
+  ],
+  "fo_cats": [
+   "co",
+   "ec",
+   "mx",
+   "pe",
+   "py",
+   "us",
+   "ve"
+  ],
+  "ar_n": 1,
+  "fo_n": 7,
+  "cc": "EC",
+  "geo": {
+   "cc": "EC",
+   "country": "Ecuador",
+   "isp": "JEA.PC COMUNICACIONES S.A."
+  }
+ },
+ "45.226.205.248:48000": {
+  "tier": "OTHER",
+  "ar_cats": [
+   "telemax"
+  ],
+  "fo_cats": [
+   "co",
+   "ec",
+   "mx",
+   "pe",
+   "py",
+   "us",
+   "ve"
+  ],
+  "ar_n": 1,
+  "fo_n": 7,
+  "cc": "EC",
+  "geo": {
+   "cc": "EC",
+   "country": "Ecuador",
+   "isp": "JEA.PC COMUNICACIONES S.A."
+  }
+ },
+ "45.226.205.96:48000": {
+  "tier": "OTHER",
+  "ar_cats": [
+   "telemax"
+  ],
+  "fo_cats": [
+   "co",
+   "ec",
+   "mx",
+   "pe",
+   "py",
+   "us",
+   "ve"
+  ],
+  "ar_n": 1,
+  "fo_n": 7,
+  "cc": "EC",
+  "geo": {
+   "cc": "EC",
+   "country": "Ecuador",
+   "isp": "JEA.PC COMUNICACIONES S.A."
+  }
+ },
+ "45.228.234.62:8000": {
+  "tier": "OTHER",
+  "ar_cats": [],
+  "fo_cats": [
+   "co",
+   "cr_gt_hn_sv",
+   "mx",
+   "us",
+   "ve"
+  ],
+  "ar_n": 0,
+  "fo_n": 5,
+  "cc": "GT",
+  "geo": {
+   "cc": "GT",
+   "country": "Guatemala",
+   "isp": "Ufinet Panama S.A."
+  }
+ },
+ "45.5.117.187:8000": {
+  "tier": "OTHER",
+  "ar_cats": [
+   "tvpublica"
+  ],
+  "fo_cats": [
+   "co",
+   "cr_gt_hn_sv",
+   "mx",
+   "us",
+   "ve"
+  ],
+  "ar_n": 1,
+  "fo_n": 5,
+  "cc": "GT",
+  "geo": {
+   "cc": "GT",
+   "country": "Guatemala",
+   "isp": "Ufinet Panama S.A."
+  }
+ },
+ "45.5.117.188:8000": {
+  "tier": "OTHER",
+  "ar_cats": [
+   "tvpublica"
+  ],
+  "fo_cats": [
+   "co",
+   "cr_gt_hn_sv",
+   "mx",
+   "us",
+   "ve"
+  ],
+  "ar_n": 1,
+  "fo_n": 5,
+  "cc": "GT",
+  "geo": {
+   "cc": "GT",
+   "country": "Guatemala",
+   "isp": "Ufinet Panama S.A."
+  }
+ },
+ "45.5.117.57:8200": {
+  "tier": "AR_PACKAGE",
+  "ar_cats": [
+   "caras",
+   "futbol_arg",
+   "telefe"
+  ],
+  "fo_cats": [
+   "co",
+   "cr_gt_hn_sv",
+   "mx",
+   "us"
+  ],
+  "ar_n": 3,
+  "fo_n": 4,
+  "cc": "GT",
+  "geo": {
+   "cc": "GT",
+   "country": "Guatemala",
+   "isp": "Ufinet Panama S.A."
+  }
+ },
+ "45.5.118.152:8000": {
+  "tier": "OTHER",
+  "ar_cats": [],
+  "fo_cats": [
+   "co",
+   "cr_gt_hn_sv",
+   "mx",
+   "pe",
+   "us"
+  ],
+  "ar_n": 0,
+  "fo_n": 5,
+  "cc": "GT",
+  "geo": {
+   "cc": "GT",
+   "country": "Guatemala",
+   "isp": "Ufinet Panama S.A."
+  }
+ },
+ "45.5.57.132:8000": {
+  "tier": "AR_PACKAGE",
+  "ar_cats": [
+   "america",
+   "trece",
+   "tyc"
+  ],
+  "fo_cats": [
+   "cl",
+   "mx",
+   "pe",
+   "us"
+  ],
+  "ar_n": 3,
+  "fo_n": 4,
+  "cc": "PE",
+  "geo": {
+   "cc": "PE",
+   "country": "Peru",
+   "isp": "GLOBAL FIBER PERÚ S.A.C"
+  }
+ },
+ "45.70.168.162:1503": {
+  "tier": "OTHER",
+  "ar_cats": [],
+  "fo_cats": [
+   "co",
+   "mx",
+   "us"
+  ],
+  "ar_n": 0,
+  "fo_n": 3,
+  "cc": "CO",
+  "geo": {
+   "cc": "CO",
+   "country": "Colombia",
+   "isp": "Media Commerce Partners S.A"
+  }
+ },
+ "64.76.72.182:8000": {
+  "tier": "AR_PACKAGE",
+  "ar_cats": [
+   "america",
+   "trece",
+   "tyc"
+  ],
+  "fo_cats": [
+   "cl",
+   "mx",
+   "pe",
+   "us"
+  ],
+  "ar_n": 3,
+  "fo_n": 4,
+  "cc": "PE",
+  "geo": {
+   "cc": "PE",
+   "country": "Peru",
+   "isp": "CTL Peru"
+  }
+ }
+}
