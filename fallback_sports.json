@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "_meta": {
-    "generated": "2026-12-22T20:05:12Z",
-    "source": "ECOM Chaco (201.217.246.48:9000) - cable de pueblo, estable",
+    "generated": "2026-12-23T13:35:10Z",
+    "source": "ECOM Chaco + Salliquelo + HLS publicos verificados",
     "format": "MPEG-TS sobre HTTP",
-    "note": "Fallback limpio: solo ECOM Chaco como fuente AR verificada"
+    "note": "Fallback con Astra AR + HLS publicos (ESPN, Discovery, infantiles, cine)"
   },
   "channels": {
     "cine y series/a e": {
@@ -1306,6 +1306,150 @@
           "url": "http://200.219.40.1:8000/play/a0g4/index.m3u8",
           "label": "Salliquelo (AM Sport)",
           "priority": 5
+        }
+      ]
+    },
+    "deportes espn sur/espn 5": {
+      "alt_sources": [
+        {
+          "url": "http://190.93.224.42/ESPN-5/tracks-v1a1/mono.m3u8",
+          "label": "HLS ESPN5 (CO CDN)",
+          "priority": 8
+        }
+      ]
+    },
+    "deportes espn sur/espn 6": {
+      "alt_sources": [
+        {
+          "url": "http://190.93.224.42/ESPN-6/tracks-v1a1/mono.m3u8",
+          "label": "HLS ESPN6 (CO CDN)",
+          "priority": 8
+        }
+      ]
+    },
+    "deportes espn sur/espn 7": {
+      "alt_sources": [
+        {
+          "url": "http://190.93.224.42/ESPN-7/tracks-v1a1/mono.m3u8",
+          "label": "HLS ESPN7 (CO CDN)",
+          "priority": 8
+        }
+      ]
+    },
+    "dsports/dsports 🇦🇷": {
+      "alt_sources": [
+        {
+          "url": "http://s2.bufaloweb.com/bufalo9/index.m3u8",
+          "label": "HLS DSports (bufaloweb)",
+          "priority": 7
+        }
+      ]
+    },
+    "culturales/animal planet": {
+      "alt_sources": [
+        {
+          "url": "http://200.50.155.180:8010/play/animal/index.m3u8",
+          "label": "HLS AnimalPlanet (AR Astra)",
+          "priority": 8
+        }
+      ]
+    },
+    "culturales/discovery id": {
+      "alt_sources": [
+        {
+          "url": "http://38.250.174.39:8199/play/a03f/index.m3u8",
+          "label": "HLS DiscoveryID (PE Astra)",
+          "priority": 8
+        }
+      ]
+    },
+    "culturales/discovery tlc": {
+      "alt_sources": [
+        {
+          "url": "http://38.250.174.39:8199/play/a02r/index.m3u8",
+          "label": "HLS DiscoveryTLC (PE Astra)",
+          "priority": 8
+        }
+      ]
+    },
+    "culturales/e-entertaiment": {
+      "alt_sources": [
+        {
+          "url": "https://streaming.onnethn.com/E_ENTERTAINMENT/tracks-v1a1/mono.m3u8",
+          "label": "HLS E! (HN CDN)",
+          "priority": 7
+        }
+      ]
+    },
+    "cocina/food network": {
+      "alt_sources": [
+        {
+          "url": "https://cdn-6.nxplay.com.br/FOOD_NETWORK/tracks-v1a1/mono.m3u8",
+          "label": "HLS FoodNetwork (BR CDN)",
+          "priority": 7
+        }
+      ]
+    },
+    "infantiles/cartoonito": {
+      "alt_sources": [
+        {
+          "url": "http://200.50.155.180:8010/play/cartoonito/index.m3u8",
+          "label": "HLS Cartoonito (AR Astra)",
+          "priority": 8
+        }
+      ]
+    },
+    "infantiles/tooncast": {
+      "alt_sources": [
+        {
+          "url": "https://cdn-1.netplaygo.com.br/TOONCAST/tracks-v1a1/mono.m3u8",
+          "label": "HLS Tooncast (BR CDN)",
+          "priority": 7
+        }
+      ]
+    },
+    "infantiles/dreamworks tv": {
+      "alt_sources": [
+        {
+          "url": "https://cdn-6.nxplay.com.br/DREAMWORKS/tracks-v1a1/mono.m3u8",
+          "label": "HLS DreamWorks (BR CDN)",
+          "priority": 7
+        }
+      ]
+    },
+    "cine y series/cine.ar": {
+      "alt_sources": [
+        {
+          "url": "http://200.50.155.180:8010/play/a0h12/index.m3u8",
+          "label": "HLS Cine.AR (AR Astra)",
+          "priority": 8
+        }
+      ]
+    },
+    "hbo & universal/studio": {
+      "alt_sources": [
+        {
+          "url": "http://38.250.174.39:8199/play/a010/index.m3u8",
+          "label": "HLS Studio Universal (PE Astra)",
+          "priority": 8
+        }
+      ]
+    },
+    "cine y series/a3cine": {
+      "alt_sources": [
+        {
+          "url": "http://138.59.177.78:9999/play/a0fv/index.m3u8",
+          "label": "HLS A3Cine (Astra)",
+          "priority": 8
+        }
+      ]
+    },
+    "cine y series/amc series": {
+      "alt_sources": [
+        {
+          "url": "http://45.171.64.30:6060/play/a005/index.m3u8",
+          "label": "HLS AMC Series (Astra)",
+          "priority": 8
         }
       ]
     }
