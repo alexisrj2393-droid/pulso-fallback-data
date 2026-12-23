@@ -1,180 +1,24 @@
 {
   "schema_version": 1,
   "_meta": {
-    "generated": "2026-12-23T13:35:10Z",
-    "source": "ECOM Chaco + Salliquelo + HLS publicos verificados",
-    "format": "MPEG-TS sobre HTTP",
-    "note": "Fallback con Astra AR + HLS publicos (ESPN, Discovery, infantiles, cine)"
+    "generated": "2026-12-23T18:45:16Z",
+    "description": "PulsoTV fallback - ECOM primary + multi-server backup"
   },
   "channels": {
-    "cine y series/a e": {
+    "paraguay/eventos": {
       "alt_sources": [
         {
-          "url": "http://201.217.246.48:9000/play/a02y",
-          "label": "ECOM Chaco (A&E HD)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a0g6/index.m3u8",
-          "label": "Salliquelo (A&E)",
+          "url": "http://200.219.40.1:8000/play/a0af/index.m3u8",
+          "label": "Salliquelo (Eventos HD)",
           "priority": 5
         }
       ]
     },
-    "noticias/a24": {
+    "uruguay/dsports": {
       "alt_sources": [
         {
-          "url": "http://201.217.246.48:9000/play/a00y",
-          "label": "ECOM Chaco (A24)",
-          "priority": 10
-        }
-      ]
-    },
-    "cine y series/amc": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a016",
-          "label": "ECOM Chaco (AMC)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a01z/index.m3u8",
-          "label": "Salliquelo (AMC)",
-          "priority": 5
-        }
-      ]
-    },
-    "cine y series/axn": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a02v",
-          "label": "ECOM Chaco (AXN HD)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a05f/index.m3u8",
-          "label": "Salliquelo (AXN HD)",
-          "priority": 5
-        }
-      ]
-    },
-    "infantiles/adult swim": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a00r",
-          "label": "ECOM Chaco (Adult swim HD)",
-          "priority": 10
-        }
-      ]
-    },
-    "infantiles/baby tv": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a01l",
-          "label": "ECOM Chaco (Baby TV)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a02e/index.m3u8",
-          "label": "Salliquelo (Baby TV)",
-          "priority": 5
-        }
-      ]
-    },
-    "noticias/c5n": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a00z",
-          "label": "ECOM Chaco (C5N)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a01p/index.m3u8",
-          "label": "Salliquelo (C5N)",
-          "priority": 5
-        }
-      ]
-    },
-    "culturales/canal a": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a01f",
-          "label": "ECOM Chaco (Canal a)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a09j/index.m3u8",
-          "label": "Salliquelo (Canal a)",
-          "priority": 5
-        }
-      ]
-    },
-    "infantiles/cartoon network": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a00j",
-          "label": "ECOM Chaco (Cartoon Network HD)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a075/index.m3u8",
-          "label": "Salliquelo (Cartoon Network HD)",
-          "priority": 5
-        }
-      ]
-    },
-    "cine y series/cine ar": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a01b",
-          "label": "ECOM Chaco (Cine.AR)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a024/index.m3u8",
-          "label": "Salliquelo (Cine.AR)",
-          "priority": 5
-        }
-      ]
-    },
-    "cine y series/cinecanal": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a00o",
-          "label": "ECOM Chaco (Cinecanal HD)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a07b/index.m3u8",
-          "label": "Salliquelo (Cinecanal HD)",
-          "priority": 5
-        }
-      ]
-    },
-    "cine y series/cinemax": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a02e",
-          "label": "ECOM Chaco (Cinemax)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a04s/index.m3u8",
-          "label": "Salliquelo (Cinemax)",
-          "priority": 5
-        }
-      ]
-    },
-    "cine y series/comedy central": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a023",
-          "label": "ECOM Chaco (Comedy Central HD)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a02x/index.m3u8",
-          "label": "Salliquelo (Comedy Central HD)",
+          "url": "http://200.219.40.1:8000/play/a01q/index.m3u8",
+          "label": "Salliquelo (DSports HD)",
           "priority": 5
         }
       ]
@@ -182,13 +26,170 @@
     "uruguay/dsports 2": {
       "alt_sources": [
         {
-          "url": "http://201.217.246.48:9000/play/a02d",
-          "label": "ECOM Chaco (DSports 2 HD)",
-          "priority": 10
-        },
-        {
           "url": "http://200.219.40.1:8000/play/a0fy/index.m3u8",
           "label": "Salliquelo (DSports 2 HD)",
+          "priority": 5
+        }
+      ]
+    },
+    "argentina/canal encuentro": {
+      "alt_sources": [
+        {
+          "url": "http://200.219.40.1:8000/play/a01m/index.m3u8",
+          "label": "Salliquelo (Encuentro)",
+          "priority": 5
+        }
+      ]
+    },
+    "argentina/el trece": {
+      "alt_sources": [
+        {
+          "url": "http://200.219.40.1:8000/play/a0bg/index.m3u8",
+          "label": "Salliquelo (el trece HD)",
+          "priority": 5
+        }
+      ]
+    },
+    "argentina/elnueve": {
+      "alt_sources": [
+        {
+          "url": "http://200.219.40.1:8000/play/a0fe/index.m3u8",
+          "label": "Salliquelo (el nueve HD)",
+          "priority": 5
+        }
+      ]
+    },
+    "argentina/metro": {
+      "alt_sources": [
+        {
+          "url": "http://200.219.40.1:8000/play/a02g/index.m3u8",
+          "label": "Salliquelo (Metro)",
+          "priority": 5
+        }
+      ]
+    },
+    "argentina/telefe": {
+      "alt_sources": [
+        {
+          "url": "http://200.219.40.1:8000/play/a0fd/index.m3u8",
+          "label": "Salliquelo (Telefe HD)",
+          "priority": 5
+        }
+      ]
+    },
+    "noticias/c5n": {
+      "alt_sources": [
+        {
+          "url": "http://200.219.40.1:8000/play/a01p/index.m3u8",
+          "label": "Salliquelo (C5N)",
+          "priority": 5
+        }
+      ]
+    },
+    "noticias/tn": {
+      "alt_sources": [
+        {
+          "url": "http://200.219.40.1:8000/play/a058/index.m3u8",
+          "label": "Salliquelo (TN HD)",
+          "priority": 5
+        }
+      ]
+    },
+    "deporte de argentina/deportv": {
+      "alt_sources": [
+        {
+          "url": "http://200.219.40.1:8000/play/a06h/index.m3u8",
+          "label": "Salliquelo (DeporTV)",
+          "priority": 5
+        }
+      ]
+    },
+    "deporte de argentina/espn": {
+      "alt_sources": [
+        {
+          "url": "http://200.219.40.1:8000/play/a05a/index.m3u8",
+          "label": "Salliquelo (ESPN HD)",
+          "priority": 5
+        }
+      ]
+    },
+    "deporte de argentina/espn 2": {
+      "alt_sources": [
+        {
+          "url": "http://200.219.40.1:8000/play/a059/index.m3u8",
+          "label": "Salliquelo (ESPN 2 HD)",
+          "priority": 5
+        }
+      ]
+    },
+    "deporte de argentina/espn 3": {
+      "alt_sources": [
+        {
+          "url": "http://200.219.40.1:8000/play/a05b/index.m3u8",
+          "label": "Salliquelo (ESPN 3 HD)",
+          "priority": 5
+        }
+      ]
+    },
+    "deporte de argentina/espn 4": {
+      "alt_sources": [
+        {
+          "url": "http://200.219.40.1:8000/play/a076/index.m3u8",
+          "label": "Salliquelo (ESPN 4 HD)",
+          "priority": 5
+        }
+      ]
+    },
+    "deporte de argentina/espn premium": {
+      "alt_sources": [
+        {
+          "url": "http://200.219.40.1:8000/play/a078/index.m3u8",
+          "label": "Salliquelo (ESPN Premium HD)",
+          "priority": 5
+        }
+      ]
+    },
+    "deporte de argentina/fox sports": {
+      "alt_sources": [
+        {
+          "url": "http://200.219.40.1:8000/play/a07j/index.m3u8",
+          "label": "Salliquelo (Fox Sports HD)",
+          "priority": 5
+        }
+      ]
+    },
+    "deporte de argentina/fox sports 2": {
+      "alt_sources": [
+        {
+          "url": "http://200.219.40.1:8000/play/a05c/index.m3u8",
+          "label": "Salliquelo (Fox Sports 2 HD)",
+          "priority": 5
+        }
+      ]
+    },
+    "deporte de argentina/fox sports 3": {
+      "alt_sources": [
+        {
+          "url": "http://200.219.40.1:8000/play/a02t/index.m3u8",
+          "label": "Salliquelo (Fox Sports 3 HD)",
+          "priority": 5
+        }
+      ]
+    },
+    "deporte de argentina/tnt sports premium": {
+      "alt_sources": [
+        {
+          "url": "http://200.219.40.1:8000/play/a0bc/index.m3u8",
+          "label": "Salliquelo (TNT Sports HD)",
+          "priority": 5
+        }
+      ]
+    },
+    "deporte de argentina/tyc sports": {
+      "alt_sources": [
+        {
+          "url": "http://200.219.40.1:8000/play/a02s/index.m3u8",
+          "label": "Salliquelo (TyC Sports HD)",
           "priority": 5
         }
       ]
@@ -207,305 +208,56 @@
         }
       ]
     },
-    "uruguay/dsports": {
+    "cine y series/amc": {
       "alt_sources": [
         {
-          "url": "http://201.217.246.48:9000/play/a03l",
-          "label": "ECOM Chaco (DSports HD)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a01q/index.m3u8",
-          "label": "Salliquelo (DSports HD)",
+          "url": "http://200.219.40.1:8000/play/a01z/index.m3u8",
+          "label": "Salliquelo (AMC)",
           "priority": 5
         }
       ]
     },
-    "dsports/dsports": {
+    "cine y series/axn": {
       "alt_sources": [
         {
-          "url": "http://201.217.246.48:9000/play/a03l",
-          "label": "ECOM Chaco (DSports HD)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a01q/index.m3u8",
-          "label": "Salliquelo (DSports HD)",
+          "url": "http://200.219.40.1:8000/play/a05f/index.m3u8",
+          "label": "Salliquelo (AXN HD)",
           "priority": 5
         }
       ]
     },
-    "deporte de argentina/deportv": {
+    "cine y series/cinecanal": {
       "alt_sources": [
         {
-          "url": "http://201.217.246.48:9000/play/a03k",
-          "label": "ECOM Chaco (DeporTV)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a06h/index.m3u8",
-          "label": "Salliquelo (DeporTV)",
+          "url": "http://200.219.40.1:8000/play/a07b/index.m3u8",
+          "label": "Salliquelo (Cinecanal HD)",
           "priority": 5
         }
       ]
     },
-    "culturales/discovery channel": {
+    "cine y series/cinemax": {
       "alt_sources": [
         {
-          "url": "http://201.217.246.48:9000/play/a00u",
-          "label": "ECOM Chaco (Discovery Channel HD)",
-          "priority": 10
-        }
-      ]
-    },
-    "culturales/discovery h h": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a00t",
-          "label": "ECOM Chaco (Discovery H&H HD)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a07h/index.m3u8",
-          "label": "Salliquelo (Discovery H&H HD)",
+          "url": "http://200.219.40.1:8000/play/a04s/index.m3u8",
+          "label": "Salliquelo (Cinemax)",
           "priority": 5
         }
       ]
     },
-    "infantiles/discovery kids": {
+    "cine y series/ciudad magazine": {
       "alt_sources": [
         {
-          "url": "http://201.217.246.48:9000/play/a03m",
-          "label": "ECOM Chaco (Discovery Kids)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a06t/index.m3u8",
-          "label": "Salliquelo (Discovery Kids)",
+          "url": "http://200.219.40.1:8000/play/a02h/index.m3u8",
+          "label": "Salliquelo (ciudad magazine)",
           "priority": 5
         }
       ]
     },
-    "culturales/discovery science": {
+    "cine y series/comedy central": {
       "alt_sources": [
         {
-          "url": "http://201.217.246.48:9000/play/a01r",
-          "label": "ECOM Chaco (Discovery Science)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a02k/index.m3u8",
-          "label": "Salliquelo (Discovery Science)",
-          "priority": 5
-        }
-      ]
-    },
-    "culturales/discovery theater": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a025",
-          "label": "ECOM Chaco (Discovery Theater HD)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a02z/index.m3u8",
-          "label": "Salliquelo (Discovery Theater HD)",
-          "priority": 5
-        }
-      ]
-    },
-    "culturales/discovery turbo": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a014",
-          "label": "ECOM Chaco (Discovery Turbo)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a01w/index.m3u8",
-          "label": "Salliquelo (Discovery Turbo)",
-          "priority": 5
-        }
-      ]
-    },
-    "culturales/discovery world": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a027",
-          "label": "ECOM Chaco (Discovery World HD)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a031/index.m3u8",
-          "label": "Salliquelo (Discovery World HD)",
-          "priority": 5
-        }
-      ]
-    },
-    "infantiles/disney channel": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a01x",
-          "label": "ECOM Chaco (Disney Channel HD)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a02r/index.m3u8",
-          "label": "Salliquelo (Disney Channel HD)",
-          "priority": 5
-        }
-      ]
-    },
-    "infantiles/disney junior": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a02g",
-          "label": "ECOM Chaco (Disney Junior)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a04y/index.m3u8",
-          "label": "Salliquelo (Disney Junior)",
-          "priority": 5
-        }
-      ]
-    },
-    "deporte de argentina/espn 2": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a02p",
-          "label": "ECOM Chaco (ESPN 2 HD)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a059/index.m3u8",
-          "label": "Salliquelo (ESPN 2 HD)",
-          "priority": 5
-        }
-      ]
-    },
-    "deportes espn sur/espn 2": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a02p",
-          "label": "ECOM Chaco (ESPN 2 HD)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a059/index.m3u8",
-          "label": "Salliquelo (ESPN 2 HD)",
-          "priority": 5
-        }
-      ]
-    },
-    "deporte de argentina/espn 3": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a02r",
-          "label": "ECOM Chaco (ESPN 3 HD)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a05b/index.m3u8",
-          "label": "Salliquelo (ESPN 3 HD)",
-          "priority": 5
-        }
-      ]
-    },
-    "deportes espn sur/espn 3": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a02r",
-          "label": "ECOM Chaco (ESPN 3 HD)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a05b/index.m3u8",
-          "label": "Salliquelo (ESPN 3 HD)",
-          "priority": 5
-        }
-      ]
-    },
-    "deporte de argentina/espn 4": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a00k",
-          "label": "ECOM Chaco (ESPN 4 HD)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a076/index.m3u8",
-          "label": "Salliquelo (ESPN 4 HD)",
-          "priority": 5
-        }
-      ]
-    },
-    "deportes espn sur/espn 4": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a00k",
-          "label": "ECOM Chaco (ESPN 4 HD)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a076/index.m3u8",
-          "label": "Salliquelo (ESPN 4 HD)",
-          "priority": 5
-        }
-      ]
-    },
-    "deporte de argentina/espn": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a02q",
-          "label": "ECOM Chaco (ESPN HD)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a05a/index.m3u8",
-          "label": "Salliquelo (ESPN HD)",
-          "priority": 5
-        }
-      ]
-    },
-    "deportes espn sur/espn": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a02q",
-          "label": "ECOM Chaco (ESPN HD)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a05a/index.m3u8",
-          "label": "Salliquelo (ESPN HD)",
-          "priority": 5
-        }
-      ]
-    },
-    "deporte de argentina/espn premium": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a00m",
-          "label": "ECOM Chaco (ESPN Premium HD)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a078/index.m3u8",
-          "label": "Salliquelo (ESPN Premium HD)",
-          "priority": 5
-        }
-      ]
-    },
-    "cocina/el gourmet": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a00d",
-          "label": "ECOM Chaco (El Gourmet)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a06w/index.m3u8",
-          "label": "Salliquelo (El Gourmet)",
+          "url": "http://200.219.40.1:8000/play/a02x/index.m3u8",
+          "label": "Salliquelo (Comedy Central HD)",
           "priority": 5
         }
       ]
@@ -513,27 +265,8 @@
     "cine y series/europa europa": {
       "alt_sources": [
         {
-          "url": "http://201.217.246.48:9000/play/a00c",
-          "label": "ECOM Chaco (Europa Europa)",
-          "priority": 10
-        },
-        {
           "url": "http://200.219.40.1:8000/play/a06v/index.m3u8",
           "label": "Salliquelo (Europa Europa)",
-          "priority": 5
-        }
-      ]
-    },
-    "paraguay/eventos": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a00h",
-          "label": "ECOM Chaco (Eventos HD)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a0af/index.m3u8",
-          "label": "Salliquelo (Eventos HD)",
           "priority": 5
         }
       ]
@@ -541,317 +274,23 @@
     "cine y series/fx": {
       "alt_sources": [
         {
-          "url": "http://201.217.246.48:9000/play/a021",
-          "label": "ECOM Chaco (FX HD)",
-          "priority": 10
-        },
-        {
           "url": "http://200.219.40.1:8000/play/a0fz/index.m3u8",
           "label": "Salliquelo (FX HD)",
           "priority": 5
         }
       ]
     },
-    "culturales/film arts": {
+    "cine y series/sony channel": {
       "alt_sources": [
         {
-          "url": "http://201.217.246.48:9000/play/a026",
-          "label": "ECOM Chaco (Film & Arts HD)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a030/index.m3u8",
-          "label": "Salliquelo (Film & Arts HD)",
-          "priority": 5
-        }
-      ]
-    },
-    "deporte de argentina/fox sports 2": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a02s",
-          "label": "ECOM Chaco (Fox Sports 2 HD)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a05c/index.m3u8",
-          "label": "Salliquelo (Fox Sports 2 HD)",
-          "priority": 5
-        }
-      ]
-    },
-    "deporte de argentina/fox sports 3": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a01z",
-          "label": "ECOM Chaco (Fox Sports 3 HD)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a02t/index.m3u8",
-          "label": "Salliquelo (Fox Sports 3 HD)",
-          "priority": 5
-        }
-      ]
-    },
-    "deporte de argentina/fox sports": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a00l",
-          "label": "ECOM Chaco (Fox Sports HD)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a07j/index.m3u8",
-          "label": "Salliquelo (Fox Sports HD)",
-          "priority": 5
-        }
-      ]
-    },
-    "hbo universal/hbo": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a007",
-          "label": "ECOM Chaco (HBO)",
-          "priority": 10
-        }
-      ]
-    },
-    "hbo universal/hbo 2": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a009",
-          "label": "ECOM Chaco (HBO 2)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a06q/index.m3u8",
-          "label": "Salliquelo (HBO 2)",
-          "priority": 5
-        }
-      ]
-    },
-    "hbo universal/hbo family": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a00a",
-          "label": "ECOM Chaco (HBO Family)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a06r/index.m3u8",
-          "label": "Salliquelo (HBO Family)",
-          "priority": 5
-        }
-      ]
-    },
-    "hbo universal/hbo mundi": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a01h",
-          "label": "ECOM Chaco (HBO Mundi)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a02a/index.m3u8",
-          "label": "Salliquelo (HBO Mundi)",
-          "priority": 5
-        }
-      ]
-    },
-    "hbo universal/hbo pop": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a01g",
-          "label": "ECOM Chaco (HBO POP)",
-          "priority": 10
-        }
-      ]
-    },
-    "hbo universal/hbo plus": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a008",
-          "label": "ECOM Chaco (HBO Plus)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a0g7/index.m3u8",
-          "label": "Salliquelo (HBO PLUS)",
-          "priority": 5
-        }
-      ]
-    },
-    "hbo universal/hbo signature": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a01j",
-          "label": "ECOM Chaco (HBO Signature)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a02c/index.m3u8",
-          "label": "Salliquelo (HBO Signature)",
-          "priority": 5
-        }
-      ]
-    },
-    "hbo universal/hbo xtreme": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a01i",
-          "label": "ECOM Chaco (HBO Xtreme)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a02b/index.m3u8",
-          "label": "Salliquelo (HBO Xtreme)",
-          "priority": 5
-        }
-      ]
-    },
-    "culturales/hgtv": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a01q",
-          "label": "ECOM Chaco (HGTV)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a02j/index.m3u8",
-          "label": "Salliquelo (HGTV)",
-          "priority": 5
-        }
-      ]
-    },
-    "musicales/htv": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a01u",
-          "label": "ECOM Chaco (HTV)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a02o/index.m3u8",
-          "label": "Salliquelo (HTV)",
-          "priority": 5
-        }
-      ]
-    },
-    "culturales/history 2": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a01p",
-          "label": "ECOM Chaco (History 2)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a0ab/index.m3u8",
-          "label": "Salliquelo (History 2)",
-          "priority": 5
-        }
-      ]
-    },
-    "interior de argentina/lapacho tv": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a03b",
-          "label": "ECOM Chaco (LAPACHO TV)",
-          "priority": 10
-        }
-      ]
-    },
-    "cocina/lifetime": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a006",
-          "label": "ECOM Chaco (Lifetime)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a06n/index.m3u8",
-          "label": "Salliquelo (Lifetime)",
-          "priority": 5
-        }
-      ]
-    },
-    "musicales/mtv": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a01s",
-          "label": "ECOM Chaco (MTV)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a02m/index.m3u8",
-          "label": "Salliquelo (MTV)",
-          "priority": 5
-        }
-      ]
-    },
-    "argentina/metro": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a01n",
-          "label": "ECOM Chaco (Metro)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a02g/index.m3u8",
-          "label": "Salliquelo (Metro)",
-          "priority": 5
-        }
-      ]
-    },
-    "infantiles/nick jr": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a00b",
-          "label": "ECOM Chaco (Nick Jr)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a06u/index.m3u8",
-          "label": "Salliquelo (Nick Jr)",
-          "priority": 5
-        }
-      ]
-    },
-    "infantiles/nickelodeon": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a02h",
-          "label": "ECOM Chaco (Nickelodeon)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a04z/index.m3u8",
-          "label": "Salliquelo (Nickelodeon)",
-          "priority": 5
-        }
-      ]
-    },
-    "musicales/quiero musica": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a01t",
-          "label": "ECOM Chaco (Quiero Musica)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a02n/index.m3u8",
-          "label": "Salliquelo (Quiero Musica)",
+          "url": "http://200.219.40.1:8000/play/a05d/index.m3u8",
+          "label": "Salliquelo (Sony HD)",
           "priority": 5
         }
       ]
     },
     "cine y series/sony movies": {
       "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a030",
-          "label": "ECOM Chaco (Sony Movies HD)",
-          "priority": 10
-        },
         {
           "url": "http://200.219.40.1:8000/play/a05k/index.m3u8",
           "label": "Salliquelo (Sony Movies HD)",
@@ -862,11 +301,6 @@
     "cine y series/space": {
       "alt_sources": [
         {
-          "url": "http://201.217.246.48:9000/play/a022",
-          "label": "ECOM Chaco (Space HD)",
-          "priority": 10
-        },
-        {
           "url": "http://200.219.40.1:8000/play/a02w/index.m3u8",
           "label": "Salliquelo (Space HD)",
           "priority": 5
@@ -875,11 +309,6 @@
     },
     "cine y series/star channel": {
       "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a00n",
-          "label": "ECOM Chaco (Star Channel HD)",
-          "priority": 10
-        },
         {
           "url": "http://200.219.40.1:8000/play/a079/index.m3u8",
           "label": "Salliquelo (Star Channel HD)",
@@ -890,41 +319,8 @@
     "cine y series/tcm": {
       "alt_sources": [
         {
-          "url": "http://201.217.246.48:9000/play/a017",
-          "label": "ECOM Chaco (TCM)",
-          "priority": 10
-        },
-        {
           "url": "http://200.219.40.1:8000/play/a020/index.m3u8",
           "label": "Salliquelo (TCM)",
-          "priority": 5
-        }
-      ]
-    },
-    "novelas/tlnovelas": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a00f",
-          "label": "ECOM Chaco (TLNovelas)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a0f4/index.m3u8",
-          "label": "Salliquelo (TLNovelas)",
-          "priority": 5
-        }
-      ]
-    },
-    "noticias/tn": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a02o",
-          "label": "ECOM Chaco (TN HD)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a058/index.m3u8",
-          "label": "Salliquelo (TN HD)",
           "priority": 5
         }
       ]
@@ -932,27 +328,8 @@
     "cine y series/tnt": {
       "alt_sources": [
         {
-          "url": "http://201.217.246.48:9000/play/a00p",
-          "label": "ECOM Chaco (TNT HD)",
-          "priority": 10
-        },
-        {
           "url": "http://200.219.40.1:8000/play/a07d/index.m3u8",
           "label": "Salliquelo (TNT HD)",
-          "priority": 5
-        }
-      ]
-    },
-    "novelas/tnt novelas": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a00s",
-          "label": "ECOM Chaco (TNT Novelas HD)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a07g/index.m3u8",
-          "label": "Salliquelo (TNT Novelas HD)",
           "priority": 5
         }
       ]
@@ -960,84 +337,14 @@
     "cine y series/tnt series": {
       "alt_sources": [
         {
-          "url": "http://201.217.246.48:9000/play/a00q",
-          "label": "ECOM Chaco (TNT Series HD)",
-          "priority": 10
-        },
-        {
           "url": "http://200.219.40.1:8000/play/a07e/index.m3u8",
           "label": "Salliquelo (TNT Series HD)",
           "priority": 5
         }
       ]
     },
-    "deporte de argentina/tnt sports premium": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a020",
-          "label": "ECOM Chaco (TNT Sports HD)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a0bc/index.m3u8",
-          "label": "Salliquelo (TNT Sports HD)",
-          "priority": 5
-        }
-      ]
-    },
-    "argentina/telefe": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a003",
-          "label": "ECOM Chaco (Telefe HD)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a0fd/index.m3u8",
-          "label": "Salliquelo (Telefe HD)",
-          "priority": 5
-        }
-      ]
-    },
-    "paraguay/telefuturo": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a034",
-          "label": "ECOM Chaco (Telefuturo)",
-          "priority": 10
-        }
-      ]
-    },
-    "novelas/telemundo": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a037",
-          "label": "ECOM Chaco (Telemundo)",
-          "priority": 10
-        }
-      ]
-    },
-    "deporte de argentina/tyc sports": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a01y",
-          "label": "ECOM Chaco (TyC Sports HD)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a02s/index.m3u8",
-          "label": "Salliquelo (TyC Sports HD)",
-          "priority": 5
-        }
-      ]
-    },
     "cine y series/usa network": {
       "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a01a",
-          "label": "ECOM Chaco (USA Network)",
-          "priority": 10
-        },
         {
           "url": "http://200.219.40.1:8000/play/a023/index.m3u8",
           "label": "Salliquelo (USA Network)",
@@ -1048,41 +355,202 @@
     "cine y series/volver": {
       "alt_sources": [
         {
-          "url": "http://201.217.246.48:9000/play/a018",
-          "label": "ECOM Chaco (Volver)",
-          "priority": 10
-        },
-        {
           "url": "http://200.219.40.1:8000/play/a021/index.m3u8",
           "label": "Salliquelo (Volver)",
           "priority": 5
         }
       ]
     },
-    "cine y series/ciudad magazine": {
+    "cine y series/warner tv": {
       "alt_sources": [
         {
-          "url": "http://201.217.246.48:9000/play/a01o",
-          "label": "ECOM Chaco (ciudad magazine)",
-          "priority": 10
+          "url": "http://200.219.40.1:8000/play/a05e/index.m3u8",
+          "label": "Salliquelo (Warner Channel HD)",
+          "priority": 5
         },
         {
-          "url": "http://200.219.40.1:8000/play/a02h/index.m3u8",
-          "label": "Salliquelo (ciudad magazine)",
+          "url": "http://45.171.64.30:6060/play/a02u/index.m3u8",
+          "label": "LATAM Astra (Warner TV)",
+          "priority": 6
+        }
+      ]
+    },
+    "infantiles/baby tv": {
+      "alt_sources": [
+        {
+          "url": "http://200.219.40.1:8000/play/a02e/index.m3u8",
+          "label": "Salliquelo (Baby TV)",
           "priority": 5
         }
       ]
     },
-    "argentina/el trece": {
+    "infantiles/cartoon network": {
       "alt_sources": [
         {
-          "url": "http://201.217.246.48:9000/play/a004",
-          "label": "ECOM Chaco (el trece HD)",
-          "priority": 10
-        },
+          "url": "http://200.219.40.1:8000/play/a075/index.m3u8",
+          "label": "Salliquelo (Cartoon Network HD)",
+          "priority": 5
+        }
+      ]
+    },
+    "infantiles/discovery kids": {
+      "alt_sources": [
         {
-          "url": "http://200.219.40.1:8000/play/a0bg/index.m3u8",
-          "label": "Salliquelo (el trece HD)",
+          "url": "http://200.219.40.1:8000/play/a06t/index.m3u8",
+          "label": "Salliquelo (Discovery Kids)",
+          "priority": 5
+        }
+      ]
+    },
+    "infantiles/disney channel": {
+      "alt_sources": [
+        {
+          "url": "http://200.219.40.1:8000/play/a02r/index.m3u8",
+          "label": "Salliquelo (Disney Channel HD)",
+          "priority": 5
+        }
+      ]
+    },
+    "infantiles/disney junior": {
+      "alt_sources": [
+        {
+          "url": "http://200.219.40.1:8000/play/a04y/index.m3u8",
+          "label": "Salliquelo (Disney Junior)",
+          "priority": 5
+        }
+      ]
+    },
+    "infantiles/nick jr": {
+      "alt_sources": [
+        {
+          "url": "http://200.219.40.1:8000/play/a06u/index.m3u8",
+          "label": "Salliquelo (Nick Jr)",
+          "priority": 5
+        }
+      ]
+    },
+    "infantiles/nickelodeon": {
+      "alt_sources": [
+        {
+          "url": "http://200.219.40.1:8000/play/a04z/index.m3u8",
+          "label": "Salliquelo (Nickelodeon)",
+          "priority": 5
+        }
+      ]
+    },
+    "infantiles/paka paka": {
+      "alt_sources": [
+        {
+          "url": "http://200.219.40.1:8000/play/a01n/index.m3u8",
+          "label": "Salliquelo (Pakapaka)",
+          "priority": 5
+        }
+      ]
+    },
+    "culturales/discovery science": {
+      "alt_sources": [
+        {
+          "url": "http://200.219.40.1:8000/play/a02k/index.m3u8",
+          "label": "Salliquelo (Discovery Science)",
+          "priority": 5
+        }
+      ]
+    },
+    "culturales/discovery theater": {
+      "alt_sources": [
+        {
+          "url": "http://200.219.40.1:8000/play/a02z/index.m3u8",
+          "label": "Salliquelo (Discovery Theater HD)",
+          "priority": 5
+        }
+      ]
+    },
+    "culturales/discovery turbo": {
+      "alt_sources": [
+        {
+          "url": "http://200.219.40.1:8000/play/a01w/index.m3u8",
+          "label": "Salliquelo (Discovery Turbo)",
+          "priority": 5
+        }
+      ]
+    },
+    "culturales/discovery world": {
+      "alt_sources": [
+        {
+          "url": "http://200.219.40.1:8000/play/a031/index.m3u8",
+          "label": "Salliquelo (Discovery World HD)",
+          "priority": 5
+        }
+      ]
+    },
+    "culturales/hgtv": {
+      "alt_sources": [
+        {
+          "url": "http://200.219.40.1:8000/play/a02j/index.m3u8",
+          "label": "Salliquelo (HGTV)",
+          "priority": 5
+        }
+      ]
+    },
+    "culturales/history": {
+      "alt_sources": [
+        {
+          "url": "http://200.219.40.1:8000/play/a05h/index.m3u8",
+          "label": "Salliquelo (The History Channel HD)",
+          "priority": 5
+        }
+      ]
+    },
+    "culturales/history 2": {
+      "alt_sources": [
+        {
+          "url": "http://200.219.40.1:8000/play/a0ab/index.m3u8",
+          "label": "Salliquelo (History 2)",
+          "priority": 5
+        }
+      ]
+    },
+    "culturales/national geographic": {
+      "alt_sources": [
+        {
+          "url": "http://200.219.40.1:8000/play/a05g/index.m3u8",
+          "label": "Salliquelo (Nat Geo HD)",
+          "priority": 5
+        }
+      ]
+    },
+    "novelas/tlnovelas": {
+      "alt_sources": [
+        {
+          "url": "http://200.219.40.1:8000/play/a0f4/index.m3u8",
+          "label": "Salliquelo (TLNovelas)",
+          "priority": 5
+        }
+      ]
+    },
+    "novelas/tnt novelas": {
+      "alt_sources": [
+        {
+          "url": "http://200.219.40.1:8000/play/a07g/index.m3u8",
+          "label": "Salliquelo (TNT Novelas HD)",
+          "priority": 5
+        }
+      ]
+    },
+    "cocina/el gourmet": {
+      "alt_sources": [
+        {
+          "url": "http://200.219.40.1:8000/play/a06w/index.m3u8",
+          "label": "Salliquelo (El Gourmet)",
+          "priority": 5
+        }
+      ]
+    },
+    "cocina/lifetime": {
+      "alt_sources": [
+        {
+          "url": "http://200.219.40.1:8000/play/a06n/index.m3u8",
+          "label": "Salliquelo (Lifetime)",
           "priority": 5
         }
       ]
@@ -1101,355 +569,264 @@
         }
       ]
     },
-    "novelas/pasiones": {
+    "musicales/htv": {
       "alt_sources": [
         {
-          "url": "http://201.217.246.48:9000/play/a03d",
-          "label": "ECOM Chaco (pasiones)",
-          "priority": 10
+          "url": "http://200.219.40.1:8000/play/a02o/index.m3u8",
+          "label": "Salliquelo (HTV)",
+          "priority": 5
+        }
+      ]
+    },
+    "musicales/mtv": {
+      "alt_sources": [
+        {
+          "url": "http://200.219.40.1:8000/play/a02m/index.m3u8",
+          "label": "Salliquelo (MTV)",
+          "priority": 5
+        }
+      ]
+    },
+    "deportes espn sur/espn": {
+      "alt_sources": [
+        {
+          "url": "http://200.219.40.1:8000/play/a05a/index.m3u8",
+          "label": "Salliquelo (ESPN HD)",
+          "priority": 5
+        }
+      ]
+    },
+    "deportes espn sur/espn 2": {
+      "alt_sources": [
+        {
+          "url": "http://200.219.40.1:8000/play/a059/index.m3u8",
+          "label": "Salliquelo (ESPN 2 HD)",
+          "priority": 5
+        }
+      ]
+    },
+    "deportes espn sur/espn 3": {
+      "alt_sources": [
+        {
+          "url": "http://200.219.40.1:8000/play/a05b/index.m3u8",
+          "label": "Salliquelo (ESPN 3 HD)",
+          "priority": 5
+        }
+      ]
+    },
+    "deportes espn sur/espn 4": {
+      "alt_sources": [
+        {
+          "url": "http://200.219.40.1:8000/play/a076/index.m3u8",
+          "label": "Salliquelo (ESPN 4 HD)",
+          "priority": 5
+        }
+      ]
+    },
+    "hbo & universal/hbo": {
+      "alt_sources": [
+        {
+          "url": "http://45.171.64.30:6060/play/a007/index.m3u8",
+          "label": "LATAM Astra (HBO)",
+          "priority": 6
+        }
+      ]
+    },
+    "hbo & universal/hbo 2": {
+      "alt_sources": [
+        {
+          "url": "http://200.219.40.1:8000/play/a06q/index.m3u8",
+          "label": "Salliquelo (HBO 2)",
+          "priority": 7
+        }
+      ]
+    },
+    "hbo & universal/hbo family": {
+      "alt_sources": [
+        {
+          "url": "http://200.219.40.1:8000/play/a06r/index.m3u8",
+          "label": "Salliquelo (HBO Family)",
+          "priority": 7
+        }
+      ]
+    },
+    "hbo & universal/hbo plus": {
+      "alt_sources": [
+        {
+          "url": "http://200.219.40.1:8000/play/a0g7/index.m3u8",
+          "label": "Salliquelo (HBO Plus)",
+          "priority": 7
+        }
+      ]
+    },
+    "hbo & universal/hbo mundi": {
+      "alt_sources": [
+        {
+          "url": "http://200.219.40.1:8000/play/a02a/index.m3u8",
+          "label": "Salliquelo (HBO Mundi)",
+          "priority": 7
+        }
+      ]
+    },
+    "hbo & universal/hbo xtreme": {
+      "alt_sources": [
+        {
+          "url": "http://200.219.40.1:8000/play/a02b/index.m3u8",
+          "label": "Salliquelo (HBO Xtreme)",
+          "priority": 7
+        }
+      ]
+    },
+    "hbo & universal/hbo signature": {
+      "alt_sources": [
+        {
+          "url": "http://200.219.40.1:8000/play/a02c/index.m3u8",
+          "label": "Salliquelo (HBO Signature)",
+          "priority": 7
+        }
+      ]
+    },
+    "hbo & universal/hbo pop": {
+      "alt_sources": [
+        {
+          "url": "http://45.171.64.30:6060/play/a01g/index.m3u8",
+          "label": "LATAM Astra (HBO Pop)",
+          "priority": 6
+        }
+      ]
+    },
+    "hbo & universal/universal tv": {
+      "alt_sources": [
+        {
+          "url": "http://200.219.40.1:8000/play/a05j/index.m3u8",
+          "label": "Salliquelo (Universal TV)",
+          "priority": 7
+        }
+      ]
+    },
+    "hbo & universal/cinema": {
+      "alt_sources": [
+        {
+          "url": "http://38.250.174.39:8199/play/a01a/index.m3u8",
+          "label": "PE Astra (Cinema)",
+          "priority": 6
+        }
+      ]
+    },
+    "hbo & universal/comedy": {
+      "alt_sources": [
+        {
+          "url": "http://38.250.174.39:8199/play/a01d/index.m3u8",
+          "label": "PE Astra (Comedy)",
+          "priority": 6
+        }
+      ]
+    },
+    "hbo & universal/crime": {
+      "alt_sources": [
+        {
+          "url": "http://38.250.174.39:8199/play/a01e/index.m3u8",
+          "label": "PE Astra (Crime)",
+          "priority": 6
+        }
+      ]
+    },
+    "hbo & universal/premiere": {
+      "alt_sources": [
+        {
+          "url": "http://38.250.174.39:8199/play/a01f/index.m3u8",
+          "label": "PE Astra (Premiere)",
+          "priority": 6
+        }
+      ]
+    },
+    "hbo & universal/reality": {
+      "alt_sources": [
+        {
+          "url": "http://38.250.174.39:8199/play/a01i/index.m3u8",
+          "label": "PE Astra (Reality)",
+          "priority": 6
+        }
+      ]
+    },
+    "cine y series/a&e": {
+      "alt_sources": [
+        {
+          "url": "http://38.250.174.39:8199/play/a02y/index.m3u8",
+          "label": "PE Astra (A&E)",
+          "priority": 6
+        }
+      ]
+    },
+    "culturales/discovery channel": {
+      "alt_sources": [
+        {
+          "url": "http://38.250.174.39:8199/play/a00u/index.m3u8",
+          "label": "PE Astra (Discovery Ch)",
+          "priority": 6
+        }
+      ]
+    },
+    "culturales/discovery h&h": {
+      "alt_sources": [
+        {
+          "url": "http://45.171.64.30:6060/play/a00t/index.m3u8",
+          "label": "LATAM Astra (Disc H&H)",
+          "priority": 6
+        }
+      ]
+    },
+    "infantiles/adult swim": {
+      "alt_sources": [
+        {
+          "url": "http://45.171.64.30:6060/play/a00r/index.m3u8",
+          "label": "LATAM Astra (Adult Swim)",
+          "priority": 6
         }
       ]
     },
     "infantiles/plim plim": {
       "alt_sources": [
         {
-          "url": "http://201.217.246.48:9000/play/a03e",
-          "label": "ECOM Chaco (plim plim)",
-          "priority": 10
+          "url": "http://38.250.174.39:8199/play/a03e/index.m3u8",
+          "label": "PE Astra (Plim Plim)",
+          "priority": 6
         }
       ]
     },
-    "argentina/elnueve": {
+    "internacionales/cnn en español": {
       "alt_sources": [
         {
-          "url": "http://201.217.246.48:9000/play/a02n",
-          "label": "ECOM Chaco (el nueve HD)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a0fe/index.m3u8",
-          "label": "Salliquelo (el nueve HD)",
-          "priority": 5
+          "url": "http://45.171.64.30:6060/play/a02k/index.m3u8",
+          "label": "LATAM Astra (CNN ES)",
+          "priority": 6
         }
       ]
     },
-    "infantiles/paka paka": {
+    "novelas/telemundo": {
       "alt_sources": [
         {
-          "url": "http://201.217.246.48:9000/play/a00x",
-          "label": "ECOM Chaco (Pakapaka)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a01n/index.m3u8",
-          "label": "Salliquelo (Pakapaka)",
-          "priority": 5
+          "url": "http://38.250.174.39:8199/play/a037/index.m3u8",
+          "label": "PE Astra (Telemundo)",
+          "priority": 6
         }
       ]
     },
-    "argentina/canal encuentro": {
+    "novelas/pasiones": {
       "alt_sources": [
         {
-          "url": "http://201.217.246.48:9000/play/a00w",
-          "label": "ECOM Chaco (Encuentro)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a01m/index.m3u8",
-          "label": "Salliquelo (Encuentro)",
-          "priority": 5
+          "url": "http://45.171.64.30:6060/play/a03d/index.m3u8",
+          "label": "LATAM Astra (Pasiones)",
+          "priority": 6
         }
       ]
     },
-    "culturales/national geographic": {
+    "paraguay/telefuturo": {
       "alt_sources": [
         {
-          "url": "http://201.217.246.48:9000/play/a02w",
-          "label": "ECOM Chaco (Nat Geo HD)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a05g/index.m3u8",
-          "label": "Salliquelo (Nat Geo HD)",
-          "priority": 5
-        }
-      ]
-    },
-    "culturales/history": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a02x",
-          "label": "ECOM Chaco (The History Channel HD)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a05h/index.m3u8",
-          "label": "Salliquelo (The History Channel HD)",
-          "priority": 5
-        }
-      ]
-    },
-    "cine y series/warner tv": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a02u",
-          "label": "ECOM Chaco (Warner Channel HD)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a05e/index.m3u8",
-          "label": "Salliquelo (Warner Channel HD)",
-          "priority": 5
-        }
-      ]
-    },
-    "cine y series/sony channel": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a02t",
-          "label": "ECOM Chaco (Sony HD)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a05d/index.m3u8",
-          "label": "Salliquelo (Sony HD)",
-          "priority": 5
-        }
-      ]
-    },
-    "hbo universal/universal tv": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a02z",
-          "label": "ECOM Chaco (Universal HD)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a05j/index.m3u8",
-          "label": "Salliquelo (Universal HD)",
-          "priority": 5
-        }
-      ]
-    },
-    "argentina/america 2": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a02l",
-          "label": "ECOM Chaco (America TV HD)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a055/index.m3u8",
-          "label": "Salliquelo (America TV HD)",
-          "priority": 5
-        }
-      ]
-    },
-    "noticias/cronica tv": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a010",
-          "label": "ECOM Chaco (Cronica)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a0fp/index.m3u8",
-          "label": "Salliquelo (CRONICA HD)",
-          "priority": 5
-        }
-      ]
-    },
-    "internacionales/cnn en espanol": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a02k",
-          "label": "ECOM Chaco (CNN en Espanol)",
-          "priority": 10
-        }
-      ]
-    },
-    "argentina/argentinisima": {
-      "alt_sources": [
-        {
-          "url": "http://200.219.40.1:8000/play/a0fr/index.m3u8",
-          "label": "Salliquelo (ARGENTINISIMA)",
-          "priority": 5
-        }
-      ]
-    },
-    "argentina/canal de la ciudad": {
-      "alt_sources": [
-        {
-          "url": "http://200.219.40.1:8000/play/a06e/index.m3u8",
-          "label": "Salliquelo (Canal de la Ciudad)",
-          "priority": 5
-        }
-      ]
-    },
-    "internacionales/tve": {
-      "alt_sources": [
-        {
-          "url": "http://200.219.40.1:8000/play/a072/index.m3u8",
-          "label": "Salliquelo (TVE)",
-          "priority": 5
-        }
-      ]
-    },
-    "deporte de argentina/am sports": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a013",
-          "label": "ECOM Chaco (AM Sports)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a0g4/index.m3u8",
-          "label": "Salliquelo (AM Sport)",
-          "priority": 5
-        }
-      ]
-    },
-    "deportes espn sur/espn 5": {
-      "alt_sources": [
-        {
-          "url": "http://190.93.224.42/ESPN-5/tracks-v1a1/mono.m3u8",
-          "label": "HLS ESPN5 (CO CDN)",
-          "priority": 8
-        }
-      ]
-    },
-    "deportes espn sur/espn 6": {
-      "alt_sources": [
-        {
-          "url": "http://190.93.224.42/ESPN-6/tracks-v1a1/mono.m3u8",
-          "label": "HLS ESPN6 (CO CDN)",
-          "priority": 8
-        }
-      ]
-    },
-    "deportes espn sur/espn 7": {
-      "alt_sources": [
-        {
-          "url": "http://190.93.224.42/ESPN-7/tracks-v1a1/mono.m3u8",
-          "label": "HLS ESPN7 (CO CDN)",
-          "priority": 8
-        }
-      ]
-    },
-    "dsports/dsports 🇦🇷": {
-      "alt_sources": [
-        {
-          "url": "http://s2.bufaloweb.com/bufalo9/index.m3u8",
-          "label": "HLS DSports (bufaloweb)",
-          "priority": 7
-        }
-      ]
-    },
-    "culturales/animal planet": {
-      "alt_sources": [
-        {
-          "url": "http://200.50.155.180:8010/play/animal/index.m3u8",
-          "label": "HLS AnimalPlanet (AR Astra)",
-          "priority": 8
-        }
-      ]
-    },
-    "culturales/discovery id": {
-      "alt_sources": [
-        {
-          "url": "http://38.250.174.39:8199/play/a03f/index.m3u8",
-          "label": "HLS DiscoveryID (PE Astra)",
-          "priority": 8
-        }
-      ]
-    },
-    "culturales/discovery tlc": {
-      "alt_sources": [
-        {
-          "url": "http://38.250.174.39:8199/play/a02r/index.m3u8",
-          "label": "HLS DiscoveryTLC (PE Astra)",
-          "priority": 8
-        }
-      ]
-    },
-    "culturales/e-entertaiment": {
-      "alt_sources": [
-        {
-          "url": "https://streaming.onnethn.com/E_ENTERTAINMENT/tracks-v1a1/mono.m3u8",
-          "label": "HLS E! (HN CDN)",
-          "priority": 7
-        }
-      ]
-    },
-    "cocina/food network": {
-      "alt_sources": [
-        {
-          "url": "https://cdn-6.nxplay.com.br/FOOD_NETWORK/tracks-v1a1/mono.m3u8",
-          "label": "HLS FoodNetwork (BR CDN)",
-          "priority": 7
-        }
-      ]
-    },
-    "infantiles/cartoonito": {
-      "alt_sources": [
-        {
-          "url": "http://200.50.155.180:8010/play/cartoonito/index.m3u8",
-          "label": "HLS Cartoonito (AR Astra)",
-          "priority": 8
-        }
-      ]
-    },
-    "infantiles/tooncast": {
-      "alt_sources": [
-        {
-          "url": "https://cdn-1.netplaygo.com.br/TOONCAST/tracks-v1a1/mono.m3u8",
-          "label": "HLS Tooncast (BR CDN)",
-          "priority": 7
-        }
-      ]
-    },
-    "infantiles/dreamworks tv": {
-      "alt_sources": [
-        {
-          "url": "https://cdn-6.nxplay.com.br/DREAMWORKS/tracks-v1a1/mono.m3u8",
-          "label": "HLS DreamWorks (BR CDN)",
-          "priority": 7
-        }
-      ]
-    },
-    "cine y series/cine.ar": {
-      "alt_sources": [
-        {
-          "url": "http://200.50.155.180:8010/play/a0h12/index.m3u8",
-          "label": "HLS Cine.AR (AR Astra)",
-          "priority": 8
-        }
-      ]
-    },
-    "hbo & universal/studio": {
-      "alt_sources": [
-        {
-          "url": "http://38.250.174.39:8199/play/a010/index.m3u8",
-          "label": "HLS Studio Universal (PE Astra)",
-          "priority": 8
-        }
-      ]
-    },
-    "cine y series/a3cine": {
-      "alt_sources": [
-        {
-          "url": "http://138.59.177.78:9999/play/a0fv/index.m3u8",
-          "label": "HLS A3Cine (Astra)",
-          "priority": 8
-        }
-      ]
-    },
-    "cine y series/amc series": {
-      "alt_sources": [
-        {
-          "url": "http://45.171.64.30:6060/play/a005/index.m3u8",
-          "label": "HLS AMC Series (Astra)",
-          "priority": 8
+          "url": "http://45.171.64.30:6060/play/a034/index.m3u8",
+          "label": "LATAM Astra (Telefuturo)",
+          "priority": 6
         }
       ]
     }
