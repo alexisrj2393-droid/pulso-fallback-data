@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "_meta": {
-    "generated": "2026-12-23T18:45:16Z",
-    "description": "PulsoTV fallback - ECOM primary + multi-server backup"
+    "generated": "2026-12-24T00:20:59Z",
+    "description": "PulsoTV fallback - ECOM primary + multi-server backup (incl. PE Astra)"
   },
   "channels": {
     "paraguay/eventos": {
@@ -26,6 +26,11 @@
     "uruguay/dsports 2": {
       "alt_sources": [
         {
+          "url": "http://201.217.246.48:9000/play/a02d",
+          "label": "ECOM Chaco (DSports 2 HD)",
+          "priority": 10
+        },
+        {
           "url": "http://200.219.40.1:8000/play/a0fy/index.m3u8",
           "label": "Salliquelo (DSports 2 HD)",
           "priority": 5
@@ -46,6 +51,11 @@
         {
           "url": "http://200.219.40.1:8000/play/a0bg/index.m3u8",
           "label": "Salliquelo (el trece HD)",
+          "priority": 5
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a01d/index.m3u8",
+          "label": "PE Astra (El Trece)",
           "priority": 5
         }
       ]
@@ -110,6 +120,11 @@
           "url": "http://200.219.40.1:8000/play/a05a/index.m3u8",
           "label": "Salliquelo (ESPN HD)",
           "priority": 5
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a03s/index.m3u8",
+          "label": "PE Astra (ESPN HD)",
+          "priority": 5
         }
       ]
     },
@@ -118,6 +133,11 @@
         {
           "url": "http://200.219.40.1:8000/play/a059/index.m3u8",
           "label": "Salliquelo (ESPN 2 HD)",
+          "priority": 5
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a0an/index.m3u8",
+          "label": "PE Astra (ESPN 2 HD)",
           "priority": 5
         }
       ]
@@ -128,6 +148,11 @@
           "url": "http://200.219.40.1:8000/play/a05b/index.m3u8",
           "label": "Salliquelo (ESPN 3 HD)",
           "priority": 5
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a039/index.m3u8",
+          "label": "PE Astra (ESPN 3 HD)",
+          "priority": 5
         }
       ]
     },
@@ -137,6 +162,11 @@
           "url": "http://200.219.40.1:8000/play/a076/index.m3u8",
           "label": "Salliquelo (ESPN 4 HD)",
           "priority": 5
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a04h/index.m3u8",
+          "label": "PE Astra (ESPN 4HD)",
+          "priority": 5
         }
       ]
     },
@@ -145,6 +175,11 @@
         {
           "url": "http://200.219.40.1:8000/play/a078/index.m3u8",
           "label": "Salliquelo (ESPN Premium HD)",
+          "priority": 5
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a03w/index.m3u8",
+          "label": "PE Astra (ESPN Premium HD)",
           "priority": 5
         }
       ]
@@ -182,6 +217,11 @@
           "url": "http://200.219.40.1:8000/play/a0bc/index.m3u8",
           "label": "Salliquelo (TNT Sports HD)",
           "priority": 5
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a03i/index.m3u8",
+          "label": "PE Astra (TNT Sports Premiun HD)",
+          "priority": 5
         }
       ]
     },
@@ -194,25 +234,16 @@
         }
       ]
     },
-    "dsports/dsports 2": {
-      "alt_sources": [
-        {
-          "url": "http://201.217.246.48:9000/play/a02d",
-          "label": "ECOM Chaco (DSports 2 HD)",
-          "priority": 10
-        },
-        {
-          "url": "http://200.219.40.1:8000/play/a0fy/index.m3u8",
-          "label": "Salliquelo (DSports 2 HD)",
-          "priority": 5
-        }
-      ]
-    },
     "cine y series/amc": {
       "alt_sources": [
         {
           "url": "http://200.219.40.1:8000/play/a01z/index.m3u8",
           "label": "Salliquelo (AMC)",
+          "priority": 5
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a033/index.m3u8",
+          "label": "PE Astra (AMC HD)",
           "priority": 5
         }
       ]
@@ -223,6 +254,11 @@
           "url": "http://200.219.40.1:8000/play/a05f/index.m3u8",
           "label": "Salliquelo (AXN HD)",
           "priority": 5
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a04c/index.m3u8",
+          "label": "PE Astra (AXN HD)",
+          "priority": 5
         }
       ]
     },
@@ -232,6 +268,11 @@
           "url": "http://200.219.40.1:8000/play/a07b/index.m3u8",
           "label": "Salliquelo (Cinecanal HD)",
           "priority": 5
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a048/index.m3u8",
+          "label": "PE Astra (Cinecanal HD)",
+          "priority": 5
         }
       ]
     },
@@ -240,6 +281,11 @@
         {
           "url": "http://200.219.40.1:8000/play/a04s/index.m3u8",
           "label": "Salliquelo (Cinemax)",
+          "priority": 5
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a06s/index.m3u8",
+          "label": "PE Astra (Cinemax)",
           "priority": 5
         }
       ]
@@ -259,6 +305,11 @@
           "url": "http://200.219.40.1:8000/play/a02x/index.m3u8",
           "label": "Salliquelo (Comedy Central HD)",
           "priority": 5
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a02z/index.m3u8",
+          "label": "PE Astra (Comedy Central HD)",
+          "priority": 5
         }
       ]
     },
@@ -277,6 +328,11 @@
           "url": "http://200.219.40.1:8000/play/a0fz/index.m3u8",
           "label": "Salliquelo (FX HD)",
           "priority": 5
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a04i/index.m3u8",
+          "label": "PE Astra (FX HD)",
+          "priority": 5
         }
       ]
     },
@@ -285,6 +341,11 @@
         {
           "url": "http://200.219.40.1:8000/play/a05d/index.m3u8",
           "label": "Salliquelo (Sony HD)",
+          "priority": 5
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a04a/index.m3u8",
+          "label": "PE Astra (SONY CHANNEL HD)",
           "priority": 5
         }
       ]
@@ -295,6 +356,11 @@
           "url": "http://200.219.40.1:8000/play/a05k/index.m3u8",
           "label": "Salliquelo (Sony Movies HD)",
           "priority": 5
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a08j/index.m3u8",
+          "label": "PE Astra (Sony Movies)",
+          "priority": 5
         }
       ]
     },
@@ -303,6 +369,11 @@
         {
           "url": "http://200.219.40.1:8000/play/a02w/index.m3u8",
           "label": "Salliquelo (Space HD)",
+          "priority": 5
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a0da/index.m3u8",
+          "label": "PE Astra (Space HD)",
           "priority": 5
         }
       ]
@@ -313,6 +384,11 @@
           "url": "http://200.219.40.1:8000/play/a079/index.m3u8",
           "label": "Salliquelo (Star Channel HD)",
           "priority": 5
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a04j/index.m3u8",
+          "label": "PE Astra (STAR CHANNEL HD)",
+          "priority": 5
         }
       ]
     },
@@ -321,6 +397,11 @@
         {
           "url": "http://200.219.40.1:8000/play/a020/index.m3u8",
           "label": "Salliquelo (TCM)",
+          "priority": 5
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a00y/index.m3u8",
+          "label": "PE Astra (TCM)",
           "priority": 5
         }
       ]
@@ -331,6 +412,11 @@
           "url": "http://200.219.40.1:8000/play/a07d/index.m3u8",
           "label": "Salliquelo (TNT HD)",
           "priority": 5
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a047/index.m3u8",
+          "label": "PE Astra (TNT HD)",
+          "priority": 5
         }
       ]
     },
@@ -339,6 +425,11 @@
         {
           "url": "http://200.219.40.1:8000/play/a07e/index.m3u8",
           "label": "Salliquelo (TNT Series HD)",
+          "priority": 5
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a034/index.m3u8",
+          "label": "PE Astra (TNT Series HD)",
           "priority": 5
         }
       ]
@@ -372,6 +463,11 @@
           "url": "http://45.171.64.30:6060/play/a02u/index.m3u8",
           "label": "LATAM Astra (Warner TV)",
           "priority": 6
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a04b/index.m3u8",
+          "label": "PE Astra (Warner Channel HD)",
+          "priority": 5
         }
       ]
     },
@@ -380,6 +476,11 @@
         {
           "url": "http://200.219.40.1:8000/play/a02e/index.m3u8",
           "label": "Salliquelo (Baby TV)",
+          "priority": 5
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a022/index.m3u8",
+          "label": "PE Astra (Baby TV)",
           "priority": 5
         }
       ]
@@ -390,6 +491,11 @@
           "url": "http://200.219.40.1:8000/play/a075/index.m3u8",
           "label": "Salliquelo (Cartoon Network HD)",
           "priority": 5
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a08g/index.m3u8",
+          "label": "PE Astra (Cartoon Network HD)",
+          "priority": 5
         }
       ]
     },
@@ -398,6 +504,11 @@
         {
           "url": "http://200.219.40.1:8000/play/a06t/index.m3u8",
           "label": "Salliquelo (Discovery Kids)",
+          "priority": 5
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a0bn/index.m3u8",
+          "label": "PE Astra (Discovery Kids HD)",
           "priority": 5
         }
       ]
@@ -408,6 +519,11 @@
           "url": "http://200.219.40.1:8000/play/a02r/index.m3u8",
           "label": "Salliquelo (Disney Channel HD)",
           "priority": 5
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a04f/index.m3u8",
+          "label": "PE Astra (Disney HD)",
+          "priority": 5
         }
       ]
     },
@@ -416,6 +532,11 @@
         {
           "url": "http://200.219.40.1:8000/play/a04y/index.m3u8",
           "label": "Salliquelo (Disney Junior)",
+          "priority": 5
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a025/index.m3u8",
+          "label": "PE Astra (Disney Junior)",
           "priority": 5
         }
       ]
@@ -435,6 +556,11 @@
           "url": "http://200.219.40.1:8000/play/a04z/index.m3u8",
           "label": "Salliquelo (Nickelodeon)",
           "priority": 5
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a03l/index.m3u8",
+          "label": "PE Astra (Nick HD)",
+          "priority": 5
         }
       ]
     },
@@ -453,6 +579,11 @@
           "url": "http://200.219.40.1:8000/play/a02k/index.m3u8",
           "label": "Salliquelo (Discovery Science)",
           "priority": 5
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a02b/index.m3u8",
+          "label": "PE Astra (Discovery Science)",
+          "priority": 5
         }
       ]
     },
@@ -461,6 +592,11 @@
         {
           "url": "http://200.219.40.1:8000/play/a02z/index.m3u8",
           "label": "Salliquelo (Discovery Theater HD)",
+          "priority": 5
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a03e/index.m3u8",
+          "label": "PE Astra (Discovery Theater HD)",
           "priority": 5
         }
       ]
@@ -471,6 +607,11 @@
           "url": "http://200.219.40.1:8000/play/a01w/index.m3u8",
           "label": "Salliquelo (Discovery Turbo)",
           "priority": 5
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a026/index.m3u8",
+          "label": "PE Astra (Discovery Turbo)",
+          "priority": 5
         }
       ]
     },
@@ -479,6 +620,11 @@
         {
           "url": "http://200.219.40.1:8000/play/a031/index.m3u8",
           "label": "Salliquelo (Discovery World HD)",
+          "priority": 5
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a036/index.m3u8",
+          "label": "PE Astra (Discovery World HD)",
           "priority": 5
         }
       ]
@@ -489,6 +635,11 @@
           "url": "http://200.219.40.1:8000/play/a02j/index.m3u8",
           "label": "Salliquelo (HGTV)",
           "priority": 5
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a02f/index.m3u8",
+          "label": "PE Astra (HGTV)",
+          "priority": 5
         }
       ]
     },
@@ -497,6 +648,11 @@
         {
           "url": "http://200.219.40.1:8000/play/a05h/index.m3u8",
           "label": "Salliquelo (The History Channel HD)",
+          "priority": 5
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a045/index.m3u8",
+          "label": "PE Astra (History Channel HD)",
           "priority": 5
         }
       ]
@@ -507,6 +663,11 @@
           "url": "http://200.219.40.1:8000/play/a0ab/index.m3u8",
           "label": "Salliquelo (History 2)",
           "priority": 5
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a00j/index.m3u8",
+          "label": "PE Astra (History 2)",
+          "priority": 5
         }
       ]
     },
@@ -515,6 +676,11 @@
         {
           "url": "http://200.219.40.1:8000/play/a05g/index.m3u8",
           "label": "Salliquelo (Nat Geo HD)",
+          "priority": 5
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a046/index.m3u8",
+          "label": "PE Astra (Nat Geo HD)",
           "priority": 5
         }
       ]
@@ -525,6 +691,11 @@
           "url": "http://200.219.40.1:8000/play/a0f4/index.m3u8",
           "label": "Salliquelo (TLNovelas)",
           "priority": 5
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a06n/index.m3u8",
+          "label": "PE Astra (Tlnovelas)",
+          "priority": 5
         }
       ]
     },
@@ -533,6 +704,11 @@
         {
           "url": "http://200.219.40.1:8000/play/a07g/index.m3u8",
           "label": "Salliquelo (TNT Novelas HD)",
+          "priority": 5
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a038/index.m3u8",
+          "label": "PE Astra (TNT Novelas HD)",
           "priority": 5
         }
       ]
@@ -543,6 +719,11 @@
           "url": "http://200.219.40.1:8000/play/a06w/index.m3u8",
           "label": "Salliquelo (El Gourmet)",
           "priority": 5
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a030/index.m3u8",
+          "label": "PE Astra (El Gourmet HD)",
+          "priority": 5
         }
       ]
     },
@@ -551,6 +732,11 @@
         {
           "url": "http://200.219.40.1:8000/play/a06n/index.m3u8",
           "label": "Salliquelo (Lifetime)",
+          "priority": 5
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a02i/index.m3u8",
+          "label": "PE Astra (Lifetime)",
           "priority": 5
         }
       ]
@@ -566,6 +752,11 @@
           "url": "http://200.219.40.1:8000/play/a0fs/index.m3u8",
           "label": "Salliquelo (ENLACE)",
           "priority": 5
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a02j/index.m3u8",
+          "label": "PE Astra (Enlace)",
+          "priority": 5
         }
       ]
     },
@@ -574,6 +765,11 @@
         {
           "url": "http://200.219.40.1:8000/play/a02o/index.m3u8",
           "label": "Salliquelo (HTV)",
+          "priority": 5
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a00q/index.m3u8",
+          "label": "PE Astra (HTV)",
           "priority": 5
         }
       ]
@@ -584,41 +780,10 @@
           "url": "http://200.219.40.1:8000/play/a02m/index.m3u8",
           "label": "Salliquelo (MTV)",
           "priority": 5
-        }
-      ]
-    },
-    "deportes espn sur/espn": {
-      "alt_sources": [
+        },
         {
-          "url": "http://200.219.40.1:8000/play/a05a/index.m3u8",
-          "label": "Salliquelo (ESPN HD)",
-          "priority": 5
-        }
-      ]
-    },
-    "deportes espn sur/espn 2": {
-      "alt_sources": [
-        {
-          "url": "http://200.219.40.1:8000/play/a059/index.m3u8",
-          "label": "Salliquelo (ESPN 2 HD)",
-          "priority": 5
-        }
-      ]
-    },
-    "deportes espn sur/espn 3": {
-      "alt_sources": [
-        {
-          "url": "http://200.219.40.1:8000/play/a05b/index.m3u8",
-          "label": "Salliquelo (ESPN 3 HD)",
-          "priority": 5
-        }
-      ]
-    },
-    "deportes espn sur/espn 4": {
-      "alt_sources": [
-        {
-          "url": "http://200.219.40.1:8000/play/a076/index.m3u8",
-          "label": "Salliquelo (ESPN 4 HD)",
+          "url": "http://190.108.83.69:8000/play/a03a/index.m3u8",
+          "label": "PE Astra (MTV HD)",
           "priority": 5
         }
       ]
@@ -638,6 +803,11 @@
           "url": "http://45.171.64.30:6060/play/a01d/index.m3u8",
           "label": "LATAM Astra (Comedy)",
           "priority": 6
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a0fo/index.m3u8",
+          "label": "PE Astra (Universal Comedy HD)",
+          "priority": 5
         }
       ]
     },
@@ -656,6 +826,11 @@
           "url": "http://38.250.174.39:8199/play/a00u/index.m3u8",
           "label": "PE Astra (Discovery Ch)",
           "priority": 6
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a044/index.m3u8",
+          "label": "PE Astra (Discovery Channel  HD)",
+          "priority": 5
         }
       ]
     },
@@ -665,6 +840,11 @@
           "url": "http://45.171.64.30:6060/play/a00r/index.m3u8",
           "label": "LATAM Astra (Adult Swim)",
           "priority": 6
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a02k/index.m3u8",
+          "label": "PE Astra (Adult Swim)",
+          "priority": 5
         }
       ]
     },
@@ -674,6 +854,11 @@
           "url": "http://38.250.174.39:8199/play/a03e/index.m3u8",
           "label": "PE Astra (Plim Plim)",
           "priority": 6
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a07n/index.m3u8",
+          "label": "PE Astra (Plim Plim TV)",
+          "priority": 5
         }
       ]
     },
@@ -683,6 +868,11 @@
           "url": "http://45.171.64.30:6060/play/a02k/index.m3u8",
           "label": "LATAM Astra (CNN ES)",
           "priority": 6
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a023/index.m3u8",
+          "label": "PE Astra (CNN Espanol)",
+          "priority": 5
         }
       ]
     },
@@ -692,6 +882,11 @@
           "url": "http://38.250.174.39:8199/play/a037/index.m3u8",
           "label": "PE Astra (Telemundo)",
           "priority": 6
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a02d/index.m3u8",
+          "label": "PE Astra (Telemundo)",
+          "priority": 5
         }
       ]
     },
@@ -701,6 +896,11 @@
           "url": "http://45.171.64.30:6060/play/a03d/index.m3u8",
           "label": "LATAM Astra (Pasiones)",
           "priority": 6
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a03h/index.m3u8",
+          "label": "PE Astra (Pasiones HD)",
+          "priority": 5
         }
       ]
     },
@@ -737,6 +937,11 @@
           "url": "http://45.171.64.30:6060/play/a007/index.m3u8",
           "label": "LATAM Astra (HBO)",
           "priority": 6
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a035/index.m3u8",
+          "label": "PE Astra (HBO HD)",
+          "priority": 5
         }
       ]
     },
@@ -755,6 +960,11 @@
           "url": "http://200.219.40.1:8000/play/a06r/index.m3u8",
           "label": "Salliquelo (HBO Family)",
           "priority": 7
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a03x/index.m3u8",
+          "label": "PE Astra (HBO Family HD)",
+          "priority": 5
         }
       ]
     },
@@ -764,6 +974,11 @@
           "url": "http://200.219.40.1:8000/play/a0g7/index.m3u8",
           "label": "Salliquelo (HBO Plus)",
           "priority": 7
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a06b/index.m3u8",
+          "label": "PE Astra (HBO Plus)",
+          "priority": 5
         }
       ]
     },
@@ -773,6 +988,11 @@
           "url": "http://45.171.64.30:6060/play/a01g/index.m3u8",
           "label": "LATAM Astra (HBO Pop)",
           "priority": 6
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a03k/index.m3u8",
+          "label": "PE Astra (HBO POP HD)",
+          "priority": 5
         }
       ]
     },
@@ -782,6 +1002,11 @@
           "url": "http://200.219.40.1:8000/play/a02a/index.m3u8",
           "label": "Salliquelo (HBO Mundi)",
           "priority": 7
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a01h/index.m3u8",
+          "label": "PE Astra (HBO MUNDI)",
+          "priority": 5
         }
       ]
     },
@@ -791,6 +1016,11 @@
           "url": "http://200.219.40.1:8000/play/a02b/index.m3u8",
           "label": "Salliquelo (HBO Xtreme)",
           "priority": 7
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a03y/index.m3u8",
+          "label": "PE Astra (HBO XTREME HD)",
+          "priority": 5
         }
       ]
     },
@@ -800,6 +1030,11 @@
           "url": "http://200.219.40.1:8000/play/a02c/index.m3u8",
           "label": "Salliquelo (HBO Signature)",
           "priority": 7
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a01g/index.m3u8",
+          "label": "PE Astra (HBO Signature)",
+          "priority": 5
         }
       ]
     },
@@ -809,6 +1044,11 @@
           "url": "http://200.219.40.1:8000/play/a05j/index.m3u8",
           "label": "Salliquelo (Universal TV)",
           "priority": 7
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a031/index.m3u8",
+          "label": "PE Astra (UNIVERSAL CHANNEL HD)",
+          "priority": 5
         }
       ]
     },
@@ -818,6 +1058,11 @@
           "url": "http://38.250.174.39:8199/play/a02y/index.m3u8",
           "label": "PE Astra (A&E)",
           "priority": 6
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a02y/index.m3u8",
+          "label": "PE Astra (A&E HD)",
+          "priority": 5
         }
       ]
     },
@@ -831,6 +1076,11 @@
         {
           "url": "http://200.219.40.1:8000/play/a06e/index.m3u8",
           "label": "Salliquelo (Disc H&H)",
+          "priority": 5
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a03v/index.m3u8",
+          "label": "PE Astra (DHE HD)",
           "priority": 5
         }
       ]
@@ -846,6 +1096,11 @@
           "url": "http://45.186.106.207:8000/play/a019/index.m3u8",
           "label": "CR 45.186 (Golden)",
           "priority": 6
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a00i/index.m3u8",
+          "label": "PE Astra (Golden HD)",
+          "priority": 5
         }
       ]
     },
@@ -865,6 +1120,11 @@
           "url": "http://45.186.106.207:8000/play/a07f/index.m3u8",
           "label": "CR 45.186 (Film&Arts)",
           "priority": 5
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a00n/index.m3u8",
+          "label": "PE Astra (Film&Arts)",
+          "priority": 5
         }
       ]
     },
@@ -879,6 +1139,11 @@
           "url": "http://138.59.177.78:9999/play/a0m4/index.m3u8",
           "label": "US 138.59 (Sun Ch)",
           "priority": 6
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a03z/index.m3u8",
+          "label": "PE Astra (Sun Channel HD)",
+          "priority": 5
         }
       ]
     },
@@ -893,6 +1158,11 @@
           "url": "http://45.186.106.207:8000/play/a00o/index.m3u8",
           "label": "CR 45.186 (EWTN)",
           "priority": 6
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a02h/index.m3u8",
+          "label": "PE Astra (EWTN)",
+          "priority": 5
         }
       ]
     },
@@ -911,6 +1181,11 @@
           "url": "http://168.196.127.137:6001/play/a0a7/index.m3u8",
           "label": "MX 168.196 (France24 ESP)",
           "priority": 6
+        },
+        {
+          "url": "http://190.108.83.69:8000/play/a01j/index.m3u8",
+          "label": "PE Astra (France 24)",
+          "priority": 5
         }
       ]
     },
@@ -920,6 +1195,240 @@
           "url": "http://138.59.177.78:9999/play/a08f/index.m3u8",
           "label": "US 138.59 (Telesur)",
           "priority": 6
+        }
+      ]
+    },
+    "deportes espn sur/espn 5": {
+      "alt_sources": [
+        {
+          "url": "http://190.108.83.69:8000/play/a032/index.m3u8",
+          "label": "PE 190.108 (ESPN 5)",
+          "priority": 5
+        }
+      ]
+    },
+    "deportes espn sur/espn 6": {
+      "alt_sources": [
+        {
+          "url": "http://190.108.83.69:8000/play/a02w/index.m3u8",
+          "label": "PE 190.108 (ESPN 6)",
+          "priority": 5
+        }
+      ]
+    },
+    "deportes espn sur/espn 7": {
+      "alt_sources": [
+        {
+          "url": "http://190.108.83.69:8000/play/a049/index.m3u8",
+          "label": "PE 190.108 (ESPN 7)",
+          "priority": 5
+        }
+      ]
+    },
+    "culturales/discovery id": {
+      "alt_sources": [
+        {
+          "url": "http://190.108.83.69:8000/play/a04d/index.m3u8",
+          "label": "PE 190.108 (Discovery ID)",
+          "priority": 5
+        }
+      ]
+    },
+    "culturales/discovery tlc": {
+      "alt_sources": [
+        {
+          "url": "http://190.108.83.69:8000/play/a02a/index.m3u8",
+          "label": "PE 190.108 (Discovery TLC)",
+          "priority": 5
+        }
+      ]
+    },
+    "cocina/food network": {
+      "alt_sources": [
+        {
+          "url": "http://190.108.83.69:8000/play/a08e/index.m3u8",
+          "label": "PE 190.108 (Food Network)",
+          "priority": 5
+        }
+      ]
+    },
+    "internacionales/hola tv": {
+      "alt_sources": [
+        {
+          "url": "http://190.108.83.69:8000/play/a0d8/index.m3u8",
+          "label": "PE 190.108 (Hola TV)",
+          "priority": 10
+        }
+      ]
+    },
+    "internacionales/dw español": {
+      "alt_sources": [
+        {
+          "url": "http://190.108.83.69:8000/play/a01l/index.m3u8",
+          "label": "PE 190.108 (DW Español)",
+          "priority": 5
+        }
+      ]
+    },
+    "internacionales/🇪🇸 tve": {
+      "alt_sources": [
+        {
+          "url": "http://190.108.83.69:8000/play/a08m/index.m3u8",
+          "label": "PE 190.108 (TVE)",
+          "priority": 5
+        }
+      ]
+    },
+    "musicales/stingray concerts": {
+      "alt_sources": [
+        {
+          "url": "http://190.108.83.69:8000/play/a00d/index.m3u8",
+          "label": "PE 190.108 (Stingray Concerts)",
+          "priority": 10
+        }
+      ]
+    },
+    "cine y series/atres series": {
+      "alt_sources": [
+        {
+          "url": "http://190.108.83.69:8000/play/a0al/index.m3u8",
+          "label": "PE 190.108 (Atres Series)",
+          "priority": 10
+        }
+      ]
+    },
+    "cine y series/de película": {
+      "alt_sources": [
+        {
+          "url": "http://190.108.83.69:8000/play/a06o/index.m3u8",
+          "label": "PE 190.108 (De Película)",
+          "priority": 10
+        }
+      ]
+    },
+    "internacionales/univision": {
+      "alt_sources": [
+        {
+          "url": "http://190.108.83.69:8000/play/a0fc/index.m3u8",
+          "label": "PE 190.108 (Univision)",
+          "priority": 10
+        }
+      ]
+    },
+    "adultos/playboy": {
+      "alt_sources": [
+        {
+          "url": "http://190.108.83.69:8000/play/a02p/index.m3u8",
+          "label": "PE 190.108 (Playboy)",
+          "priority": 10
+        }
+      ]
+    },
+    "adultos/sextreme": {
+      "alt_sources": [
+        {
+          "url": "http://190.108.83.69:8000/play/a0cj/index.m3u8",
+          "label": "PE 190.108 (Sextreme)",
+          "priority": 10
+        }
+      ]
+    },
+    "cine y series/amc series": {
+      "alt_sources": [
+        {
+          "url": "http://190.108.83.69:8000/play/a00p/index.m3u8",
+          "label": "PE Astra (AMC SERIES)",
+          "priority": 5
+        }
+      ]
+    },
+    "culturales/animal planet": {
+      "alt_sources": [
+        {
+          "url": "http://190.108.83.69:8000/play/a043/index.m3u8",
+          "label": "PE Astra (Animal Planet HD)",
+          "priority": 5
+        }
+      ]
+    },
+    "internacionales/🇪🇸 antena 3": {
+      "alt_sources": [
+        {
+          "url": "http://190.108.83.69:8000/play/a01e/index.m3u8",
+          "label": "PE Astra (Antena 3)",
+          "priority": 5
+        }
+      ]
+    },
+    "infantiles/cartoonito": {
+      "alt_sources": [
+        {
+          "url": "http://190.108.83.69:8000/play/a0d9/index.m3u8",
+          "label": "PE Astra (Cartoonito)",
+          "priority": 5
+        }
+      ]
+    },
+    "internacionales/e! entertainment": {
+      "alt_sources": [
+        {
+          "url": "http://190.108.83.69:8000/play/a02c/index.m3u8",
+          "label": "PE Astra (E! Entertainment TV)",
+          "priority": 5
+        }
+      ]
+    },
+    "cine y series/golden edge": {
+      "alt_sources": [
+        {
+          "url": "http://190.108.83.69:8000/play/a00w/index.m3u8",
+          "label": "PE Astra (Golden Edge)",
+          "priority": 5
+        }
+      ]
+    },
+    "novelas/las estrellas": {
+      "alt_sources": [
+        {
+          "url": "http://190.108.83.69:8000/play/a09l/index.m3u8",
+          "label": "PE Astra (Las Estrellas HD)",
+          "priority": 5
+        }
+      ]
+    },
+    "hbo & universal/studio": {
+      "alt_sources": [
+        {
+          "url": "http://190.108.83.69:8000/play/a074/index.m3u8",
+          "label": "PE Astra (Studio Universal HD)",
+          "priority": 5
+        }
+      ]
+    },
+    "infantiles/tooncast": {
+      "alt_sources": [
+        {
+          "url": "http://190.108.83.69:8000/play/a02e/index.m3u8",
+          "label": "PE Astra (Tooncast)",
+          "priority": 5
+        }
+      ]
+    },
+    "hbo & universal/crime": {
+      "alt_sources": [
+        {
+          "url": "http://190.108.83.69:8000/play/a0fp/index.m3u8",
+          "label": "PE Astra (Universal Crime HD)",
+          "priority": 5
+        }
+      ]
+    },
+    "radios online/disney": {
+      "alt_sources": [
+        {
+          "url": "http://190.108.83.69:8000/play/a04f/index.m3u8",
+          "label": "PE Astra (Disney HD)",
+          "priority": 5
         }
       ]
     }
